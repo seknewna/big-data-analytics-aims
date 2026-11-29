@@ -6,10 +6,10 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="From theory to practice — a Masters course at AIMS Rwanda">
+        <meta name="description" content="From theory to practice: a Masters course at AIMS Rwanda">
       
       
-        <meta name="author" content="AIMS Rwanda — Big Data Analytics">
+        <meta name="author" content="AIMS Rwanda, Big Data Analytics">
       
       
         <link rel="canonical" href="https://seknewna.github.io/big-data-analytics-aims/chapters/11-text-graph/">
@@ -29,7 +29,7 @@
     
     
       
-        <title>11. Text & graph analytics at scale - Big Data Analytics with Python</title>
+        <title>11. Text and networks - Big Data Analytics with Python</title>
       
     
     
@@ -82,7 +82,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#11-text-graph-analytics-at-scale" class="md-skip">
+        <a href="#11-text-and-networks" class="md-skip">
           Skip to content
         </a>
       
@@ -116,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              11. Text & graph analytics at scale
+              11. Text and networks
             
           </span>
         </div>
@@ -417,6 +417,8 @@
       
         
       
+        
+      
     
     
     
@@ -476,7 +478,7 @@
   <span class="md-ellipsis">
     
   
-    Syllabus & schedule
+    Syllabus and schedule
   
 
     
@@ -504,7 +506,35 @@
   <span class="md-ellipsis">
     
   
-    Environment setup
+    Setting up your computer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../before-day-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before day 1
   
 
     
@@ -535,6 +565,8 @@
   
     
     
+      
+        
       
         
       
@@ -680,7 +712,7 @@
   <span class="md-ellipsis">
     
   
-    3. Storage, file formats & data lakes
+    3. Storing data well
   
 
     
@@ -701,14 +733,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../04-distributed-computing/" class="md-nav__link">
+      <a href="../04-apis-scraping/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Distributed computing & MapReduce
+    4. Collecting data: APIs and web scraping
   
 
     
@@ -729,14 +761,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../05-polars-duckdb-dask/" class="md-nav__link">
+      <a href="../05-distributed-computing/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Polars, DuckDB & Dask
+    5. Distributed computing and MapReduce
   
 
     
@@ -757,14 +789,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../06-spark-fundamentals/" class="md-nav__link">
+      <a href="../06-polars-duckdb-dask/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Apache Spark fundamentals
+    6. Polars, DuckDB and Dask
   
 
     
@@ -785,14 +817,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-spark-sql-performance/" class="md-nav__link">
+      <a href="../07-spark-fundamentals/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Spark SQL & performance tuning
+    7. Apache Spark basics
   
 
     
@@ -813,14 +845,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../08-ml-at-scale/" class="md-nav__link">
+      <a href="../08-spark-sql-performance/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. Machine learning at scale
+    8. Spark SQL and making Spark fast
   
 
     
@@ -848,7 +880,7 @@
   <span class="md-ellipsis">
     
   
-    9. Streaming analytics
+    9. Streaming data
   
 
     
@@ -876,7 +908,7 @@
   <span class="md-ellipsis">
     
   
-    10. Geospatial & satellite big data
+    10. Maps and satellite data
   
 
     
@@ -913,7 +945,7 @@
   <span class="md-ellipsis">
     
   
-    11. Text & graph analytics at scale
+    11. Text and networks
   
 
     
@@ -931,7 +963,7 @@
   <span class="md-ellipsis">
     
   
-    11. Text & graph analytics at scale
+    11. Text and networks
   
 
     
@@ -960,19 +992,19 @@
   <a href="#part-a-text-at-scale" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Part A — Text at scale
+        Part A: Text at scale
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Part A — Text at scale">
+    <nav class="md-nav" aria-label="Part A: Text at scale">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#111-from-text-to-vectors" class="md-nav__link">
+  <a href="#111-from-words-to-numbers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.1 From text to vectors
+        11.1 From words to numbers
       
     </span>
   </a>
@@ -980,10 +1012,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#112-spark-ml-text-pipeline" class="md-nav__link">
+  <a href="#112-a-text-pipeline-in-spark" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.2 Spark ML text pipeline
+        11.2 A text pipeline in Spark
       
     </span>
   </a>
@@ -991,10 +1023,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#113-topic-modelling-with-lda" class="md-nav__link">
+  <a href="#113-finding-topics-with-lda" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.3 Topic modelling with LDA
+        11.3 Finding topics with LDA
       
     </span>
   </a>
@@ -1002,10 +1034,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#114-near-duplicate-detection-minhash-and-lsh" class="md-nav__link">
+  <a href="#114-finding-near-duplicates-with-minhash" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.4 Near-duplicate detection: MinHash and LSH
+        11.4 Finding near-duplicates with MinHash
       
     </span>
   </a>
@@ -1013,10 +1045,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#115-beyond-bag-of-words" class="md-nav__link">
+  <a href="#115-beyond-counting-words" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.5 Beyond bag-of-words
+        11.5 Beyond counting words
       
     </span>
   </a>
@@ -1029,22 +1061,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#part-b-graphs-at-scale" class="md-nav__link">
+  <a href="#part-b-networks-graphs-at-scale" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Part B — Graphs at scale
+        Part B: Networks (graphs) at scale
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Part B — Graphs at scale">
+    <nav class="md-nav" aria-label="Part B: Networks (graphs) at scale">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#116-graph-basics" class="md-nav__link">
+  <a href="#116-what-is-a-graph" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.6 Graph basics
+        11.6 What is a graph?
       
     </span>
   </a>
@@ -1052,10 +1084,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#117-degree-and-triangles-with-plain-dataframes" class="md-nav__link">
+  <a href="#117-degrees-with-plain-dataframes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.7 Degree and triangles with plain DataFrames
+        11.7 Degrees with plain DataFrames
       
     </span>
   </a>
@@ -1063,10 +1095,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#118-pagerank-as-iterated-mapreduce" class="md-nav__link">
+  <a href="#118-pagerank-as-repeated-mapreduce" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.8 PageRank as iterated MapReduce
+        11.8 PageRank as repeated MapReduce
       
     </span>
   </a>
@@ -1085,10 +1117,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#1110-datasets-for-graph-labs" class="md-nav__link">
+  <a href="#1110-network-datasets-for-practice" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.10 Datasets for graph labs
+        11.10 Network datasets for practice
       
     </span>
   </a>
@@ -1101,10 +1133,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab-11-kinyarwanda-wikipedia-text-and-links" class="md-nav__link">
+  <a href="#lab-11-kinyarwanda-wikipedia-its-text-and-its-links" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 11 — Kinyarwanda Wikipedia: text and links
+        Lab 11: Kinyarwanda Wikipedia, its text and its links
       
     </span>
   </a>
@@ -1156,7 +1188,7 @@
   <span class="md-ellipsis">
     
   
-    12. Pipelines, orchestration & the cloud
+    12. Pipelines and the cloud
   
 
     
@@ -1184,7 +1216,35 @@
   <span class="md-ellipsis">
     
   
-    13. Ethics, privacy & governance
+    13. Ethics, privacy and the law
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14-ml-at-scale-optional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Optional: machine learning at scale
   
 
     
@@ -1298,7 +1358,7 @@
   <span class="md-ellipsis">
     
   
-    A1 Formats & single-node engines
+    A1 File formats and fast tools
   
 
     
@@ -1326,7 +1386,7 @@
   <span class="md-ellipsis">
     
   
-    A2 MapReduce & Spark
+    A2 MapReduce and Spark
   
 
     
@@ -1347,14 +1407,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a3-ml/" class="md-nav__link">
+      <a href="../../assignments/a3-streaming/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A3 Machine learning at scale
+    A3 Streaming
   
 
     
@@ -1375,42 +1435,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a4-streaming/" class="md-nav__link">
+      <a href="../../assignments/a4-geospatial/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A4 Streaming
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../assignments/a5-geospatial/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    A5 Geospatial Rwanda
+    A4 Geospatial data for Rwanda
   
 
     
@@ -1439,6 +1471,34 @@
     
   
     Capstone project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assignments/optional-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Optional machine learning exercise
   
 
     
@@ -1535,7 +1595,7 @@
   <span class="md-ellipsis">
     
   
-    Big data sources
+    Where to find big data
   
 
     
@@ -1670,19 +1730,19 @@
   <a href="#part-a-text-at-scale" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Part A — Text at scale
+        Part A: Text at scale
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Part A — Text at scale">
+    <nav class="md-nav" aria-label="Part A: Text at scale">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#111-from-text-to-vectors" class="md-nav__link">
+  <a href="#111-from-words-to-numbers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.1 From text to vectors
+        11.1 From words to numbers
       
     </span>
   </a>
@@ -1690,10 +1750,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#112-spark-ml-text-pipeline" class="md-nav__link">
+  <a href="#112-a-text-pipeline-in-spark" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.2 Spark ML text pipeline
+        11.2 A text pipeline in Spark
       
     </span>
   </a>
@@ -1701,10 +1761,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#113-topic-modelling-with-lda" class="md-nav__link">
+  <a href="#113-finding-topics-with-lda" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.3 Topic modelling with LDA
+        11.3 Finding topics with LDA
       
     </span>
   </a>
@@ -1712,10 +1772,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#114-near-duplicate-detection-minhash-and-lsh" class="md-nav__link">
+  <a href="#114-finding-near-duplicates-with-minhash" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.4 Near-duplicate detection: MinHash and LSH
+        11.4 Finding near-duplicates with MinHash
       
     </span>
   </a>
@@ -1723,10 +1783,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#115-beyond-bag-of-words" class="md-nav__link">
+  <a href="#115-beyond-counting-words" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.5 Beyond bag-of-words
+        11.5 Beyond counting words
       
     </span>
   </a>
@@ -1739,22 +1799,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#part-b-graphs-at-scale" class="md-nav__link">
+  <a href="#part-b-networks-graphs-at-scale" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Part B — Graphs at scale
+        Part B: Networks (graphs) at scale
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Part B — Graphs at scale">
+    <nav class="md-nav" aria-label="Part B: Networks (graphs) at scale">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#116-graph-basics" class="md-nav__link">
+  <a href="#116-what-is-a-graph" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.6 Graph basics
+        11.6 What is a graph?
       
     </span>
   </a>
@@ -1762,10 +1822,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#117-degree-and-triangles-with-plain-dataframes" class="md-nav__link">
+  <a href="#117-degrees-with-plain-dataframes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.7 Degree and triangles with plain DataFrames
+        11.7 Degrees with plain DataFrames
       
     </span>
   </a>
@@ -1773,10 +1833,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#118-pagerank-as-iterated-mapreduce" class="md-nav__link">
+  <a href="#118-pagerank-as-repeated-mapreduce" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.8 PageRank as iterated MapReduce
+        11.8 PageRank as repeated MapReduce
       
     </span>
   </a>
@@ -1795,10 +1855,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#1110-datasets-for-graph-labs" class="md-nav__link">
+  <a href="#1110-network-datasets-for-practice" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.10 Datasets for graph labs
+        11.10 Network datasets for practice
       
     </span>
   </a>
@@ -1811,10 +1871,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab-11-kinyarwanda-wikipedia-text-and-links" class="md-nav__link">
+  <a href="#lab-11-kinyarwanda-wikipedia-its-text-and-its-links" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 11 — Kinyarwanda Wikipedia: text and links
+        Lab 11: Kinyarwanda Wikipedia, its text and its links
       
     </span>
   </a>
@@ -1868,168 +1928,228 @@
   
 
 
-<h1 id="11-text-graph-analytics-at-scale">11. Text &amp; graph analytics at scale<a class="headerlink" href="#11-text-graph-analytics-at-scale" title="Permanent link">&para;</a></h1>
+<h1 id="11-text-and-networks">11. Text and networks<a class="headerlink" href="#11-text-and-networks" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
-<p class="admonition-title">Learning objectives</p>
+<p class="admonition-title">What you will learn</p>
 <ul>
-<li>Build scalable text pipelines: tokenisation, TF-IDF, hashing trick, topic models.</li>
-<li>Find near-duplicate documents with MinHash and Locality-Sensitive Hashing (LSH).</li>
-<li>Represent large graphs and compute degree, PageRank and connected components in a distributed way.</li>
-<li>Apply these methods to African-language text and to networks such as mobility or transactions.</li>
+<li>How to turn large amounts of text into numbers: words, TF-IDF and the hashing trick.</li>
+<li>How to find topics in a large collection of documents.</li>
+<li>How to find near-duplicate documents quickly with MinHash.</li>
+<li>How to store large networks and compute degree, PageRank and connected groups.</li>
+<li>How to apply these ideas to African-language text and to networks such as transactions.</li>
 </ul>
 </div>
-<h2 id="part-a-text-at-scale">Part A — Text at scale<a class="headerlink" href="#part-a-text-at-scale" title="Permanent link">&para;</a></h2>
-<h3 id="111-from-text-to-vectors">11.1 From text to vectors<a class="headerlink" href="#111-from-text-to-vectors" title="Permanent link">&para;</a></h3>
-<p>Text is the largest unstructured data source: web pages, social media, SMS, call-centre transcripts, parliamentary records. The classic scalable pipeline:</p>
+<h2 id="part-a-text-at-scale">Part A: Text at scale<a class="headerlink" href="#part-a-text-at-scale" title="Permanent link">&para;</a></h2>
+<h3 id="111-from-words-to-numbers">11.1 From words to numbers<a class="headerlink" href="#111-from-words-to-numbers" title="Permanent link">&para;</a></h3>
+<p>Text is the largest source of unstructured data: web pages, social media, SMS, call-centre notes, parliamentary records. Computers cannot analyse words directly, so we first turn text into numbers. The classic steps are:</p>
 <pre class="mermaid"><code>flowchart LR
-    D[Raw documents] --&gt; T[Tokenise] --&gt; S[Remove stop words] --&gt; N[n-grams] --&gt; V[Vectorise:&lt;br/&gt;counts / hashing] --&gt; W[Weight: TF-IDF] --&gt; M[Model: classify,&lt;br/&gt;cluster, topics, search]</code></pre>
-<p><strong>TF-IDF</strong> weights a term <span class="arithmatex">\(t\)</span> in document <span class="arithmatex">\(d\)</span> by how frequent it is in <span class="arithmatex">\(d\)</span> and how rare across the <span class="arithmatex">\(N\)</span> documents:</p>
+    D[Raw documents] --&gt; T[Split into words] --&gt; S[Remove very common words] --&gt; N[Optional: word pairs] --&gt; V[Count words] --&gt; W[Weight them: TF-IDF] --&gt; M[Use them: classify,&lt;br/&gt;cluster, find topics, search]</code></pre>
+<p><strong>TF-IDF</strong> gives each word a score in each document. A word scores high when it is <strong>frequent in this document</strong> but <strong>rare in the collection</strong>. "Coffee" in an article about coffee exports scores high. "The" scores low, because it appears everywhere.</p>
+<p>For a word <span class="arithmatex">\(t\)</span> in a document <span class="arithmatex">\(d\)</span>, in a collection of <span class="arithmatex">\(N\)</span> documents:</p>
 <div class="arithmatex">\[
-\text{tfidf}(t,d) = \text{tf}(t,d)\cdot \log\frac{N+1}{\text{df}(t)+1}.
+\text{tfidf}(t,d) = \underbrace{\text{tf}(t,d)}_{\text{how often } t \text{ appears in } d} \times \underbrace{\log\frac{N+1}{\text{df}(t)+1}}_{\text{rarer words score higher}}
 \]</div>
-<p>Computing <span class="arithmatex">\(\text{df}(t)\)</span> needs a pass over the whole corpus — a word count (Chapter 4).</p>
-<p><strong>The hashing trick.</strong> A vocabulary of millions of words needs a large dictionary shared by all workers. Instead, map each token to <code>hash(token) mod 2^k</code> — no dictionary, no extra pass, fixed memory. Collisions are rare enough with <span class="arithmatex">\(2^{18}\)</span>–<span class="arithmatex">\(2^{20}\)</span> features.</p>
-<h3 id="112-spark-ml-text-pipeline">11.2 Spark ML text pipeline<a class="headerlink" href="#112-spark-ml-text-pipeline" title="Permanent link">&para;</a></h3>
+<p>Here <span class="arithmatex">\(\text{df}(t)\)</span> is the number of documents containing <span class="arithmatex">\(t\)</span>. Computing it for every word means counting over the whole collection, which is just a word count (Chapter 5).</p>
+<p><strong>The hashing trick.</strong> A big collection can contain millions of different words. Building a dictionary that gives each word a number requires an extra pass over all the data, and every machine needs a copy of that huge dictionary.</p>
+<p>The hashing trick skips the dictionary: compute <code>hash(word) % 262144</code> and use the result as the word's column number. There is no dictionary to build or share, and memory use is fixed. Sometimes two words land on the same number (a collision), but with 2^18 = 262,144 columns or more this is rare and has little effect.</p>
+<h3 id="112-a-text-pipeline-in-spark">11.2 A text pipeline in Spark<a class="headerlink" href="#112-a-text-pipeline-in-spark" title="Permanent link">&para;</a></h3>
+<p>This pipeline predicts whether a product review is positive, from its text:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.ml</span><span class="w"> </span><span class="kn">import</span> <span class="n">Pipeline</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.ml.feature</span><span class="w"> </span><span class="kn">import</span> <span class="n">RegexTokenizer</span><span class="p">,</span> <span class="n">StopWordsRemover</span><span class="p">,</span> <span class="n">HashingTF</span><span class="p">,</span> <span class="n">IDF</span><span class="p">,</span> <span class="n">NGram</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.ml.feature</span><span class="w"> </span><span class="kn">import</span> <span class="n">RegexTokenizer</span><span class="p">,</span> <span class="n">StopWordsRemover</span><span class="p">,</span> <span class="n">HashingTF</span><span class="p">,</span> <span class="n">IDF</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.ml.classification</span><span class="w"> </span><span class="kn">import</span> <span class="n">LogisticRegression</span>
 <a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.sql</span><span class="w"> </span><span class="kn">import</span> <span class="n">functions</span> <span class="k">as</span> <span class="n">F</span>
 <a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="n">reviews</span> <span class="o">=</span> <span class="n">spark</span><span class="o">.</span><span class="n">read</span><span class="o">.</span><span class="n">json</span><span class="p">(</span><span class="s2">"data/amazon_reviews/*.jsonl.gz"</span><span class="p">)</span>      <span class="c1"># e.g. Amazon Reviews 2023</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="n">data</span> <span class="o">=</span> <span class="p">(</span><span class="n">reviews</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s2">"text"</span><span class="p">,</span> <span class="s2">"rating"</span><span class="p">)</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>        <span class="o">.</span><span class="n">withColumn</span><span class="p">(</span><span class="s2">"label"</span><span class="p">,</span> <span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"rating"</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">cast</span><span class="p">(</span><span class="s2">"double"</span><span class="p">))</span>
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>        <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">length</span><span class="p">(</span><span class="s2">"text"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">20</span><span class="p">))</span>
-<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
-<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="n">tok</span> <span class="o">=</span> <span class="n">RegexTokenizer</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"text"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"tokens"</span><span class="p">,</span> <span class="n">pattern</span><span class="o">=</span><span class="sa">r</span><span class="s2">"\W+"</span><span class="p">,</span> <span class="n">minTokenLength</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
-<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="n">sw</span>  <span class="o">=</span> <span class="n">StopWordsRemover</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"tokens"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"words"</span><span class="p">)</span>
-<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="n">tf</span>  <span class="o">=</span> <span class="n">HashingTF</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"words"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"tf"</span><span class="p">,</span> <span class="n">numFeatures</span><span class="o">=</span><span class="mi">2</span><span class="o">**</span><span class="mi">18</span><span class="p">)</span>
-<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="n">idf</span> <span class="o">=</span> <span class="n">IDF</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"tf"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"features"</span><span class="p">,</span> <span class="n">minDocFreq</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
-<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="n">clf</span> <span class="o">=</span> <span class="n">LogisticRegression</span><span class="p">(</span><span class="n">maxIter</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">regParam</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
-<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>
-<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="n">model</span> <span class="o">=</span> <span class="n">Pipeline</span><span class="p">(</span><span class="n">stages</span><span class="o">=</span><span class="p">[</span><span class="n">tok</span><span class="p">,</span> <span class="n">sw</span><span class="p">,</span> <span class="n">tf</span><span class="p">,</span> <span class="n">idf</span><span class="p">,</span> <span class="n">clf</span><span class="p">])</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="n">reviews</span> <span class="o">=</span> <span class="n">spark</span><span class="o">.</span><span class="n">read</span><span class="o">.</span><span class="n">json</span><span class="p">(</span><span class="s2">"data/amazon_reviews/*.jsonl.gz"</span><span class="p">)</span>    <span class="c1"># e.g. Amazon Reviews 2023</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="n">data</span> <span class="o">=</span> <span class="p">(</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="n">reviews</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s2">"text"</span><span class="p">,</span> <span class="s2">"rating"</span><span class="p">)</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>           <span class="o">.</span><span class="n">withColumn</span><span class="p">(</span><span class="s2">"label"</span><span class="p">,</span> <span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"rating"</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">cast</span><span class="p">(</span><span class="s2">"double"</span><span class="p">))</span>   <span class="c1"># 4 or 5 stars = positive</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>           <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">length</span><span class="p">(</span><span class="s2">"text"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">20</span><span class="p">)</span>                                <span class="c1"># drop very short reviews</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="p">)</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="n">tokenizer</span> <span class="o">=</span> <span class="n">RegexTokenizer</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"text"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"tokens"</span><span class="p">,</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>                           <span class="n">pattern</span><span class="o">=</span><span class="sa">r</span><span class="s2">"\W+"</span><span class="p">,</span> <span class="n">minTokenLength</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>   <span class="c1"># split on anything that is not a letter or digit</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="n">remover</span> <span class="o">=</span> <span class="n">StopWordsRemover</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"tokens"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"words"</span><span class="p">)</span>  <span class="c1"># remove "the", "and", "is", ...</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="n">tf</span> <span class="o">=</span> <span class="n">HashingTF</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"words"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"tf"</span><span class="p">,</span> <span class="n">numFeatures</span><span class="o">=</span><span class="mi">2</span><span class="o">**</span><span class="mi">18</span><span class="p">)</span>   <span class="c1"># word counts, with the hashing trick</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="n">idf</span> <span class="o">=</span> <span class="n">IDF</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"tf"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"features"</span><span class="p">,</span> <span class="n">minDocFreq</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>          <span class="c1"># turn counts into TF-IDF</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="n">classifier</span> <span class="o">=</span> <span class="n">LogisticRegression</span><span class="p">(</span><span class="n">maxIter</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">regParam</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>
+<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="n">model</span> <span class="o">=</span> <span class="n">Pipeline</span><span class="p">(</span><span class="n">stages</span><span class="o">=</span><span class="p">[</span><span class="n">tokenizer</span><span class="p">,</span> <span class="n">remover</span><span class="p">,</span> <span class="n">tf</span><span class="p">,</span> <span class="n">idf</span><span class="p">,</span> <span class="n">classifier</span><span class="p">])</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
 </code></pre></div>
-<p><code>StopWordsRemover</code> ships lists for several languages (<code>StopWordsRemover.loadDefaultStopWords("french")</code>). For <strong>Kinyarwanda</strong> and many other African languages there is no built-in list: build one from corpus frequency (top-N most frequent tokens, reviewed by a speaker) — a good exercise in itself.</p>
-<h3 id="113-topic-modelling-with-lda">11.3 Topic modelling with LDA<a class="headerlink" href="#113-topic-modelling-with-lda" title="Permanent link">&para;</a></h3>
+<p><strong>What a Pipeline is:</strong> a list of steps applied in order. Each step reads one column and writes a new one: <code>text</code> → <code>tokens</code> → <code>words</code> → <code>tf</code> → <code>features</code> → prediction. Calling <code>.fit()</code> runs all the steps and trains the model in one go. Chapter 14 (optional) explains pipelines in more detail.</p>
+<p><strong>Stop words in African languages.</strong> <code>StopWordsRemover</code> includes lists for several languages, for example <code>StopWordsRemover.loadDefaultStopWords("french")</code>. There is no built-in list for <strong>Kinyarwanda</strong> or most other African languages. You can build one yourself: count the words in a large Kinyarwanda text, take the 100 most frequent, and ask a speaker to check them. This is a good exercise in itself.</p>
+<h3 id="113-finding-topics-with-lda">11.3 Finding topics with LDA<a class="headerlink" href="#113-finding-topics-with-lda" title="Permanent link">&para;</a></h3>
+<p><strong>LDA</strong> (Latent Dirichlet Allocation) discovers topics in a collection. Each topic is a group of words that tend to appear together, and each document is a mix of topics.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.ml.feature</span><span class="w"> </span><span class="kn">import</span> <span class="n">CountVectorizer</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.ml.clustering</span><span class="w"> </span><span class="kn">import</span> <span class="n">LDA</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">cv</span> <span class="o">=</span> <span class="n">CountVectorizer</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"words"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"counts"</span><span class="p">,</span> <span class="n">vocabSize</span><span class="o">=</span><span class="mi">20000</span><span class="p">,</span> <span class="n">minDF</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="n">cv_model</span> <span class="o">=</span> <span class="n">cv</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">words_df</span><span class="p">);</span> <span class="n">counts</span> <span class="o">=</span> <span class="n">cv_model</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">words_df</span><span class="p">)</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="n">lda</span> <span class="o">=</span> <span class="n">LDA</span><span class="p">(</span><span class="n">k</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">maxIter</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">featuresCol</span><span class="o">=</span><span class="s2">"counts"</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">counts</span><span class="p">)</span>
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
-<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="n">vocab</span> <span class="o">=</span> <span class="n">cv_model</span><span class="o">.</span><span class="n">vocabulary</span>
-<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">lda</span><span class="o">.</span><span class="n">describeTopics</span><span class="p">(</span><span class="mi">8</span><span class="p">)</span><span class="o">.</span><span class="n">collect</span><span class="p">():</span>
-<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">row</span><span class="o">.</span><span class="n">topic</span><span class="p">,</span> <span class="p">[</span><span class="n">vocab</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">row</span><span class="o">.</span><span class="n">termIndices</span><span class="p">])</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="c1"># LDA needs real word counts with a vocabulary, so we use CountVectorizer instead of hashing</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="n">cv</span> <span class="o">=</span> <span class="n">CountVectorizer</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"words"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"counts"</span><span class="p">,</span> <span class="n">vocabSize</span><span class="o">=</span><span class="mi">20000</span><span class="p">,</span> <span class="n">minDF</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="n">cv_model</span> <span class="o">=</span> <span class="n">cv</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">words_df</span><span class="p">)</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="n">counts</span> <span class="o">=</span> <span class="n">cv_model</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">words_df</span><span class="p">)</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="n">lda</span> <span class="o">=</span> <span class="n">LDA</span><span class="p">(</span><span class="n">k</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">maxIter</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">featuresCol</span><span class="o">=</span><span class="s2">"counts"</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">counts</span><span class="p">)</span>    <span class="c1"># look for 15 topics</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="n">vocab</span> <span class="o">=</span> <span class="n">cv_model</span><span class="o">.</span><span class="n">vocabulary</span>                                      <span class="c1"># column number -&gt; word</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">lda</span><span class="o">.</span><span class="n">describeTopics</span><span class="p">(</span><span class="mi">8</span><span class="p">)</span><span class="o">.</span><span class="n">collect</span><span class="p">():</span>                      <span class="c1"># top 8 words per topic</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">row</span><span class="o">.</span><span class="n">topic</span><span class="p">,</span> <span class="p">[</span><span class="n">vocab</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">row</span><span class="o">.</span><span class="n">termIndices</span><span class="p">])</span>
 </code></pre></div>
-<h3 id="114-near-duplicate-detection-minhash-and-lsh">11.4 Near-duplicate detection: MinHash and LSH<a class="headerlink" href="#114-near-duplicate-detection-minhash-and-lsh" title="Permanent link">&para;</a></h3>
-<p>Web crawls and news feeds contain many near-copies. Comparing all pairs of <span class="arithmatex">\(n\)</span> documents is <span class="arithmatex">\(O(n^2)\)</span> — impossible for <span class="arithmatex">\(10^8\)</span> documents.</p>
+<p><strong>Why not hashing here?</strong> To read the topics, we must turn column numbers back into words. The hashing trick cannot do that, but <code>CountVectorizer</code> keeps a vocabulary.</p>
+<p>You then read each list of words and give the topic a name yourself, for example "agriculture" or "health".</p>
+<h3 id="114-finding-near-duplicates-with-minhash">11.4 Finding near-duplicates with MinHash<a class="headerlink" href="#114-finding-near-duplicates-with-minhash" title="Permanent link">&para;</a></h3>
+<p>News feeds and web crawls contain many near-copies of the same text. Comparing every pair of documents is impossible at scale: with 100 million documents, there are about 5 × 10^15 pairs.</p>
+<p>The solution has four steps:</p>
 <ol>
-<li>Represent each document as a set of <strong>shingles</strong> (e.g., word 3-grams).</li>
-<li><strong>Jaccard similarity</strong> <span class="arithmatex">\(J(A,B) = |A\cap B| / |A\cup B|\)</span>.</li>
-<li><strong>MinHash:</strong> for a random hash function <span class="arithmatex">\(h\)</span>, <span class="arithmatex">\(\Pr[\min h(A) = \min h(B)] = J(A,B)\)</span>. A signature of <span class="arithmatex">\(k\)</span> min-hashes estimates <span class="arithmatex">\(J\)</span>.</li>
-<li><strong>LSH:</strong> split signatures into bands; documents sharing any identical band become candidate pairs. Only candidates are compared.</li>
+<li><strong>Shingles.</strong> Represent each document as a set of short word sequences, for example every group of 3 consecutive words.</li>
+<li><strong>Jaccard similarity.</strong> Two documents are similar if their sets overlap a lot:
+   [
+   J(A,B) = \frac{|A \cap B|}{|A \cup B|} = \frac{\text{shingles in both}}{\text{shingles in either}}
+   ]</li>
+<li><strong>MinHash.</strong> Apply a random hash function to every shingle and keep the smallest value. A beautiful fact: the chance that two documents get the <strong>same</strong> smallest value is exactly their Jaccard similarity. Repeat with many hash functions to get a short "signature" for each document.</li>
+<li><strong>LSH (Locality-Sensitive Hashing).</strong> Cut each signature into bands. Documents that share at least one identical band become "candidate pairs". Only candidates are compared in detail, which removes almost all of the work.</li>
 </ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.ml.feature</span><span class="w"> </span><span class="kn">import</span> <span class="n">MinHashLSH</span><span class="p">,</span> <span class="n">NGram</span><span class="p">,</span> <span class="n">HashingTF</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="n">ng</span> <span class="o">=</span> <span class="n">NGram</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">inputCol</span><span class="o">=</span><span class="s2">"words"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"shingles"</span><span class="p">)</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="n">htf</span> <span class="o">=</span> <span class="n">HashingTF</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"shingles"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"sh_vec"</span><span class="p">,</span> <span class="n">numFeatures</span><span class="o">=</span><span class="mi">2</span><span class="o">**</span><span class="mi">20</span><span class="p">,</span> <span class="n">binary</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="n">docs</span> <span class="o">=</span> <span class="n">htf</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">ng</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">words_df</span><span class="p">))</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">size</span><span class="p">(</span><span class="s2">"shingles"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="n">mh</span> <span class="o">=</span> <span class="n">MinHashLSH</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"sh_vec"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"hashes"</span><span class="p">,</span> <span class="n">numHashTables</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">docs</span><span class="p">)</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="n">pairs</span> <span class="o">=</span> <span class="n">mh</span><span class="o">.</span><span class="n">approxSimilarityJoin</span><span class="p">(</span><span class="n">docs</span><span class="p">,</span> <span class="n">docs</span><span class="p">,</span> <span class="n">threshold</span><span class="o">=</span><span class="mf">0.3</span><span class="p">,</span> <span class="n">distCol</span><span class="o">=</span><span class="s2">"jaccard_dist"</span><span class="p">)</span> \
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>          <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="s2">"datasetA.id &lt; datasetB.id"</span><span class="p">)</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="n">ngram</span> <span class="o">=</span> <span class="n">NGram</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">inputCol</span><span class="o">=</span><span class="s2">"words"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"shingles"</span><span class="p">)</span>                 <span class="c1"># groups of 3 words</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="n">htf</span> <span class="o">=</span> <span class="n">HashingTF</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"shingles"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"sh_vec"</span><span class="p">,</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>                <span class="n">numFeatures</span><span class="o">=</span><span class="mi">2</span><span class="o">**</span><span class="mi">20</span><span class="p">,</span> <span class="n">binary</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>                            <span class="c1"># set of shingles as a vector</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="n">docs</span> <span class="o">=</span> <span class="n">htf</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">ngram</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">words_df</span><span class="p">))</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">size</span><span class="p">(</span><span class="s2">"shingles"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="n">mh</span> <span class="o">=</span> <span class="n">MinHashLSH</span><span class="p">(</span><span class="n">inputCol</span><span class="o">=</span><span class="s2">"sh_vec"</span><span class="p">,</span> <span class="n">outputCol</span><span class="o">=</span><span class="s2">"hashes"</span><span class="p">,</span> <span class="n">numHashTables</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">docs</span><span class="p">)</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="c1"># Find all pairs with Jaccard distance below 0.3 (that is, similarity above 0.7)</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="n">pairs</span> <span class="o">=</span> <span class="p">(</span><span class="n">mh</span><span class="o">.</span><span class="n">approxSimilarityJoin</span><span class="p">(</span><span class="n">docs</span><span class="p">,</span> <span class="n">docs</span><span class="p">,</span> <span class="n">threshold</span><span class="o">=</span><span class="mf">0.3</span><span class="p">,</span> <span class="n">distCol</span><span class="o">=</span><span class="s2">"jaccard_dist"</span><span class="p">)</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>           <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="s2">"datasetA.id &lt; datasetB.id"</span><span class="p">))</span>   <span class="c1"># keep each pair once, and drop self-pairs</span>
 </code></pre></div>
-<h3 id="115-beyond-bag-of-words">11.5 Beyond bag-of-words<a class="headerlink" href="#115-beyond-bag-of-words" title="Permanent link">&para;</a></h3>
-<p>Transformer embeddings (multilingual models such as AfroXLMR, Serengeti, or general multilingual sentence encoders) capture meaning far better. At scale, the pattern is the same as model scoring in Chapter 8: broadcast or load the model once per executor and embed in batches with a pandas UDF; store vectors in Parquet; search with an approximate nearest-neighbour index (FAISS, or the vector functions in DuckDB/Lance). GPU access usually becomes the constraint, not data size.</p>
-<h2 id="part-b-graphs-at-scale">Part B — Graphs at scale<a class="headerlink" href="#part-b-graphs-at-scale" title="Permanent link">&para;</a></h2>
-<h3 id="116-graph-basics">11.6 Graph basics<a class="headerlink" href="#116-graph-basics" title="Permanent link">&para;</a></h3>
-<p>A graph <span class="arithmatex">\(G = (V, E)\)</span>: people and calls, accounts and transfers, web pages and links, road intersections and segments. Big graphs have billions of edges and <strong>power-law degree distributions</strong>: a few hubs with enormous degree (skew, again!).</p>
-<p>Representations for distributed processing:</p>
+<p><strong>About the last line:</strong> joining <code>docs</code> with itself would match every document with itself, and list each pair twice (A with B, and B with A). Keeping only pairs where the first ID is smaller fixes both.</p>
+<h3 id="115-beyond-counting-words">11.5 Beyond counting words<a class="headerlink" href="#115-beyond-counting-words" title="Permanent link">&para;</a></h3>
+<p>Modern language models produce <strong>embeddings</strong>: lists of numbers that capture the meaning of a sentence, not just its words. Multilingual models such as AfroXLMR, Serengeti and general multilingual sentence encoders support many African languages.</p>
+<p>At scale, you use them the same way as any model: load the model once on each executor, process text in batches with a pandas UDF (Chapter 7), save the embeddings as Parquet, and search them with a fast "nearest neighbour" index such as FAISS. In practice, the limit is usually access to GPUs, not the size of the data.</p>
+<h2 id="part-b-networks-graphs-at-scale">Part B: Networks (graphs) at scale<a class="headerlink" href="#part-b-networks-graphs-at-scale" title="Permanent link">&para;</a></h2>
+<h3 id="116-what-is-a-graph">11.6 What is a graph?<a class="headerlink" href="#116-what-is-a-graph" title="Permanent link">&para;</a></h3>
+<p>A <strong>graph</strong> is a set of <strong>nodes</strong> joined by <strong>edges</strong>. Examples:</p>
 <ul>
-<li><strong>Edge list</strong> table <code>(src, dst, weight)</code> — the natural format for Spark and DuckDB.</li>
-<li><strong>Adjacency lists</strong> <code>(node, [neighbours])</code> — good for iterative message passing.</li>
+<li>people and phone calls;</li>
+<li>mobile money accounts and transfers;</li>
+<li>web pages and links;</li>
+<li>road junctions and road segments.</li>
 </ul>
-<p>NetworkX is excellent up to ~1 million edges; beyond that, use distributed or optimised engines (GraphFrames on Spark, or single-node libraries such as igraph and graph-tool).</p>
-<h3 id="117-degree-and-triangles-with-plain-dataframes">11.7 Degree and triangles with plain DataFrames<a class="headerlink" href="#117-degree-and-triangles-with-plain-dataframes" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">edges</span> <span class="o">=</span> <span class="n">spark</span><span class="o">.</span><span class="n">read</span><span class="o">.</span><span class="n">parquet</span><span class="p">(</span><span class="s2">"data/edges.parquet"</span><span class="p">)</span>    <span class="c1"># src, dst</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">deg</span> <span class="o">=</span> <span class="p">(</span><span class="n">edges</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"src"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"node"</span><span class="p">))</span><span class="o">.</span><span class="n">union</span><span class="p">(</span><span class="n">edges</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"dst"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"node"</span><span class="p">)))</span>
-<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>       <span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"node"</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span><span class="o">.</span><span class="n">withColumnRenamed</span><span class="p">(</span><span class="s2">"count"</span><span class="p">,</span> <span class="s2">"degree"</span><span class="p">))</span>
-<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="n">deg</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">desc</span><span class="p">(</span><span class="s2">"degree"</span><span class="p">))</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
-<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>
-<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="c1"># Degree distribution on log–log scale reveals power laws</span>
-<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="n">dist</span> <span class="o">=</span> <span class="n">deg</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"degree"</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span><span class="o">.</span><span class="n">toPandas</span><span class="p">()</span>
+<p>Large graphs can have billions of edges. They usually have a <strong>few hubs with a huge number of connections</strong> and many nodes with very few. This uneven pattern is called a <strong>power law</strong>. It causes skew (Chapter 8), because the work for a hub cannot easily be split.</p>
+<p>Two common ways to store a graph for big data tools:</p>
+<ul>
+<li><strong>Edge list:</strong> a table with columns <code>(src, dst, weight)</code>, one row per edge. This is the natural format for Spark and DuckDB.</li>
+<li><strong>Adjacency list:</strong> <code>(node, [list of neighbours])</code>. Useful for algorithms that pass messages between neighbours.</li>
+</ul>
+<p><strong>NetworkX</strong> is excellent up to about a million edges. Beyond that, use GraphFrames on Spark, or fast single-machine libraries such as igraph and graph-tool.</p>
+<h3 id="117-degrees-with-plain-dataframes">11.7 Degrees with plain DataFrames<a class="headerlink" href="#117-degrees-with-plain-dataframes" title="Permanent link">&para;</a></h3>
+<p>The <strong>degree</strong> of a node is its number of connections. You can compute it with an ordinary <code>groupBy</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">edges</span> <span class="o">=</span> <span class="n">spark</span><span class="o">.</span><span class="n">read</span><span class="o">.</span><span class="n">parquet</span><span class="p">(</span><span class="s2">"data/edges.parquet"</span><span class="p">)</span>    <span class="c1"># columns: src, dst</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="c1"># A node's degree counts the edges where it appears as src AND as dst</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="n">degree</span> <span class="o">=</span> <span class="p">(</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>    <span class="n">edges</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"src"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"node"</span><span class="p">))</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>         <span class="o">.</span><span class="n">union</span><span class="p">(</span><span class="n">edges</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"dst"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"node"</span><span class="p">)))</span>   <span class="c1"># stack both columns into one</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>         <span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"node"</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>         <span class="o">.</span><span class="n">withColumnRenamed</span><span class="p">(</span><span class="s2">"count"</span><span class="p">,</span> <span class="s2">"degree"</span><span class="p">)</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="p">)</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="n">degree</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">desc</span><span class="p">(</span><span class="s2">"degree"</span><span class="p">))</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>    <span class="c1"># the biggest hubs</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="c1"># How many nodes have degree 1, 2, 3, ...? Plot this on log-log axes to see a power law.</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="n">distribution</span> <span class="o">=</span> <span class="n">degree</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"degree"</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span><span class="o">.</span><span class="n">toPandas</span><span class="p">()</span>
 </code></pre></div>
-<h3 id="118-pagerank-as-iterated-mapreduce">11.8 PageRank as iterated MapReduce<a class="headerlink" href="#118-pagerank-as-iterated-mapreduce" title="Permanent link">&para;</a></h3>
-<p>PageRank models a random surfer who follows links with probability <span class="arithmatex">\(d\)</span> (≈0.85) and teleports otherwise:</p>
+<h3 id="118-pagerank-as-repeated-mapreduce">11.8 PageRank as repeated MapReduce<a class="headerlink" href="#118-pagerank-as-repeated-mapreduce" title="Permanent link">&para;</a></h3>
+<p><strong>PageRank</strong> measures how important a node is. It was invented by Google's founders to rank web pages.</p>
+<p>The idea: imagine a person surfing the web at random. On each page, they usually (85% of the time) click a random link on the page. Sometimes (15% of the time) they get bored and jump to a completely random page. A page's PageRank is the share of time the surfer spends on it. Pages that receive links from many important pages get a high score.</p>
+<p>With <span class="arithmatex">\(d = 0.85\)</span> and <span class="arithmatex">\(N\)</span> pages:</p>
 <div class="arithmatex">\[
-PR(v) = \frac{1-d}{N} + d \sum_{u \to v} \frac{PR(u)}{\text{out}(u)}.
+PR(v) = \frac{1-d}{N} + d \sum_{u \to v} \frac{PR(u)}{\text{out}(u)}
 \]</div>
-<p>Each iteration is one map (each node sends <span class="arithmatex">\(PR(u)/\text{out}(u)\)</span> to its neighbours) and one reduce (sum incoming contributions) — a join plus a groupBy.</p>
+<p>In words: each page <span class="arithmatex">\(u\)</span> shares its score equally among the pages it links to (<span class="arithmatex">\(\text{out}(u)\)</span> is its number of outgoing links). Page <span class="arithmatex">\(v\)</span> collects the shares sent to it, plus a small amount from random jumps.</p>
+<p>Each round is one <strong>map</strong> (every page sends its share to its neighbours) and one <strong>reduce</strong> (every page adds up what it received). In Spark, that is a join followed by a <code>groupBy</code>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.sql</span><span class="w"> </span><span class="kn">import</span> <span class="n">functions</span> <span class="k">as</span> <span class="n">F</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">N</span> <span class="o">=</span> <span class="n">edges</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s2">"src"</span><span class="p">)</span><span class="o">.</span><span class="n">union</span><span class="p">(</span><span class="n">edges</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s2">"dst"</span><span class="p">))</span><span class="o">.</span><span class="n">distinct</span><span class="p">()</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">out_deg</span> <span class="o">=</span> <span class="n">edges</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"src"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s2">"*"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"out"</span><span class="p">))</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="n">links</span> <span class="o">=</span> <span class="n">edges</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">out_deg</span><span class="p">,</span> <span class="s2">"src"</span><span class="p">)</span><span class="o">.</span><span class="n">cache</span><span class="p">()</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">nodes</span> <span class="o">=</span> <span class="n">edges</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s2">"src"</span><span class="p">)</span><span class="o">.</span><span class="n">union</span><span class="p">(</span><span class="n">edges</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s2">"dst"</span><span class="p">))</span><span class="o">.</span><span class="n">distinct</span><span class="p">()</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="n">N</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
 <a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>
-<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="n">ranks</span> <span class="o">=</span> <span class="n">links</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"src"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"node"</span><span class="p">))</span><span class="o">.</span><span class="n">union</span><span class="p">(</span><span class="n">links</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"dst"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"node"</span><span class="p">)))</span> \
-<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>             <span class="o">.</span><span class="n">distinct</span><span class="p">()</span><span class="o">.</span><span class="n">withColumn</span><span class="p">(</span><span class="s2">"pr"</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">lit</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="n">N</span><span class="p">))</span>
-<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="n">d</span> <span class="o">=</span> <span class="mf">0.85</span>
-<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">15</span><span class="p">):</span>
-<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>    <span class="n">contrib</span> <span class="o">=</span> <span class="p">(</span><span class="n">links</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">ranks</span><span class="o">.</span><span class="n">withColumnRenamed</span><span class="p">(</span><span class="s2">"node"</span><span class="p">,</span> <span class="s2">"src"</span><span class="p">),</span> <span class="s2">"src"</span><span class="p">)</span>
-<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>               <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"dst"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"node"</span><span class="p">),</span> <span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"pr"</span><span class="p">)</span> <span class="o">/</span> <span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"out"</span><span class="p">))</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"c"</span><span class="p">)))</span>
-<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>    <span class="n">ranks</span> <span class="o">=</span> <span class="p">(</span><span class="n">contrib</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"node"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="s2">"c"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"s"</span><span class="p">))</span>
-<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>             <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s2">"node"</span><span class="p">,</span> <span class="p">((</span><span class="mi">1</span> <span class="o">-</span> <span class="n">d</span><span class="p">)</span> <span class="o">/</span> <span class="n">N</span> <span class="o">+</span> <span class="n">d</span> <span class="o">*</span> <span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"s"</span><span class="p">))</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"pr"</span><span class="p">)))</span>
-<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a>    <span class="k">if</span> <span class="n">i</span> <span class="o">%</span> <span class="mi">5</span> <span class="o">==</span> <span class="mi">4</span><span class="p">:</span>
-<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>        <span class="n">ranks</span> <span class="o">=</span> <span class="n">ranks</span><span class="o">.</span><span class="n">localCheckpoint</span><span class="p">()</span>     <span class="c1"># truncate lineage growth in long loops</span>
-<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a><span class="n">ranks</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">desc</span><span class="p">(</span><span class="s2">"pr"</span><span class="p">))</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="n">out_degree</span> <span class="o">=</span> <span class="n">edges</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"src"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s2">"*"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"out"</span><span class="p">))</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="n">links</span> <span class="o">=</span> <span class="n">edges</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">out_degree</span><span class="p">,</span> <span class="s2">"src"</span><span class="p">)</span><span class="o">.</span><span class="n">cache</span><span class="p">()</span>       <span class="c1"># each edge with its source's out-degree</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="c1"># Start: every page has the same score, 1/N</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="n">ranks</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.</span><span class="n">withColumnRenamed</span><span class="p">(</span><span class="s2">"src"</span><span class="p">,</span> <span class="s2">"node"</span><span class="p">)</span><span class="o">.</span><span class="n">withColumn</span><span class="p">(</span><span class="s2">"pr"</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">lit</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="n">N</span><span class="p">))</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="n">d</span> <span class="o">=</span> <span class="mf">0.85</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>
+<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">15</span><span class="p">):</span>
+<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a>    <span class="c1"># MAP: each edge carries PR(src) / out(src) to its destination</span>
+<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>    <span class="n">contrib</span> <span class="o">=</span> <span class="p">(</span><span class="n">links</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">ranks</span><span class="o">.</span><span class="n">withColumnRenamed</span><span class="p">(</span><span class="s2">"node"</span><span class="p">,</span> <span class="s2">"src"</span><span class="p">),</span> <span class="s2">"src"</span><span class="p">)</span>
+<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a>                    <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"dst"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"node"</span><span class="p">),</span>
+<a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a>                            <span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"pr"</span><span class="p">)</span> <span class="o">/</span> <span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"out"</span><span class="p">))</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"c"</span><span class="p">)))</span>
+<a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a>    <span class="c1"># REDUCE: each node adds up what it received, then applies the formula</span>
+<a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a>    <span class="n">ranks</span> <span class="o">=</span> <span class="p">(</span><span class="n">contrib</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"node"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="s2">"c"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"s"</span><span class="p">))</span>
+<a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a>                    <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s2">"node"</span><span class="p">,</span> <span class="p">((</span><span class="mi">1</span> <span class="o">-</span> <span class="n">d</span><span class="p">)</span> <span class="o">/</span> <span class="n">N</span> <span class="o">+</span> <span class="n">d</span> <span class="o">*</span> <span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"s"</span><span class="p">))</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"pr"</span><span class="p">)))</span>
+<a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a>    <span class="k">if</span> <span class="n">i</span> <span class="o">%</span> <span class="mi">5</span> <span class="o">==</span> <span class="mi">4</span><span class="p">:</span>
+<a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a>        <span class="n">ranks</span> <span class="o">=</span> <span class="n">ranks</span><span class="o">.</span><span class="n">localCheckpoint</span><span class="p">()</span>   <span class="c1"># cut the growing recipe every 5 rounds</span>
+<a id="__codelineno-4-23" name="__codelineno-4-23" href="#__codelineno-4-23"></a>
+<a id="__codelineno-4-24" name="__codelineno-4-24" href="#__codelineno-4-24"></a><span class="n">ranks</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">desc</span><span class="p">(</span><span class="s2">"pr"</span><span class="p">))</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
 </code></pre></div>
-<p>(Dangling nodes with no out-links leak rank in this simple version; production implementations redistribute it.)</p>
+<p><strong>Why <code>localCheckpoint</code>?</strong> Each round adds steps to the lineage (Chapter 7). After many rounds, the recipe becomes very long and slow to plan. A checkpoint saves the current result and starts a fresh, short recipe from there.</p>
+<p><strong>A simplification:</strong> pages with no outgoing links (dead ends) lose their score in this simple version. Real implementations share that lost score among all pages.</p>
 <h3 id="119-graphframes">11.9 GraphFrames<a class="headerlink" href="#119-graphframes" title="Permanent link">&para;</a></h3>
-<p>GraphFrames provides graph algorithms on Spark DataFrames: PageRank, connected components, label propagation (communities), shortest paths, triangle counts and <strong>motif finding</strong>.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c1"># pyspark --packages io.graphframes:graphframes-spark4_2.13:&lt;version&gt;  (check graphframes.io for current coordinates)</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">graphframes</span><span class="w"> </span><span class="kn">import</span> <span class="n">GraphFrame</span>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="n">v</span> <span class="o">=</span> <span class="n">deg</span><span class="o">.</span><span class="n">withColumnRenamed</span><span class="p">(</span><span class="s2">"node"</span><span class="p">,</span> <span class="s2">"id"</span><span class="p">)</span>
-<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="n">e</span> <span class="o">=</span> <span class="n">edges</span>
-<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="n">g</span> <span class="o">=</span> <span class="n">GraphFrame</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span>
+<p>GraphFrames gives you ready-made graph algorithms on top of Spark DataFrames: PageRank, connected components, communities, shortest paths, triangle counts and <strong>pattern search</strong>.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c1"># Start Spark with: --packages io.graphframes:graphframes-spark4_2.13:&lt;version&gt;</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="c1"># (check graphframes.io for the current package name)</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">graphframes</span><span class="w"> </span><span class="kn">import</span> <span class="n">GraphFrame</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="n">vertices</span> <span class="o">=</span> <span class="n">degree</span><span class="o">.</span><span class="n">withColumnRenamed</span><span class="p">(</span><span class="s2">"node"</span><span class="p">,</span> <span class="s2">"id"</span><span class="p">)</span>    <span class="c1"># GraphFrames expects an "id" column</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="n">g</span> <span class="o">=</span> <span class="n">GraphFrame</span><span class="p">(</span><span class="n">vertices</span><span class="p">,</span> <span class="n">edges</span><span class="p">)</span>                      <span class="c1"># edges must have "src" and "dst"</span>
 <a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>
 <a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="n">pr</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">pageRank</span><span class="p">(</span><span class="n">resetProbability</span><span class="o">=</span><span class="mf">0.15</span><span class="p">,</span> <span class="n">maxIter</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
 <a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="n">pr</span><span class="o">.</span><span class="n">vertices</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">desc</span><span class="p">(</span><span class="s2">"pagerank"</span><span class="p">))</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
 <a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>
-<a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="n">spark</span><span class="o">.</span><span class="n">sparkContext</span><span class="o">.</span><span class="n">setCheckpointDir</span><span class="p">(</span><span class="s2">"chk/graph"</span><span class="p">)</span>
-<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="n">cc</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">connectedComponents</span><span class="p">()</span>
-<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="n">cc</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"component"</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">desc</span><span class="p">(</span><span class="s2">"count"</span><span class="p">))</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
-<a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a>
-<a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a><span class="c1"># Motif: find reciprocal transfers a → b → a (possible money cycling)</span>
-<a id="__codelineno-5-16" name="__codelineno-5-16" href="#__codelineno-5-16"></a><span class="n">g</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"(a)-[e1]-&gt;(b); (b)-[e2]-&gt;(a)"</span><span class="p">)</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="s2">"a.id &lt; b.id"</span><span class="p">)</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+<a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="c1"># Connected components: groups of nodes that can all reach each other</span>
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="n">spark</span><span class="o">.</span><span class="n">sparkContext</span><span class="o">.</span><span class="n">setCheckpointDir</span><span class="p">(</span><span class="s2">"chk/graph"</span><span class="p">)</span>     <span class="c1"># required by this algorithm</span>
+<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="n">cc</span> <span class="o">=</span> <span class="n">g</span><span class="o">.</span><span class="n">connectedComponents</span><span class="p">()</span>
+<a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a><span class="n">cc</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"component"</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">desc</span><span class="p">(</span><span class="s2">"count"</span><span class="p">))</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+<a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a>
+<a id="__codelineno-5-16" name="__codelineno-5-16" href="#__codelineno-5-16"></a><span class="c1"># Pattern search: accounts that send money to each other (a → b and b → a)</span>
+<a id="__codelineno-5-17" name="__codelineno-5-17" href="#__codelineno-5-17"></a><span class="n">g</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"(a)-[e1]-&gt;(b); (b)-[e2]-&gt;(a)"</span><span class="p">)</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="s2">"a.id &lt; b.id"</span><span class="p">)</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </code></pre></div>
-<h3 id="1110-datasets-for-graph-labs">11.10 Datasets for graph labs<a class="headerlink" href="#1110-datasets-for-graph-labs" title="Permanent link">&para;</a></h3>
+<p><strong>About pattern search:</strong> the string <code>"(a)-[e1]-&gt;(b); (b)-[e2]-&gt;(a)"</code> describes a shape: an edge from a to b, and an edge back from b to a. In a transaction network, such back-and-forth transfers can be a sign of money cycling and are worth investigating.</p>
+<h3 id="1110-network-datasets-for-practice">11.10 Network datasets for practice<a class="headerlink" href="#1110-network-datasets-for-practice" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong>Wikipedia link graph</strong> (pagelinks dumps) — PageRank of articles in Kinyarwanda/Swahili Wikipedia.</li>
-<li><strong>SNAP collection</strong> (Stanford Large Network Dataset Collection) — social, web, road and citation networks from thousands to billions of edges.</li>
-<li><strong>OpenStreetMap roads</strong> for Rwanda (Geofabrik extract) → road graph; shortest paths to health facilities.</li>
-<li><strong>GitHub Archive</strong> events → developer–repository bipartite graph.</li>
-<li><strong>Synthetic mobile money graphs</strong> (PaySim-style simulators) for fraud motif detection without privacy risk.</li>
+<li><strong>Wikipedia link graph</strong> (the pagelinks dumps): PageRank of articles in Kinyarwanda or Swahili Wikipedia.</li>
+<li><strong>SNAP collection</strong> (Stanford Large Network Dataset Collection): social, web, road and citation networks, from thousands to billions of edges.</li>
+<li><strong>OpenStreetMap roads</strong> for Rwanda (from Geofabrik): build a road network and compute the shortest paths to health facilities.</li>
+<li><strong>GH Archive</strong> events: a network of developers and the projects they contribute to.</li>
+<li><strong>Simulated mobile money networks</strong> (PaySim-style): practise detecting fraud patterns without any privacy risk.</li>
 </ul>
-<h2 id="lab-11-kinyarwanda-wikipedia-text-and-links">Lab 11 — Kinyarwanda Wikipedia: text and links<a class="headerlink" href="#lab-11-kinyarwanda-wikipedia-text-and-links" title="Permanent link">&para;</a></h2>
+<h2 id="lab-11-kinyarwanda-wikipedia-its-text-and-its-links">Lab 11: Kinyarwanda Wikipedia, its text and its links<a class="headerlink" href="#lab-11-kinyarwanda-wikipedia-its-text-and-its-links" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Lab notebook</p>
+<p>Work through this lab in the notebook <strong><code>labs/notebooks/lab11_text_networks.ipynb</code></strong> from the course repository, or <a href="https://colab.research.google.com/github/seknewna/big-data-analytics-aims/blob/main/labs/notebooks/lab11_text_networks.ipynb">open it in Google Colab</a>. In class we do the core steps together; the steps below are the full lab, to finish on your own.</p>
+</div>
 <ol>
-<li>Download the <code>rwwiki</code> articles dump and page links (from dumps.wikimedia.org/rwwiki). Parse articles into <code>(id, title, text)</code> (the <code>mwxml</code> or <code>wikiextractor</code> tools help).</li>
-<li>Build a frequency-based Kinyarwanda stop-word list (top 100 tokens) and justify edits to it.</li>
-<li>Fit TF-IDF and LDA (k = 10). Label the topics.</li>
-<li>Detect near-duplicate or template-generated articles with MinHash LSH.</li>
-<li>Build the article link graph; compute PageRank with your own loop and with GraphFrames; compare the top 20.</li>
-<li>Repeat on Swahili (<code>swwiki</code>) and compare the most central articles between the two languages.</li>
+<li>Download the <code>rwwiki</code> article dump and the page links from dumps.wikimedia.org/rwwiki. Turn the articles into a table <code>(id, title, text)</code>. The <code>mwxml</code> or <code>wikiextractor</code> tools can help.</li>
+<li>Build a Kinyarwanda stop-word list from the 100 most frequent words. Explain any words you remove from or add to the list.</li>
+<li>Compute TF-IDF and run LDA with 10 topics. Give each topic a name.</li>
+<li>Find near-duplicate or template-based articles with MinHash LSH.</li>
+<li>Build the network of links between articles. Compute PageRank with your own loop and with GraphFrames, and compare the top 20.</li>
+<li>Repeat with Swahili (<code>swwiki</code>). How do the most central articles differ between the two languages?</li>
 </ol>
 <h2 id="check-yourself">Check yourself<a class="headerlink" href="#check-yourself" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Why does the hashing trick avoid a second pass over the data? What is the cost?</li>
+<li>Why does the hashing trick avoid a second pass over the data? What does it cost?</li>
 <li>Why does MinHash estimate Jaccard similarity?</li>
-<li>What causes skew in graph processing, and which PageRank step suffers?</li>
+<li>What causes skew in graph processing, and which step of PageRank suffers from it?</li>
 </ol>
+<details class="success">
+<summary>Answer to question 1</summary>
+<p>A dictionary must be built before counting, which means reading all the data once to collect the words. Hashing computes each word's column number directly from the word itself, so counting can start immediately. The cost: different words can share a column, and you cannot turn a column number back into a word.</p>
+</details>
 <h2 id="further-reading">Further reading<a class="headerlink" href="#further-reading" title="Permanent link">&para;</a></h2>
 <ul>
-<li><em>Mining of Massive Datasets</em>, Chapters 3 (similarity, LSH), 5 (link analysis), 10 (social graphs).</li>
-<li>Page, Brin, Motwani &amp; Winograd (1999). <em>The PageRank Citation Ranking</em>.</li>
-<li>Masakhane — community research on African-language NLP: <a href="https://www.masakhane.io/">masakhane.io</a></li>
+<li>Leskovec, Rajaraman and Ullman, <em>Mining of Massive Datasets</em>: Chapter 3 (similarity and LSH), Chapter 5 (link analysis), Chapter 10 (social networks).</li>
+<li>Page, Brin, Motwani and Winograd (1999). <em>The PageRank Citation Ranking</em>.</li>
+<li>Masakhane, a community doing research on African-language NLP: <a href="https://www.masakhane.io/">masakhane.io</a></li>
 <li>SNAP datasets: <a href="https://snap.stanford.edu/data/">snap.stanford.edu/data</a></li>
 </ul>
 
@@ -2069,7 +2189,7 @@ PR(v) = \frac{1-d}{N} + d \sum_{u \to v} \frac{PR(u)}{\text{out}(u)}.
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../10-geospatial/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. Geospatial &amp; satellite big data">
+          <a href="../10-geospatial/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. Maps and satellite data">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2079,20 +2199,20 @@ PR(v) = \frac{1-d}{N} + d \sum_{u \to v} \frac{PR(u)}{\text{out}(u)}.
                 Previous
               </span>
               <div class="md-ellipsis">
-                10. Geospatial & satellite big data
+                10. Maps and satellite data
               </div>
             </div>
           </a>
         
         
           
-          <a href="../12-pipelines-cloud/" class="md-footer__link md-footer__link--next" aria-label="Next: 12. Pipelines, orchestration &amp; the cloud">
+          <a href="../12-pipelines-cloud/" class="md-footer__link md-footer__link--next" aria-label="Next: 12. Pipelines and the cloud">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                12. Pipelines, orchestration & the cloud
+                12. Pipelines and the cloud
               </div>
             </div>
             <div class="md-footer__button md-icon">

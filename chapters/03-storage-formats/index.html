@@ -6,10 +6,10 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="From theory to practice — a Masters course at AIMS Rwanda">
+        <meta name="description" content="From theory to practice: a Masters course at AIMS Rwanda">
       
       
-        <meta name="author" content="AIMS Rwanda — Big Data Analytics">
+        <meta name="author" content="AIMS Rwanda, Big Data Analytics">
       
       
         <link rel="canonical" href="https://seknewna.github.io/big-data-analytics-aims/chapters/03-storage-formats/">
@@ -18,7 +18,7 @@
         <link rel="prev" href="../02-python-at-scale/">
       
       
-        <link rel="next" href="../04-distributed-computing/">
+        <link rel="next" href="../04-apis-scraping/">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>3. Storage, file formats & data lakes - Big Data Analytics with Python</title>
+        <title>3. Storing data well - Big Data Analytics with Python</title>
       
     
     
@@ -82,7 +82,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#3-storage-file-formats-data-lakes" class="md-skip">
+        <a href="#3-storing-data-well" class="md-skip">
           Skip to content
         </a>
       
@@ -116,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              3. Storage, file formats & data lakes
+              3. Storing data well
             
           </span>
         </div>
@@ -417,6 +417,8 @@
       
         
       
+        
+      
     
     
     
@@ -476,7 +478,7 @@
   <span class="md-ellipsis">
     
   
-    Syllabus & schedule
+    Syllabus and schedule
   
 
     
@@ -504,7 +506,35 @@
   <span class="md-ellipsis">
     
   
-    Environment setup
+    Setting up your computer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../before-day-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before day 1
   
 
     
@@ -535,6 +565,8 @@
   
     
     
+      
+        
       
         
       
@@ -689,7 +721,7 @@
   <span class="md-ellipsis">
     
   
-    3. Storage, file formats & data lakes
+    3. Storing data well
   
 
     
@@ -707,7 +739,7 @@
   <span class="md-ellipsis">
     
   
-    3. Storage, file formats & data lakes
+    3. Storing data well
   
 
     
@@ -733,10 +765,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#31-row-versus-column-storage" class="md-nav__link">
+  <a href="#31-rows-or-columns" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.1 Row versus column storage
+        3.1 Rows or columns?
       
     </span>
   </a>
@@ -755,22 +787,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#33-inside-parquet" class="md-nav__link">
+  <a href="#33-inside-a-parquet-file" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.3 Inside Parquet
+        3.3 Inside a Parquet file
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="3.3 Inside Parquet">
+    <nav class="md-nav" aria-label="3.3 Inside a Parquet file">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#benchmark-csv-versus-parquet" class="md-nav__link">
+  <a href="#benchmark-csv-against-parquet" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Benchmark: CSV versus Parquet
+        Benchmark: CSV against Parquet
       
     </span>
   </a>
@@ -783,10 +815,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#34-apache-arrow-the-common-language" class="md-nav__link">
+  <a href="#34-apache-arrow-a-common-language-for-tables" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.4 Apache Arrow: the common language
+        3.4 Apache Arrow: a common language for tables
       
     </span>
   </a>
@@ -794,22 +826,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#35-partitioning-datasets" class="md-nav__link">
+  <a href="#35-organising-data-into-folders-partitioning" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.5 Partitioning datasets
+        3.5 Organising data into folders: partitioning
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="3.5 Partitioning datasets">
+    <nav class="md-nav" aria-label="3.5 Organising data into folders: partitioning">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#choosing-partition-columns" class="md-nav__link">
+  <a href="#how-to-choose-partition-columns" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Choosing partition columns
+        How to choose partition columns
       
     </span>
   </a>
@@ -822,10 +854,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#36-where-files-live-from-hdfs-to-object-storage" class="md-nav__link">
+  <a href="#36-where-the-files-live" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.6 Where files live: from HDFS to object storage
+        3.6 Where the files live
       
     </span>
   </a>
@@ -844,10 +876,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#38-nosql-in-one-page" class="md-nav__link">
+  <a href="#38-nosql-databases-in-one-page" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.8 NoSQL in one page
+        3.8 NoSQL databases in one page
       
     </span>
   </a>
@@ -855,10 +887,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab-3-formats-in-practice" class="md-nav__link">
+  <a href="#lab-3-file-formats-in-practice" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 3 — Formats in practice
+        Lab 3: File formats in practice
       
     </span>
   </a>
@@ -903,14 +935,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../04-distributed-computing/" class="md-nav__link">
+      <a href="../04-apis-scraping/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Distributed computing & MapReduce
+    4. Collecting data: APIs and web scraping
   
 
     
@@ -931,14 +963,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../05-polars-duckdb-dask/" class="md-nav__link">
+      <a href="../05-distributed-computing/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Polars, DuckDB & Dask
+    5. Distributed computing and MapReduce
   
 
     
@@ -959,14 +991,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../06-spark-fundamentals/" class="md-nav__link">
+      <a href="../06-polars-duckdb-dask/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Apache Spark fundamentals
+    6. Polars, DuckDB and Dask
   
 
     
@@ -987,14 +1019,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-spark-sql-performance/" class="md-nav__link">
+      <a href="../07-spark-fundamentals/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Spark SQL & performance tuning
+    7. Apache Spark basics
   
 
     
@@ -1015,14 +1047,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../08-ml-at-scale/" class="md-nav__link">
+      <a href="../08-spark-sql-performance/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. Machine learning at scale
+    8. Spark SQL and making Spark fast
   
 
     
@@ -1050,7 +1082,7 @@
   <span class="md-ellipsis">
     
   
-    9. Streaming analytics
+    9. Streaming data
   
 
     
@@ -1078,7 +1110,7 @@
   <span class="md-ellipsis">
     
   
-    10. Geospatial & satellite big data
+    10. Maps and satellite data
   
 
     
@@ -1106,7 +1138,7 @@
   <span class="md-ellipsis">
     
   
-    11. Text & graph analytics at scale
+    11. Text and networks
   
 
     
@@ -1134,7 +1166,7 @@
   <span class="md-ellipsis">
     
   
-    12. Pipelines, orchestration & the cloud
+    12. Pipelines and the cloud
   
 
     
@@ -1162,7 +1194,35 @@
   <span class="md-ellipsis">
     
   
-    13. Ethics, privacy & governance
+    13. Ethics, privacy and the law
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14-ml-at-scale-optional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Optional: machine learning at scale
   
 
     
@@ -1276,7 +1336,7 @@
   <span class="md-ellipsis">
     
   
-    A1 Formats & single-node engines
+    A1 File formats and fast tools
   
 
     
@@ -1304,7 +1364,7 @@
   <span class="md-ellipsis">
     
   
-    A2 MapReduce & Spark
+    A2 MapReduce and Spark
   
 
     
@@ -1325,14 +1385,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a3-ml/" class="md-nav__link">
+      <a href="../../assignments/a3-streaming/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A3 Machine learning at scale
+    A3 Streaming
   
 
     
@@ -1353,42 +1413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a4-streaming/" class="md-nav__link">
+      <a href="../../assignments/a4-geospatial/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A4 Streaming
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../assignments/a5-geospatial/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    A5 Geospatial Rwanda
+    A4 Geospatial data for Rwanda
   
 
     
@@ -1417,6 +1449,34 @@
     
   
     Capstone project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assignments/optional-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Optional machine learning exercise
   
 
     
@@ -1513,7 +1573,7 @@
   <span class="md-ellipsis">
     
   
-    Big data sources
+    Where to find big data
   
 
     
@@ -1645,10 +1705,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#31-row-versus-column-storage" class="md-nav__link">
+  <a href="#31-rows-or-columns" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.1 Row versus column storage
+        3.1 Rows or columns?
       
     </span>
   </a>
@@ -1667,22 +1727,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#33-inside-parquet" class="md-nav__link">
+  <a href="#33-inside-a-parquet-file" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.3 Inside Parquet
+        3.3 Inside a Parquet file
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="3.3 Inside Parquet">
+    <nav class="md-nav" aria-label="3.3 Inside a Parquet file">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#benchmark-csv-versus-parquet" class="md-nav__link">
+  <a href="#benchmark-csv-against-parquet" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Benchmark: CSV versus Parquet
+        Benchmark: CSV against Parquet
       
     </span>
   </a>
@@ -1695,10 +1755,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#34-apache-arrow-the-common-language" class="md-nav__link">
+  <a href="#34-apache-arrow-a-common-language-for-tables" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.4 Apache Arrow: the common language
+        3.4 Apache Arrow: a common language for tables
       
     </span>
   </a>
@@ -1706,22 +1766,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#35-partitioning-datasets" class="md-nav__link">
+  <a href="#35-organising-data-into-folders-partitioning" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.5 Partitioning datasets
+        3.5 Organising data into folders: partitioning
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="3.5 Partitioning datasets">
+    <nav class="md-nav" aria-label="3.5 Organising data into folders: partitioning">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#choosing-partition-columns" class="md-nav__link">
+  <a href="#how-to-choose-partition-columns" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Choosing partition columns
+        How to choose partition columns
       
     </span>
   </a>
@@ -1734,10 +1794,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#36-where-files-live-from-hdfs-to-object-storage" class="md-nav__link">
+  <a href="#36-where-the-files-live" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.6 Where files live: from HDFS to object storage
+        3.6 Where the files live
       
     </span>
   </a>
@@ -1756,10 +1816,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#38-nosql-in-one-page" class="md-nav__link">
+  <a href="#38-nosql-databases-in-one-page" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.8 NoSQL in one page
+        3.8 NoSQL databases in one page
       
     </span>
   </a>
@@ -1767,10 +1827,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab-3-formats-in-practice" class="md-nav__link">
+  <a href="#lab-3-file-formats-in-practice" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 3 — Formats in practice
+        Lab 3: File formats in practice
       
     </span>
   </a>
@@ -1824,20 +1884,21 @@
   
 
 
-<h1 id="3-storage-file-formats-data-lakes">3. Storage, file formats &amp; data lakes<a class="headerlink" href="#3-storage-file-formats-data-lakes" title="Permanent link">&para;</a></h1>
+<h1 id="3-storing-data-well">3. Storing data well<a class="headerlink" href="#3-storing-data-well" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
-<p class="admonition-title">Learning objectives</p>
+<p class="admonition-title">What you will learn</p>
 <ul>
-<li>Compare row-oriented and column-oriented storage and know when each wins.</li>
-<li>Explain how Parquet achieves small files and fast queries (encoding, compression, row groups, statistics).</li>
-<li>Use Apache Arrow as a zero-copy bridge between tools.</li>
-<li>Design a partitioned dataset and avoid the "small files problem".</li>
-<li>Distinguish data warehouses, data lakes and lakehouses; know what Delta Lake and Iceberg add.</li>
-<li>Recognise the main families of NoSQL databases.</li>
+<li>The difference between storing data by rows and by columns, and when each is better.</li>
+<li>How Parquet files stay small and fast.</li>
+<li>How Apache Arrow lets different tools share data without copying.</li>
+<li>How to organise a large dataset into folders (partitioning), and the "small files problem".</li>
+<li>What data warehouses, data lakes and lakehouses are.</li>
+<li>The main families of NoSQL databases.</li>
 </ul>
 </div>
-<h2 id="31-row-versus-column-storage">3.1 Row versus column storage<a class="headerlink" href="#31-row-versus-column-storage" title="Permanent link">&para;</a></h2>
-<p>Consider a table of mobile money transactions:</p>
+<p>How you store data decides how fast you can analyse it. The same data can take 10 minutes to read as CSV and 10 seconds as Parquet.</p>
+<h2 id="31-rows-or-columns">3.1 Rows or columns?<a class="headerlink" href="#31-rows-or-columns" title="Permanent link">&para;</a></h2>
+<p>Imagine a table of mobile money transactions:</p>
 <table>
 <thead>
 <tr>
@@ -1846,7 +1907,7 @@
 <th>receiver</th>
 <th>amount</th>
 <th>district</th>
-<th>ts</th>
+<th>time</th>
 </tr>
 </thead>
 <tbody>
@@ -1860,198 +1921,243 @@
 </tr>
 </tbody>
 </table>
-<p><strong>Row-oriented</strong> (CSV, JSON lines, Avro, PostgreSQL pages) stores whole records together:
-<code>1,A,B,5000,Gasabo,... | 2,C,D,1200,Huye,... | ...</code></p>
-<p><strong>Column-oriented</strong> (Parquet, ORC, Arrow, DuckDB, data warehouses) stores each column together:
-<code>1,2,3,... | A,C,... | B,D,... | 5000,1200,... | Gasabo,Huye,...</code></p>
+<p>There are two ways to write this table to disk.</p>
+<p><strong>Row by row</strong> (used by CSV, JSON and databases like PostgreSQL). Each transaction is kept together:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>1, A, B, 5000, Gasabo, ...   |   2, C, D, 1200, Huye, ...   |   3, ...
+</code></pre></div>
+<p><strong>Column by column</strong> (used by Parquet, Arrow, DuckDB and data warehouses). Each column is kept together:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>1, 2, 3, ...   |   A, C, ...   |   B, D, ...   |   5000, 1200, ...   |   Gasabo, Huye, ...
+</code></pre></div>
+<p>Which is better depends on what you do with the data:</p>
 <table>
 <thead>
 <tr>
-<th>Workload</th>
-<th>Winner</th>
+<th>What you want to do</th>
+<th>Better choice</th>
 <th>Why</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Insert/update one transaction (OLTP)</td>
-<td>Row</td>
-<td>Write one contiguous record</td>
+<td>Record or update one transaction</td>
+<td>Rows</td>
+<td>The whole record is in one place, so one write is enough</td>
 </tr>
 <tr>
-<td><code>SELECT district, SUM(amount) GROUP BY district</code> over 1 billion rows (OLAP)</td>
-<td>Column</td>
-<td>Read 2 of 6 columns; similar values compress well; vectorised CPU loops</td>
+<td>Total amount per district over 1 billion transactions</td>
+<td>Columns</td>
+<td>You only read 2 of the 6 columns. Similar values sit together and compress well</td>
 </tr>
 </tbody>
 </table>
-<p>Analytics is overwhelmingly OLAP, so big data storage is overwhelmingly columnar.</p>
+<p>Database people call the first kind of work <strong>OLTP</strong> (many small transactions) and the second <strong>OLAP</strong> (big analytical questions). Data analysis is almost always OLAP. That is why big data storage is almost always <strong>columnar</strong>.</p>
 <h2 id="32-comparing-file-formats">3.2 Comparing file formats<a class="headerlink" href="#32-comparing-file-formats" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
 <th>Format</th>
-<th>Layout</th>
-<th>Schema</th>
-<th>Compression</th>
-<th>Splittable</th>
+<th>Stored by</th>
+<th>Knows its column types?</th>
+<th>Compresses well?</th>
+<th>Can be split for parallel reading?</th>
 <th>Typical use</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>CSV</td>
-<td>Row, text</td>
-<td>None (inferred)</td>
-<td>Poor (gzip makes it non-splittable)</td>
-<td>Yes if uncompressed</td>
-<td>Exchange, small data</td>
+<td>Rows, as text</td>
+<td>No, they must be guessed</td>
+<td>Poorly</td>
+<td>Yes, unless gzipped</td>
+<td>Sharing small data</td>
 </tr>
 <tr>
 <td>JSON / JSON Lines</td>
-<td>Row, text</td>
-<td>Self-describing, nested</td>
-<td>Poor</td>
-<td>JSONL yes</td>
-<td>APIs, logs</td>
+<td>Rows, as text</td>
+<td>Partly; allows nested data</td>
+<td>Poorly</td>
+<td>JSON Lines: yes</td>
+<td>Web APIs, logs</td>
 </tr>
 <tr>
 <td>Avro</td>
-<td>Row, binary</td>
-<td>Embedded, evolvable</td>
-<td>Good</td>
+<td>Rows, binary</td>
 <td>Yes</td>
-<td>Kafka messages, write-heavy pipelines</td>
+<td>Well</td>
+<td>Yes</td>
+<td>Streaming messages (Kafka)</td>
 </tr>
 <tr>
-<td>Parquet</td>
-<td>Column, binary</td>
-<td>Embedded, nested</td>
-<td>Excellent</td>
-<td>Yes (row groups)</td>
-<td>Analytics — the default choice</td>
+<td><strong>Parquet</strong></td>
+<td><strong>Columns, binary</strong></td>
+<td><strong>Yes, including nested data</strong></td>
+<td><strong>Very well</strong></td>
+<td><strong>Yes</strong></td>
+<td><strong>Analysis: the default choice</strong></td>
 </tr>
 <tr>
 <td>ORC</td>
-<td>Column, binary</td>
-<td>Embedded</td>
-<td>Excellent</td>
+<td>Columns, binary</td>
 <td>Yes</td>
-<td>Hive ecosystems</td>
+<td>Very well</td>
+<td>Yes</td>
+<td>Older Hadoop/Hive systems</td>
 </tr>
 <tr>
 <td>Arrow IPC / Feather</td>
-<td>Column, binary, in-memory layout</td>
-<td>Embedded</td>
-<td>Optional (LZ4/ZSTD)</td>
+<td>Columns, in memory layout</td>
 <td>Yes</td>
-<td>Fast interchange between processes</td>
+<td>Optional</td>
+<td>Yes</td>
+<td>Fast hand-over between programs</td>
 </tr>
 </tbody>
 </table>
-<p>"Splittable" matters: a 10 GB file that can be split lets 80 workers read it in parallel; a single <code>.csv.gz</code> must be decompressed by one worker from start to end (Amdahl's serial part!).</p>
-<h2 id="33-inside-parquet">3.3 Inside Parquet<a class="headerlink" href="#33-inside-parquet" title="Permanent link">&para;</a></h2>
+<p><strong>Why "splittable" matters.</strong> Say you have one 10 GB file. If it can be split, 80 workers can each read a piece at the same time. A single <code>.csv.gz</code> file cannot be split: one worker must unzip it from start to end while the others wait. Remember Amdahl's law from Chapter 1? That one worker is the part that cannot be shared.</p>
+<h2 id="33-inside-a-parquet-file">3.3 Inside a Parquet file<a class="headerlink" href="#33-inside-a-parquet-file" title="Permanent link">&para;</a></h2>
 <pre class="mermaid"><code>flowchart TB
-    F[Parquet file] --&gt; RG1[Row group 1&lt;br/&gt;~128 MB of rows]
+    F[Parquet file] --&gt; RG1[Row group 1&lt;br/&gt;a block of rows, often ~128 MB]
     F --&gt; RG2[Row group 2]
-    F --&gt; FT[Footer: schema +&lt;br/&gt;min/max/null stats per column chunk]
-    RG1 --&gt; C1[Column chunk: amount&lt;br/&gt;pages, encoded + compressed]
+    F --&gt; FT[Footer: column types,&lt;br/&gt;plus min/max values for each block]
+    RG1 --&gt; C1[Column chunk: amount&lt;br/&gt;encoded and compressed]
     RG1 --&gt; C2[Column chunk: district]</code></pre>
-<p>Four ideas make Parquet fast and small:</p>
+<p>A Parquet file is cut into <strong>row groups</strong> (blocks of rows). Inside each row group, every column is stored separately. At the end of the file, a <strong>footer</strong> describes everything.</p>
+<p>Four tricks make Parquet fast and small:</p>
 <ol>
-<li><strong>Encoding.</strong> <em>Dictionary encoding</em> replaces repeated strings ("Gasabo", "Gasabo", "Huye") by small integers plus a dictionary. <em>Run-length encoding</em> stores "Gasabo × 5000". <em>Delta encoding</em> stores differences of sorted timestamps.</li>
-<li><strong>Compression</strong> on top (Snappy — fast; ZSTD — smaller; GZIP — legacy).</li>
-<li><strong>Column pruning (projection pushdown).</strong> Read only the requested columns.</li>
-<li><strong>Predicate pushdown with statistics.</strong> Each column chunk stores min/max. A query <code>WHERE ts &gt;= '2024-06-01'</code> skips row groups whose max timestamp is earlier — without reading them. Sorting data by commonly filtered columns makes this dramatically more effective.</li>
-</ol>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pyarrow.parquet</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pq</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">pf</span> <span class="o">=</span> <span class="n">pq</span><span class="o">.</span><span class="n">ParquetFile</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">pf</span><span class="o">.</span><span class="n">schema_arrow</span><span class="p">)</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nb">print</span><span class="p">(</span><span class="n">pf</span><span class="o">.</span><span class="n">metadata</span><span class="p">)</span>                       <span class="c1"># rows, row groups, created_by</span>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="n">rg</span> <span class="o">=</span> <span class="n">pf</span><span class="o">.</span><span class="n">metadata</span><span class="o">.</span><span class="n">row_group</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="n">col</span> <span class="o">=</span> <span class="n">rg</span><span class="o">.</span><span class="n">column</span><span class="p">(</span><span class="n">rg</span><span class="o">.</span><span class="n">num_columns</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="nb">print</span><span class="p">(</span><span class="n">col</span><span class="o">.</span><span class="n">path_in_schema</span><span class="p">,</span> <span class="n">col</span><span class="o">.</span><span class="n">compression</span><span class="p">,</span> <span class="n">col</span><span class="o">.</span><span class="n">statistics</span><span class="p">)</span>
-</code></pre></div>
-<h3 id="benchmark-csv-versus-parquet">Benchmark: CSV versus Parquet<a class="headerlink" href="#benchmark-csv-versus-parquet" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span><span class="o">,</span><span class="w"> </span><span class="nn">time</span><span class="o">,</span><span class="w"> </span><span class="nn">os</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">df</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s2">"data/trips.csv"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="k">for</span> <span class="n">codec</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"snappy"</span><span class="p">,</span> <span class="s2">"zstd"</span><span class="p">,</span> <span class="s2">"gzip"</span><span class="p">):</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">df</span><span class="o">.</span><span class="n">to_parquet</span><span class="p">(</span><span class="sa">f</span><span class="s2">"data/trips_</span><span class="si">{</span><span class="n">codec</span><span class="si">}</span><span class="s2">.parquet"</span><span class="p">,</span> <span class="n">compression</span><span class="o">=</span><span class="n">codec</span><span class="p">)</span>
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
-<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"data/trips.csv"</span><span class="p">,</span> <span class="s2">"data/trips_snappy.parquet"</span><span class="p">,</span>
-<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>          <span class="s2">"data/trips_zstd.parquet"</span><span class="p">,</span> <span class="s2">"data/trips_gzip.parquet"</span><span class="p">]:</span>
-<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    <span class="n">t0</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="k">if</span> <span class="n">f</span><span class="o">.</span><span class="n">endswith</span><span class="p">(</span><span class="s2">".csv"</span><span class="p">):</span>
-<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>        <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">usecols</span><span class="o">=</span><span class="p">[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">])</span>
-<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>    <span class="k">else</span><span class="p">:</span>
-<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>        <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">])</span>
-<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">f</span><span class="si">:</span><span class="s2">32s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">getsize</span><span class="p">(</span><span class="n">f</span><span class="p">)</span><span class="o">/</span><span class="mf">1e6</span><span class="si">:</span><span class="s2">8.1f</span><span class="si">}</span><span class="s2"> MB  </span><span class="si">{</span><span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span><span class="o">-</span><span class="n">t0</span><span class="si">:</span><span class="s2">6.2f</span><span class="si">}</span><span class="s2"> s"</span><span class="p">)</span>
-</code></pre></div>
-<p>Typical result: Parquet is 5–10× smaller and 10–50× faster to read two columns.</p>
-<h2 id="34-apache-arrow-the-common-language">3.4 Apache Arrow: the common language<a class="headerlink" href="#34-apache-arrow-the-common-language" title="Permanent link">&para;</a></h2>
-<p>Before Arrow, moving data from pandas to Spark meant serialising every value. <strong>Apache Arrow</strong> defines a standard <em>in-memory</em> columnar format. Tools that speak Arrow (pandas, Polars, DuckDB, Spark, R, Julia) can share data with little or no copying.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pyarrow</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pa</span><span class="o">,</span><span class="w"> </span><span class="nn">pyarrow.compute</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pc</span><span class="o">,</span><span class="w"> </span><span class="nn">polars</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pl</span><span class="o">,</span><span class="w"> </span><span class="nn">duckdb</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="n">table</span> <span class="o">=</span> <span class="n">pq</span><span class="o">.</span><span class="n">read_table</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">])</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">pc</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">table</span><span class="p">[</span><span class="s2">"fare_amount"</span><span class="p">]))</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="n">pl_df</span> <span class="o">=</span> <span class="n">pl</span><span class="o">.</span><span class="n">from_arrow</span><span class="p">(</span><span class="n">table</span><span class="p">)</span>                                  <span class="c1"># zero-copy where possible</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="nb">print</span><span class="p">(</span><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"SELECT PULocationID, avg(fare_amount) FROM table GROUP BY 1 LIMIT 5"</span><span class="p">))</span>
-</code></pre></div>
-<p>DuckDB can query the local Python variable <code>table</code> directly — that is Arrow at work. In Spark, setting <code>spark.sql.execution.arrow.pyspark.enabled=true</code> speeds up <code>toPandas()</code> and pandas UDFs.</p>
-<h2 id="35-partitioning-datasets">3.5 Partitioning datasets<a class="headerlink" href="#35-partitioning-datasets" title="Permanent link">&para;</a></h2>
-<p>A <strong>partitioned dataset</strong> is a directory tree where folder names encode column values (Hive-style):</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>trips/
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>├── year=2024/
-<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>│   ├── month=01/part-0.parquet
-<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>│   ├── month=02/part-0.parquet
-<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>│   └── ...
-<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>└── year=2025/...
-</code></pre></div>
-<p>A query filtering <code>year=2024 AND month=02</code> reads one folder — <strong>partition pruning</strong>.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pyarrow.dataset</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">ds</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">df</span><span class="p">[</span><span class="s2">"year"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">tpep_pickup_datetime</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">year</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="n">df</span><span class="p">[</span><span class="s2">"month"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">tpep_pickup_datetime</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">month</span>
-<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="n">pq</span><span class="o">.</span><span class="n">write_to_dataset</span><span class="p">(</span><span class="n">pa</span><span class="o">.</span><span class="n">Table</span><span class="o">.</span><span class="n">from_pandas</span><span class="p">(</span><span class="n">df</span><span class="p">),</span> <span class="n">root_path</span><span class="o">=</span><span class="s2">"data/trips_part"</span><span class="p">,</span>
-<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>                    <span class="n">partition_cols</span><span class="o">=</span><span class="p">[</span><span class="s2">"year"</span><span class="p">,</span> <span class="s2">"month"</span><span class="p">])</span>
-<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>
-<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="n">dataset</span> <span class="o">=</span> <span class="n">ds</span><span class="o">.</span><span class="n">dataset</span><span class="p">(</span><span class="s2">"data/trips_part"</span><span class="p">,</span> <span class="nb">format</span><span class="o">=</span><span class="s2">"parquet"</span><span class="p">,</span> <span class="n">partitioning</span><span class="o">=</span><span class="s2">"hive"</span><span class="p">)</span>
-<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="n">feb</span> <span class="o">=</span> <span class="n">dataset</span><span class="o">.</span><span class="n">to_table</span><span class="p">(</span><span class="nb">filter</span><span class="o">=</span><span class="p">(</span><span class="n">ds</span><span class="o">.</span><span class="n">field</span><span class="p">(</span><span class="s2">"month"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span><span class="p">),</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"fare_amount"</span><span class="p">])</span>
-</code></pre></div>
-<h3 id="choosing-partition-columns">Choosing partition columns<a class="headerlink" href="#choosing-partition-columns" title="Permanent link">&para;</a></h3>
-<ul>
-<li>Partition on columns that appear in <strong>most filters</strong> and have <strong>low-to-moderate cardinality</strong> (date, country, district).</li>
-<li>Never partition on high-cardinality columns (user ID, transaction ID): you create millions of tiny files.</li>
-<li>Target files of <strong>~100 MB–1 GB</strong>. Thousands of 1 KB files is the <strong>small files problem</strong>: listing and opening files dominates the runtime, and metadata overloads the storage system.</li>
+<li><strong>Smart encoding.</strong><ul>
+<li><em>Dictionary encoding:</em> "Gasabo", "Gasabo", "Huye" becomes 0, 0, 1 plus a small dictionary {0: Gasabo, 1: Huye}.</li>
+<li><em>Run-length encoding:</em> instead of "Gasabo" 5,000 times, store "Gasabo × 5000".</li>
+<li><em>Delta encoding:</em> for sorted times, store only the small differences between them.</li>
 </ul>
-<h2 id="36-where-files-live-from-hdfs-to-object-storage">3.6 Where files live: from HDFS to object storage<a class="headerlink" href="#36-where-files-live-from-hdfs-to-object-storage" title="Permanent link">&para;</a></h2>
+</li>
+<li><strong>Compression</strong> on top of that: Snappy (fast), ZSTD (smaller files) or GZIP (older).</li>
+<li><strong>Reading only some columns.</strong> If your question uses 2 columns, Parquet reads 2 columns. This is called <strong>projection pushdown</strong>.</li>
+<li><strong>Skipping blocks.</strong> The footer stores the smallest and largest value of each column in each row group. For a question like "trips after 1 June", any row group whose latest date is in May is skipped without being read. This is called <strong>predicate pushdown</strong>. It works best when the data is sorted by the column you filter on.</li>
+</ol>
+<p>You can look inside a Parquet file with PyArrow:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pyarrow.parquet</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pq</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="n">pf</span> <span class="o">=</span> <span class="n">pq</span><span class="o">.</span><span class="n">ParquetFile</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">pf</span><span class="o">.</span><span class="n">schema_arrow</span><span class="p">)</span>            <span class="c1"># the column names and types</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="nb">print</span><span class="p">(</span><span class="n">pf</span><span class="o">.</span><span class="n">metadata</span><span class="p">)</span>                <span class="c1"># number of rows, number of row groups, etc.</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="n">rg</span> <span class="o">=</span> <span class="n">pf</span><span class="o">.</span><span class="n">metadata</span><span class="o">.</span><span class="n">row_group</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>     <span class="c1"># the first row group</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="n">col</span> <span class="o">=</span> <span class="n">rg</span><span class="o">.</span><span class="n">column</span><span class="p">(</span><span class="n">rg</span><span class="o">.</span><span class="n">num_columns</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="nb">print</span><span class="p">(</span><span class="n">col</span><span class="o">.</span><span class="n">path_in_schema</span><span class="p">)</span>         <span class="c1"># which column this is</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="nb">print</span><span class="p">(</span><span class="n">col</span><span class="o">.</span><span class="n">compression</span><span class="p">)</span>            <span class="c1"># how it is compressed</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="nb">print</span><span class="p">(</span><span class="n">col</span><span class="o">.</span><span class="n">statistics</span><span class="p">)</span>             <span class="c1"># min, max and number of missing values</span>
+</code></pre></div>
+<p>None of this reads the actual data. It only reads the small footer, which is why it is instant even for huge files.</p>
+<h3 id="benchmark-csv-against-parquet">Benchmark: CSV against Parquet<a class="headerlink" href="#benchmark-csv-against-parquet" title="Permanent link">&para;</a></h3>
+<p>Let's measure the difference ourselves:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="c1"># Save the same data in several formats</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="n">df</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s2">"data/trips.csv"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="k">for</span> <span class="n">codec</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"snappy"</span><span class="p">,</span> <span class="s2">"zstd"</span><span class="p">,</span> <span class="s2">"gzip"</span><span class="p">):</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>    <span class="n">df</span><span class="o">.</span><span class="n">to_parquet</span><span class="p">(</span><span class="sa">f</span><span class="s2">"data/trips_</span><span class="si">{</span><span class="n">codec</span><span class="si">}</span><span class="s2">.parquet"</span><span class="p">,</span> <span class="n">compression</span><span class="o">=</span><span class="n">codec</span><span class="p">)</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="c1"># Read back only two columns from each file and time it</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="n">files</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"data/trips.csv"</span><span class="p">,</span> <span class="s2">"data/trips_snappy.parquet"</span><span class="p">,</span>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a>         <span class="s2">"data/trips_zstd.parquet"</span><span class="p">,</span> <span class="s2">"data/trips_gzip.parquet"</span><span class="p">]</span>
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">files</span><span class="p">:</span>
+<a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a>    <span class="n">start</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span>
+<a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a>    <span class="k">if</span> <span class="n">f</span><span class="o">.</span><span class="n">endswith</span><span class="p">(</span><span class="s2">".csv"</span><span class="p">):</span>
+<a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a>        <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">usecols</span><span class="o">=</span><span class="p">[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">])</span>
+<a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a>    <span class="k">else</span><span class="p">:</span>
+<a id="__codelineno-3-20" name="__codelineno-3-20" href="#__codelineno-3-20"></a>        <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">])</span>
+<a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a>    <span class="n">seconds</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span> <span class="o">-</span> <span class="n">start</span>
+<a id="__codelineno-3-22" name="__codelineno-3-22" href="#__codelineno-3-22"></a>    <span class="n">size_mb</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">getsize</span><span class="p">(</span><span class="n">f</span><span class="p">)</span> <span class="o">/</span> <span class="mf">1e6</span>
+<a id="__codelineno-3-23" name="__codelineno-3-23" href="#__codelineno-3-23"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">f</span><span class="si">:</span><span class="s2">30s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">size_mb</span><span class="si">:</span><span class="s2">8.1f</span><span class="si">}</span><span class="s2"> MB  </span><span class="si">{</span><span class="n">seconds</span><span class="si">:</span><span class="s2">6.2f</span><span class="si">}</span><span class="s2"> s"</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>What you will usually see:</strong> Parquet files are 5 to 10 times smaller than CSV, and reading two columns is 10 to 50 times faster. CSV must read every character of every row, even the columns you do not want.</p>
+<h2 id="34-apache-arrow-a-common-language-for-tables">3.4 Apache Arrow: a common language for tables<a class="headerlink" href="#34-apache-arrow-a-common-language-for-tables" title="Permanent link">&para;</a></h2>
+<p>Before Arrow, moving a table from pandas to Spark meant converting every value, one by one. It was slow.</p>
+<p><strong>Apache Arrow</strong> defines one standard way to lay out a table in memory, column by column. When two tools both understand Arrow (pandas, Polars, DuckDB, Spark, R and Julia all do), they can share the same memory with little or no copying.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pyarrow.parquet</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pq</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pyarrow.compute</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pc</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">polars</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pl</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="kn">import</span><span class="w"> </span><span class="nn">duckdb</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="c1"># Read two columns into an Arrow table</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="n">table</span> <span class="o">=</span> <span class="n">pq</span><span class="o">.</span><span class="n">read_table</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">,</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>                      <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">])</span>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="nb">print</span><span class="p">(</span><span class="n">pc</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">table</span><span class="p">[</span><span class="s2">"fare_amount"</span><span class="p">]))</span>       <span class="c1"># compute directly on Arrow</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="n">pl_df</span> <span class="o">=</span> <span class="n">pl</span><span class="o">.</span><span class="n">from_arrow</span><span class="p">(</span><span class="n">table</span><span class="p">)</span>               <span class="c1"># hand the table to Polars, almost free</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>
+<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="c1"># DuckDB can query the Python variable `table` by its name</span>
+<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="nb">print</span><span class="p">(</span><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"SELECT PULocationID, avg(fare_amount) FROM table GROUP BY 1 LIMIT 5"</span><span class="p">))</span>
+</code></pre></div>
+<p><strong>Notice the last line:</strong> DuckDB runs SQL directly on the Python variable called <code>table</code>. This is possible because both use Arrow. In Spark, the setting <code>spark.sql.execution.arrow.pyspark.enabled=true</code> uses Arrow to speed up <code>toPandas()</code>.</p>
+<h2 id="35-organising-data-into-folders-partitioning">3.5 Organising data into folders: partitioning<a class="headerlink" href="#35-organising-data-into-folders-partitioning" title="Permanent link">&para;</a></h2>
+<p>A big dataset is usually not one file. It is a tree of folders, where the <strong>folder names tell you the values inside</strong>. This style is called Hive-style partitioning:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>trips/
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>├── year=2024/
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>│   ├── month=01/part-0.parquet
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>│   ├── month=02/part-0.parquet
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>│   └── ...
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>└── year=2025/
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>    └── ...
+</code></pre></div>
+<p>If you ask for <code>year=2024 AND month=02</code>, the tool opens just one folder and ignores the rest. This is called <strong>partition pruning</strong>.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pyarrow</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pa</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pyarrow.dataset</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">ds</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="c1"># Add year and month columns, then write one folder per (year, month)</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="n">df</span><span class="p">[</span><span class="s2">"year"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">tpep_pickup_datetime</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">year</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="n">df</span><span class="p">[</span><span class="s2">"month"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">tpep_pickup_datetime</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">month</span>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="n">pq</span><span class="o">.</span><span class="n">write_to_dataset</span><span class="p">(</span><span class="n">pa</span><span class="o">.</span><span class="n">Table</span><span class="o">.</span><span class="n">from_pandas</span><span class="p">(</span><span class="n">df</span><span class="p">),</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a>                    <span class="n">root_path</span><span class="o">=</span><span class="s2">"data/trips_part"</span><span class="p">,</span>
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a>                    <span class="n">partition_cols</span><span class="o">=</span><span class="p">[</span><span class="s2">"year"</span><span class="p">,</span> <span class="s2">"month"</span><span class="p">])</span>
+<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a>
+<a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a><span class="c1"># Open the whole folder tree as one dataset</span>
+<a id="__codelineno-6-12" name="__codelineno-6-12" href="#__codelineno-6-12"></a><span class="n">dataset</span> <span class="o">=</span> <span class="n">ds</span><span class="o">.</span><span class="n">dataset</span><span class="p">(</span><span class="s2">"data/trips_part"</span><span class="p">,</span> <span class="nb">format</span><span class="o">=</span><span class="s2">"parquet"</span><span class="p">,</span> <span class="n">partitioning</span><span class="o">=</span><span class="s2">"hive"</span><span class="p">)</span>
+<a id="__codelineno-6-13" name="__codelineno-6-13" href="#__codelineno-6-13"></a>
+<a id="__codelineno-6-14" name="__codelineno-6-14" href="#__codelineno-6-14"></a><span class="c1"># Only the month=2 folders are read</span>
+<a id="__codelineno-6-15" name="__codelineno-6-15" href="#__codelineno-6-15"></a><span class="n">feb</span> <span class="o">=</span> <span class="n">dataset</span><span class="o">.</span><span class="n">to_table</span><span class="p">(</span><span class="nb">filter</span><span class="o">=</span><span class="p">(</span><span class="n">ds</span><span class="o">.</span><span class="n">field</span><span class="p">(</span><span class="s2">"month"</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span><span class="p">),</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"fare_amount"</span><span class="p">])</span>
+</code></pre></div>
+<h3 id="how-to-choose-partition-columns">How to choose partition columns<a class="headerlink" href="#how-to-choose-partition-columns" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Pick columns you <strong>filter on most often</strong>, such as date, country or district.</li>
+<li>Pick columns with a <strong>small or medium number of values</strong>. Never partition by user ID or transaction ID: you would create millions of tiny folders.</li>
+<li>Aim for files of about <strong>100 MB to 1 GB</strong> each.</li>
+</ul>
+<p><strong>The small files problem.</strong> Ten thousand files of 1 KB each are much slower to read than one file of 10 MB. The computer spends all its time finding and opening files instead of reading data. Storage systems also struggle to keep track of so many files.</p>
+<h2 id="36-where-the-files-live">3.6 Where the files live<a class="headerlink" href="#36-where-the-files-live" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Description</th>
+<th>Storage</th>
+<th>What it is</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Local disk</td>
+<td>Your own disk</td>
 <td>Fine for one machine</td>
 </tr>
 <tr>
 <td>HDFS</td>
-<td>Hadoop Distributed File System: files split into 128 MB blocks, each replicated 3× across machines; compute moves to the blocks</td>
+<td>The Hadoop Distributed File System. It cuts files into 128 MB blocks and keeps 3 copies of each block on different machines. Work is sent to the machines holding the blocks</td>
 </tr>
 <tr>
 <td>Object storage (Amazon S3, Google Cloud Storage, Azure Blob, MinIO)</td>
-<td>Today's default: cheap, practically unlimited, accessed over HTTP; compute and storage are separated</td>
+<td>Today's default. Cheap, almost unlimited, reached over the internet. Storage and computing are separate</td>
 </tr>
 </tbody>
 </table>
-<p>Most Python tools read object storage directly, e.g. <code>pd.read_parquet("s3://bucket/path/")</code>, <code>duckdb.sql("SELECT * FROM 's3://...'")</code>, <code>spark.read.parquet("s3a://...")</code>. Many public datasets in this course live in AWS S3 buckets with free access (see <a href="../../resources/data-sources/">Data sources</a>).</p>
+<p>Most Python tools read object storage directly:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="s2">"s3://bucket/path/"</span><span class="p">)</span>              <span class="c1"># pandas</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"SELECT * FROM 's3://bucket/file.parquet'"</span><span class="p">)</span>   <span class="c1"># DuckDB</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="n">spark</span><span class="o">.</span><span class="n">read</span><span class="o">.</span><span class="n">parquet</span><span class="p">(</span><span class="s2">"s3a://bucket/path/"</span><span class="p">)</span>           <span class="c1"># Spark</span>
+</code></pre></div>
+<p>Many public datasets in this course live in free Amazon S3 buckets (see <a href="../../resources/data-sources/">Where to find big data</a>).</p>
 <h2 id="37-warehouses-lakes-and-lakehouses">3.7 Warehouses, lakes and lakehouses<a class="headerlink" href="#37-warehouses-lakes-and-lakehouses" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2064,26 +2170,26 @@
 </thead>
 <tbody>
 <tr>
-<td>Storage</td>
-<td>Proprietary, inside the database</td>
-<td>Files (Parquet, JSON, images) in object storage</td>
-<td>Files in object storage <strong>plus</strong> a transaction log</td>
+<td>Where data lives</td>
+<td>Inside a database product</td>
+<td>Plain files (Parquet, JSON, images) in object storage</td>
+<td>Plain files, <strong>plus</strong> a log that records every change</td>
 </tr>
 <tr>
-<td>Schema</td>
-<td>Schema-on-write (strict)</td>
-<td>Schema-on-read (flexible)</td>
-<td>Enforced, evolvable</td>
+<td>Rules on structure</td>
+<td>Strict: the table structure is fixed before loading</td>
+<td>Loose: you decide the structure when you read</td>
+<td>Enforced, but can evolve</td>
 </tr>
 <tr>
-<td>Updates / deletes</td>
-<td>Yes, ACID</td>
-<td>Painful (rewrite files)</td>
-<td>Yes, ACID</td>
+<td>Update or delete rows?</td>
+<td>Yes, safely</td>
+<td>Difficult: you must rewrite files</td>
+<td>Yes, safely</td>
 </tr>
 <tr>
-<td>Data types</td>
-<td>Structured</td>
+<td>Kinds of data</td>
+<td>Tables only</td>
 <td>Anything</td>
 <td>Anything</td>
 </tr>
@@ -2095,82 +2201,101 @@
 </tr>
 </tbody>
 </table>
-<p>A plain data lake has problems: two jobs writing at once corrupt a table; deleting one person's records (a legal right under data protection law!) means rewriting files; there is no history. <strong>Table formats</strong> solve these by adding a metadata/transaction log next to the Parquet files, giving:</p>
+<p>A plain data lake has real problems:</p>
 <ul>
-<li>ACID transactions (atomic commits; readers never see half-written data);</li>
-<li><code>UPDATE</code>, <code>DELETE</code>, <code>MERGE</code> (upsert);</li>
-<li><strong>time travel</strong> (query the table as of yesterday);</li>
-<li>schema evolution and enforcement.</li>
+<li>if two programs write to the same table at once, the table can be corrupted;</li>
+<li>deleting one person's records (which the law can require, see Chapter 13) means rewriting many files;</li>
+<li>there is no history, so you cannot see what the table looked like yesterday.</li>
 </ul>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c1"># Delta Lake without Spark, via the deltalake (delta-rs) package</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="c1"># pip install deltalake</span>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">deltalake</span><span class="w"> </span><span class="kn">import</span> <span class="n">write_deltalake</span><span class="p">,</span> <span class="n">DeltaTable</span>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>
-<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="n">write_deltalake</span><span class="p">(</span><span class="s2">"data/trips_delta"</span><span class="p">,</span> <span class="n">df</span><span class="p">[[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">1000</span><span class="p">))</span>
-<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="n">write_deltalake</span><span class="p">(</span><span class="s2">"data/trips_delta"</span><span class="p">,</span> <span class="n">df</span><span class="p">[[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">]]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">1000</span><span class="p">:</span><span class="mi">2000</span><span class="p">],</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"append"</span><span class="p">)</span>
-<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>
-<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="n">dt</span> <span class="o">=</span> <span class="n">DeltaTable</span><span class="p">(</span><span class="s2">"data/trips_delta"</span><span class="p">)</span>
-<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="nb">print</span><span class="p">(</span><span class="n">dt</span><span class="o">.</span><span class="n">version</span><span class="p">(),</span> <span class="nb">len</span><span class="p">(</span><span class="n">dt</span><span class="o">.</span><span class="n">to_pandas</span><span class="p">()))</span>
-<a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">DeltaTable</span><span class="p">(</span><span class="s2">"data/trips_delta"</span><span class="p">,</span> <span class="n">version</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">to_pandas</span><span class="p">()))</span>   <span class="c1"># time travel: 1000 rows</span>
+<p><strong>Lakehouse table formats</strong> fix this by keeping a <strong>transaction log</strong> next to the Parquet files. The log gives you:</p>
+<ul>
+<li><strong>safe changes:</strong> a change is either fully done or not done at all, and readers never see half-written data;</li>
+<li><code>UPDATE</code>, <code>DELETE</code> and <code>MERGE</code> (insert or update);</li>
+<li><strong>time travel:</strong> read the table as it was at an earlier version;</li>
+<li>controlled changes to the table's structure.</li>
+</ul>
+<p>You can try Delta Lake from Python without Spark, using the <code>deltalake</code> package:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="c1"># pip install deltalake</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">deltalake</span><span class="w"> </span><span class="kn">import</span> <span class="n">write_deltalake</span><span class="p">,</span> <span class="n">DeltaTable</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="n">small</span> <span class="o">=</span> <span class="n">df</span><span class="p">[[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">]]</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="n">write_deltalake</span><span class="p">(</span><span class="s2">"data/trips_delta"</span><span class="p">,</span> <span class="n">small</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">1000</span><span class="p">))</span>                    <span class="c1"># version 0: 1000 rows</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="n">write_deltalake</span><span class="p">(</span><span class="s2">"data/trips_delta"</span><span class="p">,</span> <span class="n">small</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">1000</span><span class="p">:</span><span class="mi">2000</span><span class="p">],</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"append"</span><span class="p">)</span>  <span class="c1"># version 1: +1000 rows</span>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="n">dt</span> <span class="o">=</span> <span class="n">DeltaTable</span><span class="p">(</span><span class="s2">"data/trips_delta"</span><span class="p">)</span>
+<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Current version:"</span><span class="p">,</span> <span class="n">dt</span><span class="o">.</span><span class="n">version</span><span class="p">(),</span> <span class="s2">"rows:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">dt</span><span class="o">.</span><span class="n">to_pandas</span><span class="p">()))</span>   <span class="c1"># version 1, 2000 rows</span>
+<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a>
+<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a><span class="n">old</span> <span class="o">=</span> <span class="n">DeltaTable</span><span class="p">(</span><span class="s2">"data/trips_delta"</span><span class="p">,</span> <span class="n">version</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>                         <span class="c1"># time travel</span>
+<a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Rows at version 0:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">old</span><span class="o">.</span><span class="n">to_pandas</span><span class="p">()))</span>                       <span class="c1"># 1000 rows</span>
 </code></pre></div>
-<h2 id="38-nosql-in-one-page">3.8 NoSQL in one page<a class="headerlink" href="#38-nosql-in-one-page" title="Permanent link">&para;</a></h2>
-<p>Not all big data is tabular files. NoSQL ("not only SQL") databases trade some relational features for scale or flexibility:</p>
+<p>Look inside the <code>data/trips_delta</code> folder: you will find the Parquet files plus a <code>_delta_log</code> folder. That log is what makes time travel possible.</p>
+<h2 id="38-nosql-databases-in-one-page">3.8 NoSQL databases in one page<a class="headerlink" href="#38-nosql-databases-in-one-page" title="Permanent link">&para;</a></h2>
+<p>Not all big data is tables in files. <strong>NoSQL</strong> ("not only SQL") databases give up some features of classic databases in exchange for scale or flexibility.</p>
 <table>
 <thead>
 <tr>
 <th>Family</th>
-<th>Data model</th>
-<th>Strengths</th>
+<th>How data is stored</th>
+<th>Good at</th>
 <th>Examples</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Key-value</td>
-<td><code>key → blob</code></td>
-<td>Extreme speed, caching, sessions</td>
+<td><code>key → value</code></td>
+<td>Very fast lookups, caching</td>
 <td>Redis, DynamoDB</td>
 </tr>
 <tr>
 <td>Document</td>
 <td>JSON-like documents</td>
-<td>Flexible schema, nested data</td>
+<td>Flexible, nested records</td>
 <td>MongoDB, Couchbase</td>
 </tr>
 <tr>
 <td>Wide-column</td>
-<td>Rows with dynamic columns, partitioned by key</td>
-<td>Huge write throughput, time series</td>
+<td>Rows grouped by key, with flexible columns</td>
+<td>Very high write rates, time series</td>
 <td>Cassandra, HBase, ScyllaDB</td>
 </tr>
 <tr>
 <td>Graph</td>
-<td>Nodes and edges</td>
-<td>Relationship queries</td>
+<td>Nodes and links</td>
+<td>Questions about relationships</td>
 <td>Neo4j, JanusGraph</td>
 </tr>
 <tr>
 <td>Search</td>
-<td>Inverted index</td>
+<td>An index of words</td>
 <td>Full-text search, logs</td>
 <td>Elasticsearch, OpenSearch</td>
 </tr>
 </tbody>
 </table>
-<p>The <strong>CAP theorem</strong> (Chapter 4) explains the consistency trade-offs these systems make.</p>
-<h2 id="lab-3-formats-in-practice">Lab 3 — Formats in practice<a class="headerlink" href="#lab-3-formats-in-practice" title="Permanent link">&para;</a></h2>
+<p>Chapter 5 explains the CAP theorem, which describes the trade-offs these databases make.</p>
+<h2 id="lab-3-file-formats-in-practice">Lab 3: File formats in practice<a class="headerlink" href="#lab-3-file-formats-in-practice" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Lab notebook</p>
+<p>Work through this lab in the notebook <strong><code>labs/notebooks/lab03_storage_formats.ipynb</code></strong> from the course repository, or <a href="https://colab.research.google.com/github/seknewna/big-data-analytics-aims/blob/main/labs/notebooks/lab03_storage_formats.ipynb">open it in Google Colab</a>. In class we do the core steps together; the steps below are the full lab, to finish on your own.</p>
+</div>
 <ol>
-<li>Run the CSV vs Parquet benchmark above. Add Feather (<code>df.to_feather</code>). Tabulate size, write time, full-read time, two-column read time.</li>
-<li>Create a dataset partitioned by <code>year/month</code> for three months. Time a query for one month versus scanning everything.</li>
-<li>Sort one month by <code>tpep_pickup_datetime</code>, write with <code>row_group_size=100_000</code>, and inspect the min/max statistics per row group. Query one day with <code>pyarrow.dataset</code> and count how many row groups were needed.</li>
-<li>Deliberately create the small files problem: write the same month partitioned by <code>PULocationID</code> <strong>and</strong> <code>DOLocationID</code>. Count files and time a full scan. Explain.</li>
+<li>Run the CSV against Parquet benchmark above. Add Feather (<code>df.to_feather(...)</code>). Make a table with file size, write time, full read time and two-column read time.</li>
+<li>Write three months of data partitioned by <code>year</code> and <code>month</code>. Time a query for one month, then a query that scans everything. Explain the difference.</li>
+<li>Sort one month by <code>tpep_pickup_datetime</code> and write it with <code>row_group_size=100_000</code>. Look at the min and max of each row group. Then query one day with <code>pyarrow.dataset</code>. How many row groups were actually needed?</li>
+<li>Create the small files problem on purpose: partition one month by both <code>PULocationID</code> and <code>DOLocationID</code>. Count the files and time a full read. What happened?</li>
 </ol>
 <h2 id="check-yourself">Check yourself<a class="headerlink" href="#check-yourself" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Why does dictionary encoding work well for <code>payment_type</code> but poorly for <code>trip_id</code>?</li>
-<li>Your colleague stores 5 years of data as one 400 GB <code>.csv.gz</code>. List three problems.</li>
-<li>What does a lakehouse table format add to "Parquet files in S3"?</li>
+<li>Why does dictionary encoding work well for <code>payment_type</code> but badly for <code>trip_id</code>?</li>
+<li>A colleague stores five years of data as one 400 GB <code>.csv.gz</code> file. Name three problems this causes.</li>
+<li>What does a lakehouse format add on top of "Parquet files in S3"?</li>
 </ol>
+<details class="success">
+<summary>Answer to question 1</summary>
+<p><code>payment_type</code> has only a handful of different values, so the dictionary is tiny and each row is stored as a small number. <code>trip_id</code> is different in every row, so the dictionary would be as big as the column itself.</p>
+</details>
 <h2 id="further-reading">Further reading<a class="headerlink" href="#further-reading" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Apache Parquet documentation: <a href="https://parquet.apache.org/docs/">parquet.apache.org/docs</a></li>
@@ -2231,13 +2356,13 @@
         
         
           
-          <a href="../04-distributed-computing/" class="md-footer__link md-footer__link--next" aria-label="Next: 4. Distributed computing &amp; MapReduce">
+          <a href="../04-apis-scraping/" class="md-footer__link md-footer__link--next" aria-label="Next: 4. Collecting data: APIs and web scraping">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                4. Distributed computing & MapReduce
+                4. Collecting data: APIs and web scraping
               </div>
             </div>
             <div class="md-footer__button md-icon">

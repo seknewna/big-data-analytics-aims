@@ -6,10 +6,10 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="From theory to practice — a Masters course at AIMS Rwanda">
+        <meta name="description" content="From theory to practice: a Masters course at AIMS Rwanda">
       
       
-        <meta name="author" content="AIMS Rwanda — Big Data Analytics">
+        <meta name="author" content="AIMS Rwanda, Big Data Analytics">
       
       
         <link rel="canonical" href="https://seknewna.github.io/big-data-analytics-aims/chapters/12-pipelines-cloud/">
@@ -29,7 +29,7 @@
     
     
       
-        <title>12. Pipelines, orchestration & the cloud - Big Data Analytics with Python</title>
+        <title>12. Pipelines and the cloud - Big Data Analytics with Python</title>
       
     
     
@@ -82,7 +82,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#12-pipelines-orchestration-the-cloud" class="md-skip">
+        <a href="#12-pipelines-and-the-cloud" class="md-skip">
           Skip to content
         </a>
       
@@ -116,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              12. Pipelines, orchestration & the cloud
+              12. Pipelines and the cloud
             
           </span>
         </div>
@@ -417,6 +417,8 @@
       
         
       
+        
+      
     
     
     
@@ -476,7 +478,7 @@
   <span class="md-ellipsis">
     
   
-    Syllabus & schedule
+    Syllabus and schedule
   
 
     
@@ -504,7 +506,35 @@
   <span class="md-ellipsis">
     
   
-    Environment setup
+    Setting up your computer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../before-day-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before day 1
   
 
     
@@ -535,6 +565,8 @@
   
     
     
+      
+        
       
         
       
@@ -680,7 +712,7 @@
   <span class="md-ellipsis">
     
   
-    3. Storage, file formats & data lakes
+    3. Storing data well
   
 
     
@@ -701,14 +733,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../04-distributed-computing/" class="md-nav__link">
+      <a href="../04-apis-scraping/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Distributed computing & MapReduce
+    4. Collecting data: APIs and web scraping
   
 
     
@@ -729,14 +761,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../05-polars-duckdb-dask/" class="md-nav__link">
+      <a href="../05-distributed-computing/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Polars, DuckDB & Dask
+    5. Distributed computing and MapReduce
   
 
     
@@ -757,14 +789,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../06-spark-fundamentals/" class="md-nav__link">
+      <a href="../06-polars-duckdb-dask/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Apache Spark fundamentals
+    6. Polars, DuckDB and Dask
   
 
     
@@ -785,14 +817,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-spark-sql-performance/" class="md-nav__link">
+      <a href="../07-spark-fundamentals/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Spark SQL & performance tuning
+    7. Apache Spark basics
   
 
     
@@ -813,14 +845,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../08-ml-at-scale/" class="md-nav__link">
+      <a href="../08-spark-sql-performance/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. Machine learning at scale
+    8. Spark SQL and making Spark fast
   
 
     
@@ -848,7 +880,7 @@
   <span class="md-ellipsis">
     
   
-    9. Streaming analytics
+    9. Streaming data
   
 
     
@@ -876,7 +908,7 @@
   <span class="md-ellipsis">
     
   
-    10. Geospatial & satellite big data
+    10. Maps and satellite data
   
 
     
@@ -904,7 +936,7 @@
   <span class="md-ellipsis">
     
   
-    11. Text & graph analytics at scale
+    11. Text and networks
   
 
     
@@ -941,7 +973,7 @@
   <span class="md-ellipsis">
     
   
-    12. Pipelines, orchestration & the cloud
+    12. Pipelines and the cloud
   
 
     
@@ -959,7 +991,7 @@
   <span class="md-ellipsis">
     
   
-    12. Pipelines, orchestration & the cloud
+    12. Pipelines and the cloud
   
 
     
@@ -996,33 +1028,50 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#122-etl-vs-elt-and-the-medallion-architecture" class="md-nav__link">
+  <a href="#122-etl-elt-and-the-medallion-layers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        12.2 ETL vs ELT and the medallion architecture
+        12.2 ETL, ELT and the medallion layers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12.2 ETL, ELT and the medallion layers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#making-a-step-safe-to-re-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Making a step safe to re-run
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#123-testing-code-and-data" class="md-nav__link">
+  <a href="#123-testing-the-code-and-the-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        12.3 Testing code and data
+        12.3 Testing the code and the data
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="12.3 Testing code and data">
+    <nav class="md-nav" aria-label="12.3 Testing the code and the data">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#unit-tests-with-a-small-spark-session" class="md-nav__link">
+  <a href="#unit-tests" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Unit tests with a small Spark session
+        Unit tests
       
     </span>
   </a>
@@ -1080,10 +1129,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#free-and-academic-options-for-students" class="md-nav__link">
+  <a href="#free-and-low-cost-options-for-students" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Free and academic options for students
+        Free and low-cost options for students
       
     </span>
   </a>
@@ -1091,10 +1140,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#thinking-about-cost" class="md-nav__link">
+  <a href="#keeping-costs-down" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Thinking about cost
+        Keeping costs down
       
     </span>
   </a>
@@ -1107,10 +1156,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab-12-a-mini-production-pipeline" class="md-nav__link">
+  <a href="#lab-12-a-small-production-pipeline" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 12 — A mini production pipeline
+        Lab 12: A small production pipeline
       
     </span>
   </a>
@@ -1162,7 +1211,35 @@
   <span class="md-ellipsis">
     
   
-    13. Ethics, privacy & governance
+    13. Ethics, privacy and the law
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14-ml-at-scale-optional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Optional: machine learning at scale
   
 
     
@@ -1276,7 +1353,7 @@
   <span class="md-ellipsis">
     
   
-    A1 Formats & single-node engines
+    A1 File formats and fast tools
   
 
     
@@ -1304,7 +1381,7 @@
   <span class="md-ellipsis">
     
   
-    A2 MapReduce & Spark
+    A2 MapReduce and Spark
   
 
     
@@ -1325,14 +1402,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a3-ml/" class="md-nav__link">
+      <a href="../../assignments/a3-streaming/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A3 Machine learning at scale
+    A3 Streaming
   
 
     
@@ -1353,42 +1430,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a4-streaming/" class="md-nav__link">
+      <a href="../../assignments/a4-geospatial/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A4 Streaming
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../assignments/a5-geospatial/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    A5 Geospatial Rwanda
+    A4 Geospatial data for Rwanda
   
 
     
@@ -1417,6 +1466,34 @@
     
   
     Capstone project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assignments/optional-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Optional machine learning exercise
   
 
     
@@ -1513,7 +1590,7 @@
   <span class="md-ellipsis">
     
   
-    Big data sources
+    Where to find big data
   
 
     
@@ -1656,33 +1733,50 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#122-etl-vs-elt-and-the-medallion-architecture" class="md-nav__link">
+  <a href="#122-etl-elt-and-the-medallion-layers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        12.2 ETL vs ELT and the medallion architecture
+        12.2 ETL, ELT and the medallion layers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12.2 ETL, ELT and the medallion layers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#making-a-step-safe-to-re-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Making a step safe to re-run
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#123-testing-code-and-data" class="md-nav__link">
+  <a href="#123-testing-the-code-and-the-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        12.3 Testing code and data
+        12.3 Testing the code and the data
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="12.3 Testing code and data">
+    <nav class="md-nav" aria-label="12.3 Testing the code and the data">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#unit-tests-with-a-small-spark-session" class="md-nav__link">
+  <a href="#unit-tests" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Unit tests with a small Spark session
+        Unit tests
       
     </span>
   </a>
@@ -1740,10 +1834,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#free-and-academic-options-for-students" class="md-nav__link">
+  <a href="#free-and-low-cost-options-for-students" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Free and academic options for students
+        Free and low-cost options for students
       
     </span>
   </a>
@@ -1751,10 +1845,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#thinking-about-cost" class="md-nav__link">
+  <a href="#keeping-costs-down" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Thinking about cost
+        Keeping costs down
       
     </span>
   </a>
@@ -1767,10 +1861,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab-12-a-mini-production-pipeline" class="md-nav__link">
+  <a href="#lab-12-a-small-production-pipeline" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 12 — A mini production pipeline
+        Lab 12: A small production pipeline
       
     </span>
   </a>
@@ -1824,172 +1918,227 @@
   
 
 
-<h1 id="12-pipelines-orchestration-the-cloud">12. Pipelines, orchestration &amp; the cloud<a class="headerlink" href="#12-pipelines-orchestration-the-cloud" title="Permanent link">&para;</a></h1>
+<h1 id="12-pipelines-and-the-cloud">12. Pipelines and the cloud<a class="headerlink" href="#12-pipelines-and-the-cloud" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
-<p class="admonition-title">Learning objectives</p>
+<p class="admonition-title">What you will learn</p>
 <ul>
-<li>Design ETL/ELT pipelines with layered (medallion) architecture.</li>
-<li>Write idempotent, testable pipeline steps with data quality checks.</li>
-<li>Explain workflow orchestration (DAGs, scheduling, retries, backfills) with Apache Airflow.</li>
-<li>Package environments with Docker for reproducibility.</li>
-<li>Compare cloud big data services and estimate costs.</li>
+<li>How to organise data processing in layers: raw, clean and ready-to-use.</li>
+<li>How to write pipeline steps that can be safely re-run and tested.</li>
+<li>What an orchestrator like Apache Airflow does: scheduling, retries and re-running past dates.</li>
+<li>How Docker makes your work reproducible on any computer.</li>
+<li>Which cloud services exist for big data, and how to keep costs down.</li>
 </ul>
 </div>
 <h2 id="121-from-notebook-to-pipeline">12.1 From notebook to pipeline<a class="headerlink" href="#121-from-notebook-to-pipeline" title="Permanent link">&para;</a></h2>
-<p>A notebook answers a question once. A <strong>pipeline</strong> answers it every day, reliably, without you. Properties of a good pipeline:</p>
+<p>A notebook answers a question once. A <strong>pipeline</strong> answers it every day, automatically, without you sitting at the computer.</p>
+<p>A good pipeline has these qualities:</p>
 <table>
 <thead>
 <tr>
-<th>Property</th>
-<th>Meaning</th>
-<th>How</th>
+<th>Quality</th>
+<th>What it means</th>
+<th>How to get it</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Idempotent</td>
-<td>Re-running gives the same result, no duplicates</td>
-<td>Overwrite partitions by date; <code>MERGE</code> instead of blind <code>append</code></td>
+<td><strong>Safe to re-run</strong> (idempotent)</td>
+<td>Running it twice gives the same result, with no duplicates</td>
+<td>Overwrite a whole day's folder instead of appending to it</td>
 </tr>
 <tr>
-<td>Incremental</td>
-<td>Processes only new data</td>
-<td>Partition by ingestion date; track watermarks/offsets</td>
+<td><strong>Incremental</strong></td>
+<td>It only processes new data</td>
+<td>Organise data by date and process one date at a time</td>
 </tr>
 <tr>
-<td>Observable</td>
-<td>You know when and why it fails</td>
-<td>Logging, metrics, alerts</td>
+<td><strong>Observable</strong></td>
+<td>You know when it fails, and why</td>
+<td>Logs, metrics, alerts</td>
 </tr>
 <tr>
-<td>Tested</td>
-<td>Code and data are checked</td>
-<td>Unit tests on functions; data quality assertions</td>
+<td><strong>Tested</strong></td>
+<td>Both code and data are checked</td>
+<td>Unit tests for functions, quality checks for data</td>
 </tr>
 <tr>
-<td>Reproducible</td>
-<td>Same inputs + code → same outputs</td>
-<td>Version control, pinned environments, containers</td>
+<td><strong>Reproducible</strong></td>
+<td>Same inputs and code give the same outputs, on any computer</td>
+<td>Git, fixed package versions, containers</td>
 </tr>
 </tbody>
 </table>
-<h2 id="122-etl-vs-elt-and-the-medallion-architecture">12.2 ETL vs ELT and the medallion architecture<a class="headerlink" href="#122-etl-vs-elt-and-the-medallion-architecture" title="Permanent link">&para;</a></h2>
+<p>The word <strong>idempotent</strong> sounds complicated, but the idea is simple. Pressing a lift button once or five times has the same effect: the lift comes once. A good pipeline step behaves like that.</p>
+<h2 id="122-etl-elt-and-the-medallion-layers">12.2 ETL, ELT and the medallion layers<a class="headerlink" href="#122-etl-elt-and-the-medallion-layers" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>ETL</strong> (Extract–Transform–Load): transform before loading into a warehouse. Traditional.</li>
-<li><strong>ELT</strong>: load raw data first into cheap storage, transform inside the lake/warehouse engine. Modern default, because storage is cheap and raw data can be reprocessed when logic changes.</li>
+<li><strong>ETL</strong> (Extract, Transform, Load): clean the data first, then load it into a warehouse. The traditional approach.</li>
+<li><strong>ELT</strong> (Extract, Load, Transform): load the raw data first into cheap storage, then clean it there. The modern default. Storage is cheap, and if your cleaning rules change, you can re-process the raw data.</li>
 </ul>
+<p>A popular way to organise an ELT lake is the <strong>medallion architecture</strong>, with three layers named after medals:</p>
 <pre class="mermaid"><code>flowchart LR
-    SRC[Sources:&lt;br/&gt;APIs, files, DBs, streams] --&gt; B[(Bronze&lt;br/&gt;raw, as received&lt;br/&gt;append-only)]
-    B --&gt; S[(Silver&lt;br/&gt;cleaned, typed,&lt;br/&gt;deduplicated, joined)]
-    S --&gt; G[(Gold&lt;br/&gt;aggregates &amp; features&lt;br/&gt;for dashboards / ML)]</code></pre>
+    SRC[Sources:&lt;br/&gt;APIs, files, databases, streams] --&gt; B[(Bronze&lt;br/&gt;raw data, exactly as received,&lt;br/&gt;never changed)]
+    B --&gt; S[(Silver&lt;br/&gt;cleaned, correct types,&lt;br/&gt;no duplicates, joined)]
+    S --&gt; G[(Gold&lt;br/&gt;summaries and features&lt;br/&gt;for dashboards and models)]</code></pre>
+<ul>
+<li><strong>Bronze</strong> is your safety copy. If you find a bug in your cleaning code, you can always rebuild silver and gold from bronze.</li>
+<li><strong>Silver</strong> is clean, trustworthy data.</li>
+<li><strong>Gold</strong> is ready to use: daily totals, indicators, model features.</li>
+</ul>
+<p>Here are two pipeline steps written as functions:</p>
 <div class="highlight"><span class="filename">pipeline/steps.py</span><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.sql</span><span class="w"> </span><span class="kn">import</span> <span class="n">DataFrame</span><span class="p">,</span> <span class="n">functions</span> <span class="k">as</span> <span class="n">F</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="k">def</span><span class="w"> </span><span class="nf">bronze_to_silver</span><span class="p">(</span><span class="n">raw</span><span class="p">:</span> <span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">DataFrame</span><span class="p">:</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="k">return</span> <span class="p">(</span><span class="n">raw</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>        <span class="o">.</span><span class="n">withColumn</span><span class="p">(</span><span class="s2">"pickup_ts"</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">to_timestamp</span><span class="p">(</span><span class="s2">"tpep_pickup_datetime"</span><span class="p">))</span>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>        <span class="o">.</span><span class="n">withColumn</span><span class="p">(</span><span class="s2">"dropoff_ts"</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">to_timestamp</span><span class="p">(</span><span class="s2">"tpep_dropoff_datetime"</span><span class="p">))</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>        <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"fare_amount"</span><span class="p">)</span><span class="o">.</span><span class="n">between</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1000</span><span class="p">))</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>        <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"dropoff_ts"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"pickup_ts"</span><span class="p">))</span>
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>        <span class="o">.</span><span class="n">dropDuplicates</span><span class="p">([</span><span class="s2">"VendorID"</span><span class="p">,</span> <span class="s2">"pickup_ts"</span><span class="p">,</span> <span class="s2">"dropoff_ts"</span><span class="p">,</span> <span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"DOLocationID"</span><span class="p">])</span>
-<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>        <span class="o">.</span><span class="n">withColumn</span><span class="p">(</span><span class="s2">"ds"</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">to_date</span><span class="p">(</span><span class="s2">"pickup_ts"</span><span class="p">)))</span>
-<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
-<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="k">def</span><span class="w"> </span><span class="nf">silver_to_gold</span><span class="p">(</span><span class="n">silver</span><span class="p">:</span> <span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">DataFrame</span><span class="p">:</span>
-<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="k">return</span> <span class="p">(</span><span class="n">silver</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"ds"</span><span class="p">,</span> <span class="s2">"PULocationID"</span><span class="p">)</span>
-<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>            <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s2">"*"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">),</span> <span class="n">F</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="s2">"total_amount"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"revenue"</span><span class="p">)))</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="sd">"""Clean raw taxi trips."""</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="k">return</span> <span class="p">(</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>        <span class="n">raw</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>        <span class="o">.</span><span class="n">withColumn</span><span class="p">(</span><span class="s2">"pickup_ts"</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">to_timestamp</span><span class="p">(</span><span class="s2">"tpep_pickup_datetime"</span><span class="p">))</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>        <span class="o">.</span><span class="n">withColumn</span><span class="p">(</span><span class="s2">"dropoff_ts"</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">to_timestamp</span><span class="p">(</span><span class="s2">"tpep_dropoff_datetime"</span><span class="p">))</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>        <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"fare_amount"</span><span class="p">)</span><span class="o">.</span><span class="n">between</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1000</span><span class="p">))</span>            <span class="c1"># remove impossible fares</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>        <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"dropoff_ts"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"pickup_ts"</span><span class="p">))</span>         <span class="c1"># drop-off must come after pickup</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>        <span class="o">.</span><span class="n">dropDuplicates</span><span class="p">([</span><span class="s2">"VendorID"</span><span class="p">,</span> <span class="s2">"pickup_ts"</span><span class="p">,</span> <span class="s2">"dropoff_ts"</span><span class="p">,</span>   <span class="c1"># the same trip reported twice</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>                         <span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"DOLocationID"</span><span class="p">])</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>        <span class="o">.</span><span class="n">withColumn</span><span class="p">(</span><span class="s2">"ds"</span><span class="p">,</span> <span class="n">F</span><span class="o">.</span><span class="n">to_date</span><span class="p">(</span><span class="s2">"pickup_ts"</span><span class="p">))</span>                 <span class="c1"># ds = "date stamp", used for folders</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>    <span class="p">)</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="k">def</span><span class="w"> </span><span class="nf">silver_to_gold</span><span class="p">(</span><span class="n">silver</span><span class="p">:</span> <span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">DataFrame</span><span class="p">:</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">    </span><span class="sd">"""Daily number of trips and revenue for each pickup zone."""</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>    <span class="k">return</span> <span class="p">(</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>        <span class="n">silver</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="s2">"ds"</span><span class="p">,</span> <span class="s2">"PULocationID"</span><span class="p">)</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>              <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s2">"*"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">),</span>
+<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>                   <span class="n">F</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="s2">"total_amount"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"revenue"</span><span class="p">))</span>
+<a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>    <span class="p">)</span>
 </code></pre></div>
-<p>Idempotent writes of one day's partition:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">spark</span><span class="o">.</span><span class="n">conf</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s2">"spark.sql.sources.partitionOverwriteMode"</span><span class="p">,</span> <span class="s2">"dynamic"</span><span class="p">)</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="p">(</span><span class="n">silver_to_gold</span><span class="p">(</span><span class="n">silver</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"ds"</span><span class="p">)</span> <span class="o">==</span> <span class="n">run_date</span><span class="p">))</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>   <span class="o">.</span><span class="n">write</span><span class="o">.</span><span class="n">mode</span><span class="p">(</span><span class="s2">"overwrite"</span><span class="p">)</span><span class="o">.</span><span class="n">partitionBy</span><span class="p">(</span><span class="s2">"ds"</span><span class="p">)</span><span class="o">.</span><span class="n">parquet</span><span class="p">(</span><span class="s2">"lake/gold/zone_daily"</span><span class="p">))</span>
+<p><strong>Why write steps as functions?</strong> Because a function can be tested on a tiny, hand-made table, and reused in a notebook, in a scheduled job, or in a test.</p>
+<h3 id="making-a-step-safe-to-re-run">Making a step safe to re-run<a class="headerlink" href="#making-a-step-safe-to-re-run" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1"># Only replace the folders for the dates we write, and leave the other dates alone</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">spark</span><span class="o">.</span><span class="n">conf</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s2">"spark.sql.sources.partitionOverwriteMode"</span><span class="p">,</span> <span class="s2">"dynamic"</span><span class="p">)</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="p">(</span><span class="n">silver_to_gold</span><span class="p">(</span><span class="n">silver</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"ds"</span><span class="p">)</span> <span class="o">==</span> <span class="n">run_date</span><span class="p">))</span>   <span class="c1"># process one day</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>   <span class="o">.</span><span class="n">write</span><span class="o">.</span><span class="n">mode</span><span class="p">(</span><span class="s2">"overwrite"</span><span class="p">)</span>                                <span class="c1"># replace that day's results</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>   <span class="o">.</span><span class="n">partitionBy</span><span class="p">(</span><span class="s2">"ds"</span><span class="p">)</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>   <span class="o">.</span><span class="n">parquet</span><span class="p">(</span><span class="s2">"lake/gold/zone_daily"</span><span class="p">))</span>
 </code></pre></div>
-<h2 id="123-testing-code-and-data">12.3 Testing code and data<a class="headerlink" href="#123-testing-code-and-data" title="Permanent link">&para;</a></h2>
-<h3 id="unit-tests-with-a-small-spark-session">Unit tests with a small Spark session<a class="headerlink" href="#unit-tests-with-a-small-spark-session" title="Permanent link">&para;</a></h3>
+<p>If this runs twice for the same date, the second run simply replaces the first. With <code>mode("append")</code> instead, the second run would add a duplicate copy of the whole day.</p>
+<h2 id="123-testing-the-code-and-the-data">12.3 Testing the code and the data<a class="headerlink" href="#123-testing-the-code-and-the-data" title="Permanent link">&para;</a></h2>
+<h3 id="unit-tests">Unit tests<a class="headerlink" href="#unit-tests" title="Permanent link">&para;</a></h3>
+<p>A <strong>unit test</strong> runs a function on a tiny example where you know the right answer. The <code>pytest</code> tool finds and runs all the tests for you.</p>
 <div class="highlight"><span class="filename">tests/test_steps.py</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pytest</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.sql</span><span class="w"> </span><span class="kn">import</span> <span class="n">SparkSession</span>
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pipeline.steps</span><span class="w"> </span><span class="kn">import</span> <span class="n">bronze_to_silver</span>
 <a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>
 <a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="nd">@pytest</span><span class="o">.</span><span class="n">fixture</span><span class="p">(</span><span class="n">scope</span><span class="o">=</span><span class="s2">"session"</span><span class="p">)</span>
 <a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="k">def</span><span class="w"> </span><span class="nf">spark</span><span class="p">():</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="k">return</span> <span class="n">SparkSession</span><span class="o">.</span><span class="n">builder</span><span class="o">.</span><span class="n">master</span><span class="p">(</span><span class="s2">"local[1]"</span><span class="p">)</span><span class="o">.</span><span class="n">appName</span><span class="p">(</span><span class="s2">"tests"</span><span class="p">)</span><span class="o">.</span><span class="n">getOrCreate</span><span class="p">()</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="k">def</span><span class="w"> </span><span class="nf">test_negative_fares_removed</span><span class="p">(</span><span class="n">spark</span><span class="p">):</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="n">raw</span> <span class="o">=</span> <span class="n">spark</span><span class="o">.</span><span class="n">createDataFrame</span><span class="p">(</span>
-<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>        <span class="p">[(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">"2024-01-01 10:00:00"</span><span class="p">,</span> <span class="s2">"2024-01-01 10:10:00"</span><span class="p">,</span> <span class="o">-</span><span class="mf">5.0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)],</span>
-<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>        <span class="p">[</span><span class="s2">"VendorID"</span><span class="p">,</span> <span class="s2">"tpep_pickup_datetime"</span><span class="p">,</span> <span class="s2">"tpep_dropoff_datetime"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">,</span>
-<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>         <span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"DOLocationID"</span><span class="p">])</span>
-<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>    <span class="k">assert</span> <span class="n">bronze_to_silver</span><span class="p">(</span><span class="n">raw</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span> <span class="o">==</span> <span class="mi">0</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="sd">"""One small Spark session shared by all tests."""</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="k">return</span> <span class="n">SparkSession</span><span class="o">.</span><span class="n">builder</span><span class="o">.</span><span class="n">master</span><span class="p">(</span><span class="s2">"local[1]"</span><span class="p">)</span><span class="o">.</span><span class="n">appName</span><span class="p">(</span><span class="s2">"tests"</span><span class="p">)</span><span class="o">.</span><span class="n">getOrCreate</span><span class="p">()</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="k">def</span><span class="w"> </span><span class="nf">test_negative_fares_removed</span><span class="p">(</span><span class="n">spark</span><span class="p">):</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>    <span class="c1"># A single trip with a negative fare: it should be removed</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>    <span class="n">raw</span> <span class="o">=</span> <span class="n">spark</span><span class="o">.</span><span class="n">createDataFrame</span><span class="p">(</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>        <span class="p">[(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">"2024-01-01 10:00:00"</span><span class="p">,</span> <span class="s2">"2024-01-01 10:10:00"</span><span class="p">,</span> <span class="o">-</span><span class="mf">5.0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)],</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>        <span class="p">[</span><span class="s2">"VendorID"</span><span class="p">,</span> <span class="s2">"tpep_pickup_datetime"</span><span class="p">,</span> <span class="s2">"tpep_dropoff_datetime"</span><span class="p">,</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>         <span class="s2">"fare_amount"</span><span class="p">,</span> <span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"DOLocationID"</span><span class="p">],</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>    <span class="p">)</span>
+<a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>    <span class="k">assert</span> <span class="n">bronze_to_silver</span><span class="p">(</span><span class="n">raw</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span> <span class="o">==</span> <span class="mi">0</span>
 </code></pre></div>
+<p>Run all tests with <code>pytest</code> in the terminal. If someone later changes <code>bronze_to_silver</code> and breaks it, this test fails immediately.</p>
 <h3 id="data-quality-checks">Data quality checks<a class="headerlink" href="#data-quality-checks" title="Permanent link">&para;</a></h3>
-<p>Write assertions about the data itself: row counts within expected ranges, no nulls in keys, valid ranges, referential integrity, freshness.</p>
+<p>Code can be correct and the data still wrong: a source sends an empty file, or a column suddenly fills with nulls. So we also check the <strong>data</strong> after each run:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">check</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">run_date</span><span class="p">):</span>
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>    <span class="n">problems</span> <span class="o">=</span> <span class="p">[]</span>
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>    <span class="n">n</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
-<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="k">if</span> <span class="n">n</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span> <span class="n">problems</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">"no rows"</span><span class="p">)</span>
-<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>    <span class="n">nulls</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"PULocationID"</span><span class="p">)</span><span class="o">.</span><span class="n">isNull</span><span class="p">())</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
-<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="k">if</span> <span class="n">nulls</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.01</span><span class="p">:</span> <span class="n">problems</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">nulls</span><span class="si">}</span><span class="s2"> null zones"</span><span class="p">)</span>
-<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="k">if</span> <span class="n">df</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">():</span> <span class="n">problems</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">"negative counts"</span><span class="p">)</span>
-<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>    <span class="k">if</span> <span class="n">problems</span><span class="p">:</span>
-<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"DQ failed for </span><span class="si">{</span><span class="n">run_date</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">problems</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>    <span class="k">if</span> <span class="n">n</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>        <span class="n">problems</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">"no rows"</span><span class="p">)</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>    <span class="n">nulls</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"PULocationID"</span><span class="p">)</span><span class="o">.</span><span class="n">isNull</span><span class="p">())</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>    <span class="k">if</span> <span class="n">nulls</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.01</span><span class="p">:</span>                    <span class="c1"># more than 1% missing zones</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>        <span class="n">problems</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">nulls</span><span class="si">}</span><span class="s2"> rows with no zone"</span><span class="p">)</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>    <span class="k">if</span> <span class="n">df</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">():</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>        <span class="n">problems</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s2">"negative trip counts"</span><span class="p">)</span>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a>
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a>    <span class="k">if</span> <span class="n">problems</span><span class="p">:</span>
+<a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a>        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Data quality failed for </span><span class="si">{</span><span class="n">run_date</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">problems</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </code></pre></div>
-<p>Libraries such as <strong>Great Expectations</strong>, <strong>Soda</strong> and <strong>pandera</strong> (pandas/Polars/PySpark schemas) formalise this.</p>
+<p>Raising an error stops the pipeline, so bad data never reaches the gold layer or a dashboard. Libraries such as <strong>Great Expectations</strong>, <strong>Soda</strong> and <strong>pandera</strong> make these checks easier to write and report.</p>
 <h2 id="124-orchestration-with-apache-airflow">12.4 Orchestration with Apache Airflow<a class="headerlink" href="#124-orchestration-with-apache-airflow" title="Permanent link">&para;</a></h2>
-<p>An orchestrator runs pipeline steps in the right order, on a schedule, with retries, alerts and <strong>backfills</strong> (re-running past dates). In Airflow, a workflow is a <strong>DAG</strong> of tasks defined in Python.</p>
+<p>An <strong>orchestrator</strong> runs your pipeline steps in the right order, on a schedule. It retries steps that fail, sends alerts, and can re-run the pipeline for past dates. Re-running for past dates is called a <strong>backfill</strong>.</p>
+<p>In Airflow, a pipeline is a <strong>DAG</strong> (a graph of tasks with arrows showing their order), written in Python:</p>
 <div class="highlight"><span class="filename">dags/taxi_daily.py</span><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span><span class="p">,</span> <span class="n">timedelta</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">airflow.sdk</span><span class="w"> </span><span class="kn">import</span> <span class="n">dag</span><span class="p">,</span> <span class="n">task</span>        <span class="c1"># Airflow 3 TaskFlow API (Airflow 2: from airflow.decorators import dag, task)</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">airflow.sdk</span><span class="w"> </span><span class="kn">import</span> <span class="n">dag</span><span class="p">,</span> <span class="n">task</span>      <span class="c1"># Airflow 3. In Airflow 2: from airflow.decorators import dag, task</span>
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="nd">@dag</span><span class="p">(</span><span class="n">schedule</span><span class="o">=</span><span class="s2">"@daily"</span><span class="p">,</span> <span class="n">start_date</span><span class="o">=</span><span class="n">datetime</span><span class="p">(</span><span class="mi">2024</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">catchup</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
-<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>     <span class="n">default_args</span><span class="o">=</span><span class="p">{</span><span class="s2">"retries"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"retry_delay"</span><span class="p">:</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">minutes</span><span class="o">=</span><span class="mi">10</span><span class="p">)},</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"aims-bda"</span><span class="p">])</span>
-<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="k">def</span><span class="w"> </span><span class="nf">taxi_daily</span><span class="p">():</span>
-<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>
-<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>    <span class="nd">@task</span>
-<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">ingest</span><span class="p">(</span><span class="n">ds</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>        <span class="c1"># download / land raw files for date ds into bronze</span>
-<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>        <span class="o">...</span>
-<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>
-<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>    <span class="nd">@task</span>
-<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">to_silver</span><span class="p">(</span><span class="n">ds</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>        <span class="c1"># spark-submit pipeline/jobs/silver.py --date ds</span>
-<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a>        <span class="o">...</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="nd">@dag</span><span class="p">(</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>    <span class="n">schedule</span><span class="o">=</span><span class="s2">"@daily"</span><span class="p">,</span>                       <span class="c1"># run once a day</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>    <span class="n">start_date</span><span class="o">=</span><span class="n">datetime</span><span class="p">(</span><span class="mi">2024</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>    <span class="n">catchup</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>                           <span class="c1"># do not automatically run all the past days</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>    <span class="n">default_args</span><span class="o">=</span><span class="p">{</span><span class="s2">"retries"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span>              <span class="c1"># if a task fails, try twice more</span>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>                  <span class="s2">"retry_delay"</span><span class="p">:</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">minutes</span><span class="o">=</span><span class="mi">10</span><span class="p">)},</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>    <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"aims-bda"</span><span class="p">],</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="p">)</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="k">def</span><span class="w"> </span><span class="nf">taxi_daily</span><span class="p">():</span>
+<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>
+<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a>    <span class="nd">@task</span>
+<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">ingest</span><span class="p">(</span><span class="n">ds</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>         <span class="c1"># Airflow fills in ds, the date being processed</span>
+<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a>        <span class="o">...</span>                      <span class="c1"># download the raw files for date ds into bronze</span>
 <a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a>
 <a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a>    <span class="nd">@task</span>
-<a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">to_gold</span><span class="p">(</span><span class="n">ds</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span> <span class="o">...</span>
-<a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a>
-<a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a>    <span class="nd">@task</span>
-<a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">quality</span><span class="p">(</span><span class="n">ds</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span> <span class="o">...</span>
-<a id="__codelineno-4-23" name="__codelineno-4-23" href="#__codelineno-4-23"></a>
-<a id="__codelineno-4-24" name="__codelineno-4-24" href="#__codelineno-4-24"></a>    <span class="n">ingest</span><span class="p">()</span> <span class="o">&gt;&gt;</span> <span class="n">to_silver</span><span class="p">()</span> <span class="o">&gt;&gt;</span> <span class="n">to_gold</span><span class="p">()</span> <span class="o">&gt;&gt;</span> <span class="n">quality</span><span class="p">()</span>
+<a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">to_silver</span><span class="p">(</span><span class="n">ds</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a>        <span class="o">...</span>                      <span class="c1"># run the bronze_to_silver step for date ds</span>
+<a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a>
+<a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a>    <span class="nd">@task</span>
+<a id="__codelineno-4-23" name="__codelineno-4-23" href="#__codelineno-4-23"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">to_gold</span><span class="p">(</span><span class="n">ds</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<a id="__codelineno-4-24" name="__codelineno-4-24" href="#__codelineno-4-24"></a>        <span class="o">...</span>
 <a id="__codelineno-4-25" name="__codelineno-4-25" href="#__codelineno-4-25"></a>
-<a id="__codelineno-4-26" name="__codelineno-4-26" href="#__codelineno-4-26"></a><span class="n">taxi_daily</span><span class="p">()</span>
+<a id="__codelineno-4-26" name="__codelineno-4-26" href="#__codelineno-4-26"></a>    <span class="nd">@task</span>
+<a id="__codelineno-4-27" name="__codelineno-4-27" href="#__codelineno-4-27"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">quality</span><span class="p">(</span><span class="n">ds</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<a id="__codelineno-4-28" name="__codelineno-4-28" href="#__codelineno-4-28"></a>        <span class="o">...</span>                      <span class="c1"># run the data quality checks</span>
+<a id="__codelineno-4-29" name="__codelineno-4-29" href="#__codelineno-4-29"></a>
+<a id="__codelineno-4-30" name="__codelineno-4-30" href="#__codelineno-4-30"></a>    <span class="n">ingest</span><span class="p">()</span> <span class="o">&gt;&gt;</span> <span class="n">to_silver</span><span class="p">()</span> <span class="o">&gt;&gt;</span> <span class="n">to_gold</span><span class="p">()</span> <span class="o">&gt;&gt;</span> <span class="n">quality</span><span class="p">()</span>   <span class="c1"># &gt;&gt; means "then"</span>
+<a id="__codelineno-4-31" name="__codelineno-4-31" href="#__codelineno-4-31"></a>
+<a id="__codelineno-4-32" name="__codelineno-4-32" href="#__codelineno-4-32"></a><span class="n">taxi_daily</span><span class="p">()</span>
 </code></pre></div>
-<p>Alternatives worth knowing: <strong>Prefect</strong> and <strong>Dagster</strong> (Python-native, asset-oriented), <strong>dbt</strong> (SQL transformations with tests and lineage inside a warehouse or DuckDB), and cloud-managed schedulers (Databricks Workflows, AWS Step Functions, Google Cloud Composer).</p>
+<p><strong>How to read it:</strong> four tasks, run in order, once a day. Airflow passes each task the date it is processing (<code>ds</code>). That is what makes backfills possible: to re-process the first week of January, Airflow simply runs the same tasks with seven different dates.</p>
+<p>Other tools you may meet: <strong>Prefect</strong> and <strong>Dagster</strong> (modern, Python-friendly orchestrators), <strong>dbt</strong> (for SQL transformations with built-in tests), and cloud schedulers such as Databricks Workflows, AWS Step Functions and Google Cloud Composer.</p>
 <h2 id="125-reproducibility-with-docker">12.5 Reproducibility with Docker<a class="headerlink" href="#125-reproducibility-with-docker" title="Permanent link">&para;</a></h2>
-<p>A container packages code, libraries, Java and system dependencies into one image that runs identically anywhere.</p>
-<div class="highlight"><span class="filename">Dockerfile</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="k">FROM</span><span class="w"> </span><span class="s">python:3.12-slim</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="k">RUN</span><span class="w"> </span>apt-get<span class="w"> </span>update<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>apt-get<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>--no-install-recommends<span class="w"> </span>openjdk-17-jre-headless<span class="w"> </span><span class="se">\</span>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="o">&amp;&amp;</span><span class="w"> </span>rm<span class="w"> </span>-rf<span class="w"> </span>/var/lib/apt/lists/*
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="k">WORKDIR</span><span class="w"> </span><span class="s">/app</span>
-<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="k">COPY</span><span class="w"> </span>requirements.txt<span class="w"> </span>.
-<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="k">RUN</span><span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--no-cache-dir<span class="w"> </span>-r<span class="w"> </span>requirements.txt
-<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="k">COPY</span><span class="w"> </span>pipeline/<span class="w"> </span>pipeline/
-<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="k">CMD</span><span class="w"> </span><span class="p">[</span><span class="s2">"python"</span><span class="p">,</span><span class="w"> </span><span class="s2">"-m"</span><span class="p">,</span><span class="w"> </span><span class="s2">"pipeline.run"</span><span class="p">,</span><span class="w"> </span><span class="s2">"--date"</span><span class="p">,</span><span class="w"> </span><span class="s2">"today"</span><span class="p">]</span>
+<p>"It works on my computer" is a common problem. Docker solves it. A <strong>container</strong> packages your code together with Python, Java, every library and every system tool it needs, into one <strong>image</strong>. The image runs the same way on any computer.</p>
+<div class="highlight"><span class="filename">Dockerfile</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c"># Start from a small official Python image</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="k">FROM</span><span class="w"> </span><span class="s">python:3.12-slim</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="c"># Install Java, which Spark needs</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="k">RUN</span><span class="w"> </span>apt-get<span class="w"> </span>update<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>apt-get<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>--no-install-recommends<span class="w"> </span>openjdk-17-jre-headless<span class="w"> </span><span class="se">\</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">    </span><span class="o">&amp;&amp;</span><span class="w"> </span>rm<span class="w"> </span>-rf<span class="w"> </span>/var/lib/apt/lists/*
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="k">WORKDIR</span><span class="w"> </span><span class="s">/app</span>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a>
+<a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="c"># Install the Python libraries first (Docker caches this step, so rebuilds are faster)</span>
+<a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="k">COPY</span><span class="w"> </span>requirements.txt<span class="w"> </span>.
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="k">RUN</span><span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--no-cache-dir<span class="w"> </span>-r<span class="w"> </span>requirements.txt
+<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a>
+<a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a><span class="c"># Copy our code</span>
+<a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a><span class="k">COPY</span><span class="w"> </span>pipeline/<span class="w"> </span>pipeline/
+<a id="__codelineno-5-16" name="__codelineno-5-16" href="#__codelineno-5-16"></a>
+<a id="__codelineno-5-17" name="__codelineno-5-17" href="#__codelineno-5-17"></a><span class="c"># What runs when the container starts</span>
+<a id="__codelineno-5-18" name="__codelineno-5-18" href="#__codelineno-5-18"></a><span class="k">CMD</span><span class="w"> </span><span class="p">[</span><span class="s2">"python"</span><span class="p">,</span><span class="w"> </span><span class="s2">"-m"</span><span class="p">,</span><span class="w"> </span><span class="s2">"pipeline.run"</span><span class="p">,</span><span class="w"> </span><span class="s2">"--date"</span><span class="p">,</span><span class="w"> </span><span class="s2">"today"</span><span class="p">]</span>
 </code></pre></div>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>docker<span class="w"> </span>build<span class="w"> </span>-t<span class="w"> </span>taxi-pipeline<span class="w"> </span>.
-<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span>-v<span class="w"> </span><span class="s2">"</span><span class="nv">$PWD</span><span class="s2">/lake:/app/lake"</span><span class="w"> </span>taxi-pipeline
+<p>Build the image once, then run it:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>docker<span class="w"> </span>build<span class="w"> </span>-t<span class="w"> </span>taxi-pipeline<span class="w"> </span>.<span class="w">                              </span><span class="c1"># build an image named taxi-pipeline</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span>-v<span class="w"> </span><span class="s2">"</span><span class="nv">$PWD</span><span class="s2">/lake:/app/lake"</span><span class="w"> </span>taxi-pipeline<span class="w">       </span><span class="c1"># run it, sharing the lake folder</span>
 </code></pre></div>
+<p>The <code>-v</code> option connects a folder on your computer to a folder inside the container, so the results are saved on your disk.</p>
 <h2 id="126-big-data-in-the-cloud">12.6 Big data in the cloud<a class="headerlink" href="#126-big-data-in-the-cloud" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Need</th>
+<th>What you need</th>
 <th>AWS</th>
 <th>Google Cloud</th>
 <th>Azure</th>
-<th>Open / vendor-neutral</th>
+<th>Open or multi-cloud</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Object storage</td>
+<td>File storage</td>
 <td>S3</td>
 <td>Cloud Storage</td>
 <td>Blob / ADLS Gen2</td>
@@ -1999,14 +2148,14 @@
 <td>Managed Spark</td>
 <td>EMR, Glue</td>
 <td>Dataproc</td>
-<td>HDInsight / Synapse / Fabric</td>
-<td>Databricks (all clouds)</td>
+<td>HDInsight, Synapse, Fabric</td>
+<td>Databricks (on all clouds)</td>
 </tr>
 <tr>
-<td>Serverless SQL warehouse</td>
+<td>SQL warehouse, no servers to manage</td>
 <td>Athena, Redshift Serverless</td>
 <td>BigQuery</td>
-<td>Synapse / Fabric</td>
+<td>Synapse, Fabric</td>
 <td>Snowflake, MotherDuck</td>
 </tr>
 <tr>
@@ -2025,38 +2174,58 @@
 </tr>
 </tbody>
 </table>
-<h3 id="free-and-academic-options-for-students">Free and academic options for students<a class="headerlink" href="#free-and-academic-options-for-students" title="Permanent link">&para;</a></h3>
+<h3 id="free-and-low-cost-options-for-students">Free and low-cost options for students<a class="headerlink" href="#free-and-low-cost-options-for-students" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong>Google BigQuery sandbox</strong> — free tier with monthly query allowance; hosts many public datasets (GDELT, GitHub, Wikipedia, NOAA).</li>
-<li><strong>Databricks Free Edition</strong> — Spark notebooks and SQL with serverless compute.</li>
-<li><strong>Google Colab</strong> — free notebooks; good for Polars, DuckDB, Dask and local-mode Spark.</li>
-<li><strong>Kaggle Notebooks</strong> — free CPU/GPU with many datasets attached.</li>
-<li><strong>Cloud credits for education</strong> — AWS, Google Cloud and Azure run academic credit programmes; availability changes, so check each provider.</li>
+<li><strong>Google BigQuery sandbox:</strong> a free monthly allowance of queries, with many public datasets already loaded (GDELT, GitHub, Wikipedia, NOAA weather).</li>
+<li><strong>Databricks Free Edition:</strong> Spark notebooks and SQL, with no cluster to set up.</li>
+<li><strong>Google Colab:</strong> free notebooks, good for Polars, DuckDB, Dask and Spark in local mode.</li>
+<li><strong>Kaggle Notebooks:</strong> free CPUs and GPUs, with many datasets attached.</li>
+<li><strong>Education credits:</strong> AWS, Google Cloud and Azure all have programmes for universities. They change often, so check each provider.</li>
 </ul>
-<h3 id="thinking-about-cost">Thinking about cost<a class="headerlink" href="#thinking-about-cost" title="Permanent link">&para;</a></h3>
-<p>Cloud cost ≈ compute time × machine price + storage × months + data scanned (for serverless SQL) + <strong>egress</strong> (data leaving the cloud). Habits that save money: store Parquet not CSV (less to scan), partition and filter (scan less), auto-terminate clusters, use spot/preemptible instances for fault-tolerant Spark jobs, and keep compute in the same region as the data. Africa-based regions (e.g., AWS Cape Town <code>af-south-1</code>, Azure South Africa, Google Johannesburg) reduce latency and may matter for data residency requirements (Chapter 13).</p>
-<h2 id="lab-12-a-mini-production-pipeline">Lab 12 — A mini production pipeline<a class="headerlink" href="#lab-12-a-mini-production-pipeline" title="Permanent link">&para;</a></h2>
-<p>Build a daily pipeline for NYC taxi data (simulate days by processing one date at a time) or for a dataset of your choice:</p>
+<h3 id="keeping-costs-down">Keeping costs down<a class="headerlink" href="#keeping-costs-down" title="Permanent link">&para;</a></h3>
+<p>Roughly, a cloud bill is made of:</p>
+<div class="arithmatex">\[
+\text{cost} \approx \text{computing time} \times \text{price per machine} + \text{storage} \times \text{months} + \text{data scanned} + \text{data downloaded out of the cloud}
+\]</div>
+<p>Habits that save money:</p>
+<ul>
+<li>store data as <strong>Parquet</strong>, not CSV, so queries scan less;</li>
+<li><strong>partition and filter</strong> so you read only what you need;</li>
+<li>set clusters to <strong>shut down automatically</strong> when idle;</li>
+<li>use cheaper <strong>spot / preemptible</strong> machines for Spark jobs that can tolerate interruptions;</li>
+<li>keep your computing <strong>in the same region as your data</strong>.</li>
+</ul>
+<p>Cloud regions in Africa (AWS Cape Town <code>af-south-1</code>, Azure South Africa, Google Johannesburg) are faster to reach from Kigali, and may matter for laws about where personal data can be stored (Chapter 13).</p>
+<h2 id="lab-12-a-small-production-pipeline">Lab 12: A small production pipeline<a class="headerlink" href="#lab-12-a-small-production-pipeline" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Lab notebook</p>
+<p>Work through this lab in the notebook <strong><code>labs/notebooks/lab12_pipelines.ipynb</code></strong> from the course repository, or <a href="https://colab.research.google.com/github/seknewna/big-data-analytics-aims/blob/main/labs/notebooks/lab12_pipelines.ipynb">open it in Google Colab</a>. In class we do the core steps together; the steps below are the full lab, to finish on your own.</p>
+</div>
+<p>Build a daily pipeline for the taxi data (pretend each date arrives on its own day) or for a dataset of your choice.</p>
 <ol>
-<li>Bronze: land raw monthly files untouched.</li>
-<li>Silver: clean and deduplicate; write partitioned by <code>ds</code>.</li>
-<li>Gold: daily zone aggregates.</li>
-<li>Add three unit tests (pytest) and three data quality checks.</li>
-<li>Make the gold step idempotent: run the same date twice and prove the row count does not change.</li>
-<li><strong>Optional:</strong> orchestrate with Airflow (<code>pip install apache-airflow</code>, <code>airflow standalone</code>) or Prefect, and run a backfill for one week.</li>
-<li>Package the pipeline in a Docker image and document how to run it.</li>
+<li><strong>Bronze:</strong> copy the raw monthly files, unchanged.</li>
+<li><strong>Silver:</strong> clean and remove duplicates. Save partitioned by <code>ds</code>.</li>
+<li><strong>Gold:</strong> daily totals per zone.</li>
+<li>Write three unit tests with pytest, and three data quality checks.</li>
+<li>Make the gold step safe to re-run: run the same date twice and show that the number of rows does not change.</li>
+<li><strong>Optional:</strong> schedule it with Airflow (<code>pip install apache-airflow</code>, then <code>airflow standalone</code>) or Prefect, and run a backfill for one week.</li>
+<li>Put the pipeline in a Docker image and explain in the README how to run it.</li>
 </ol>
 <h2 id="check-yourself">Check yourself<a class="headerlink" href="#check-yourself" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Why is <code>mode("append")</code> dangerous in a daily job that may be retried?</li>
-<li>What is a backfill, and why does it require idempotency?</li>
-<li>Estimate whether it is cheaper to keep a cluster running 24/7 or to start it for 2 hours per day.</li>
+<li>Why is <code>mode("append")</code> dangerous in a daily job that might be retried?</li>
+<li>What is a backfill, and why does it require steps that are safe to re-run?</li>
+<li>Is it cheaper to keep a cluster running all day, or to start it for 2 hours a day? Make a rough estimate.</li>
 </ol>
+<details class="success">
+<summary>Answer to question 1</summary>
+<p>If the job fails halfway and is retried, or someone runs it twice by mistake, <code>append</code> adds the same day's data a second time. Every total for that day doubles, and nothing warns you. Overwriting that day's folder avoids this.</p>
+</details>
 <h2 id="further-reading">Further reading<a class="headerlink" href="#further-reading" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Reis &amp; Housley. <em>Fundamentals of Data Engineering</em>. O'Reilly.</li>
-<li>Apache Airflow docs: <a href="https://airflow.apache.org/docs/">airflow.apache.org/docs</a></li>
-<li>Google SRE book, chapter on data processing pipelines (free online).</li>
+<li>Reis and Housley. <em>Fundamentals of Data Engineering</em>. O'Reilly.</li>
+<li>Apache Airflow documentation: <a href="https://airflow.apache.org/docs/">airflow.apache.org/docs</a></li>
+<li>Google's <em>Site Reliability Engineering</em> book, chapter on data processing pipelines (free online).</li>
 </ul>
 
 
@@ -2095,7 +2264,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../11-text-graph/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. Text &amp; graph analytics at scale">
+          <a href="../11-text-graph/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. Text and networks">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2105,20 +2274,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                11. Text & graph analytics at scale
+                11. Text and networks
               </div>
             </div>
           </a>
         
         
           
-          <a href="../13-ethics-governance/" class="md-footer__link md-footer__link--next" aria-label="Next: 13. Ethics, privacy &amp; governance">
+          <a href="../13-ethics-governance/" class="md-footer__link md-footer__link--next" aria-label="Next: 13. Ethics, privacy and the law">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                13. Ethics, privacy & governance
+                13. Ethics, privacy and the law
               </div>
             </div>
             <div class="md-footer__button md-icon">

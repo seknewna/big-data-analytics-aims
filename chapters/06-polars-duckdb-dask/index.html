@@ -6,19 +6,19 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="From theory to practice — a Masters course at AIMS Rwanda">
+        <meta name="description" content="From theory to practice: a Masters course at AIMS Rwanda">
       
       
-        <meta name="author" content="AIMS Rwanda — Big Data Analytics">
+        <meta name="author" content="AIMS Rwanda, Big Data Analytics">
       
       
-        <link rel="canonical" href="https://seknewna.github.io/big-data-analytics-aims/chapters/05-polars-duckdb-dask/">
+        <link rel="canonical" href="https://seknewna.github.io/big-data-analytics-aims/chapters/06-polars-duckdb-dask/">
       
       
-        <link rel="prev" href="../04-distributed-computing/">
+        <link rel="prev" href="../05-distributed-computing/">
       
       
-        <link rel="next" href="../06-spark-fundamentals/">
+        <link rel="next" href="../07-spark-fundamentals/">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>5. Polars, DuckDB & Dask - Big Data Analytics with Python</title>
+        <title>6. Polars, DuckDB and Dask - Big Data Analytics with Python</title>
       
     
     
@@ -82,7 +82,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#5-polars-duckdb-dask" class="md-skip">
+        <a href="#6-polars-duckdb-and-dask" class="md-skip">
           Skip to content
         </a>
       
@@ -116,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              5. Polars, DuckDB & Dask
+              6. Polars, DuckDB and Dask
             
           </span>
         </div>
@@ -417,6 +417,8 @@
       
         
       
+        
+      
     
     
     
@@ -476,7 +478,7 @@
   <span class="md-ellipsis">
     
   
-    Syllabus & schedule
+    Syllabus and schedule
   
 
     
@@ -504,7 +506,35 @@
   <span class="md-ellipsis">
     
   
-    Environment setup
+    Setting up your computer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../before-day-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before day 1
   
 
     
@@ -535,6 +565,8 @@
   
     
     
+      
+        
       
         
       
@@ -680,7 +712,7 @@
   <span class="md-ellipsis">
     
   
-    3. Storage, file formats & data lakes
+    3. Storing data well
   
 
     
@@ -701,14 +733,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../04-distributed-computing/" class="md-nav__link">
+      <a href="../04-apis-scraping/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Distributed computing & MapReduce
+    4. Collecting data: APIs and web scraping
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-distributed-computing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Distributed computing and MapReduce
   
 
     
@@ -745,7 +805,7 @@
   <span class="md-ellipsis">
     
   
-    5. Polars, DuckDB & Dask
+    6. Polars, DuckDB and Dask
   
 
     
@@ -763,7 +823,7 @@
   <span class="md-ellipsis">
     
   
-    5. Polars, DuckDB & Dask
+    6. Polars, DuckDB and Dask
   
 
     
@@ -789,10 +849,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#51-eager-versus-lazy-evaluation" class="md-nav__link">
+  <a href="#61-eager-versus-lazy" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.1 Eager versus lazy evaluation
+        6.1 Eager versus lazy
       
     </span>
   </a>
@@ -800,22 +860,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#52-polars" class="md-nav__link">
+  <a href="#62-polars" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.2 Polars
+        6.2 Polars
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="5.2 Polars">
+    <nav class="md-nav" aria-label="6.2 Polars">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#eager-basics" class="md-nav__link">
+  <a href="#the-basics" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Eager basics
+        The basics
       
     </span>
   </a>
@@ -823,10 +883,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#expressions-are-the-key-idea" class="md-nav__link">
+  <a href="#expressions-the-key-idea-in-polars" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Expressions are the key idea
+        Expressions: the key idea in Polars
       
     </span>
   </a>
@@ -834,10 +894,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#lazy-and-streaming-larger-than-memory" class="md-nav__link">
+  <a href="#lazy-mode-and-streaming-bigger-than-memory" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lazy and streaming: larger than memory
+        Lazy mode and streaming: bigger than memory
       
     </span>
   </a>
@@ -845,10 +905,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#window-functions-and-joins" class="md-nav__link">
+  <a href="#joins-and-window-functions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Window functions and joins
+        Joins and window functions
       
     </span>
   </a>
@@ -861,22 +921,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#53-duckdb" class="md-nav__link">
+  <a href="#63-duckdb" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.3 DuckDB
+        6.3 DuckDB
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="5.3 DuckDB">
+    <nav class="md-nav" aria-label="6.3 DuckDB">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#query-remote-files-without-downloading" class="md-nav__link">
+  <a href="#query-files-on-the-internet-without-downloading-them" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Query remote files without downloading
+        Query files on the internet without downloading them
       
     </span>
   </a>
@@ -895,10 +955,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#useful-features" class="md-nav__link">
+  <a href="#handy-duckdb-commands" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Useful features
+        Handy DuckDB commands
       
     </span>
   </a>
@@ -911,22 +971,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#54-dask" class="md-nav__link">
+  <a href="#64-dask" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.4 Dask
+        6.4 Dask
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="5.4 Dask">
+    <nav class="md-nav" aria-label="6.4 Dask">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#dask-beyond-dataframes" class="md-nav__link">
+  <a href="#dask-is-not-only-for-dataframes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Dask beyond DataFrames
+        Dask is not only for DataFrames
       
     </span>
   </a>
@@ -939,10 +999,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#55-choosing-a-tool" class="md-nav__link">
+  <a href="#65-which-tool-should-i-choose" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.5 Choosing a tool
+        6.5 Which tool should I choose?
       
     </span>
   </a>
@@ -950,10 +1010,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab-5-three-engines-one-question" class="md-nav__link">
+  <a href="#lab-6-three-tools-one-question" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 5 — Three engines, one question
+        Lab 6: Three tools, one question
       
     </span>
   </a>
@@ -998,14 +1058,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../06-spark-fundamentals/" class="md-nav__link">
+      <a href="../07-spark-fundamentals/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Apache Spark fundamentals
+    7. Apache Spark basics
   
 
     
@@ -1026,42 +1086,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-spark-sql-performance/" class="md-nav__link">
+      <a href="../08-spark-sql-performance/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Spark SQL & performance tuning
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../08-ml-at-scale/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    8. Machine learning at scale
+    8. Spark SQL and making Spark fast
   
 
     
@@ -1089,7 +1121,7 @@
   <span class="md-ellipsis">
     
   
-    9. Streaming analytics
+    9. Streaming data
   
 
     
@@ -1117,7 +1149,7 @@
   <span class="md-ellipsis">
     
   
-    10. Geospatial & satellite big data
+    10. Maps and satellite data
   
 
     
@@ -1145,7 +1177,7 @@
   <span class="md-ellipsis">
     
   
-    11. Text & graph analytics at scale
+    11. Text and networks
   
 
     
@@ -1173,7 +1205,7 @@
   <span class="md-ellipsis">
     
   
-    12. Pipelines, orchestration & the cloud
+    12. Pipelines and the cloud
   
 
     
@@ -1201,7 +1233,35 @@
   <span class="md-ellipsis">
     
   
-    13. Ethics, privacy & governance
+    13. Ethics, privacy and the law
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14-ml-at-scale-optional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Optional: machine learning at scale
   
 
     
@@ -1315,7 +1375,7 @@
   <span class="md-ellipsis">
     
   
-    A1 Formats & single-node engines
+    A1 File formats and fast tools
   
 
     
@@ -1343,7 +1403,7 @@
   <span class="md-ellipsis">
     
   
-    A2 MapReduce & Spark
+    A2 MapReduce and Spark
   
 
     
@@ -1364,14 +1424,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a3-ml/" class="md-nav__link">
+      <a href="../../assignments/a3-streaming/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A3 Machine learning at scale
+    A3 Streaming
   
 
     
@@ -1392,42 +1452,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a4-streaming/" class="md-nav__link">
+      <a href="../../assignments/a4-geospatial/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A4 Streaming
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../assignments/a5-geospatial/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    A5 Geospatial Rwanda
+    A4 Geospatial data for Rwanda
   
 
     
@@ -1456,6 +1488,34 @@
     
   
     Capstone project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assignments/optional-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Optional machine learning exercise
   
 
     
@@ -1552,7 +1612,7 @@
   <span class="md-ellipsis">
     
   
-    Big data sources
+    Where to find big data
   
 
     
@@ -1684,10 +1744,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#51-eager-versus-lazy-evaluation" class="md-nav__link">
+  <a href="#61-eager-versus-lazy" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.1 Eager versus lazy evaluation
+        6.1 Eager versus lazy
       
     </span>
   </a>
@@ -1695,22 +1755,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#52-polars" class="md-nav__link">
+  <a href="#62-polars" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.2 Polars
+        6.2 Polars
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="5.2 Polars">
+    <nav class="md-nav" aria-label="6.2 Polars">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#eager-basics" class="md-nav__link">
+  <a href="#the-basics" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Eager basics
+        The basics
       
     </span>
   </a>
@@ -1718,10 +1778,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#expressions-are-the-key-idea" class="md-nav__link">
+  <a href="#expressions-the-key-idea-in-polars" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Expressions are the key idea
+        Expressions: the key idea in Polars
       
     </span>
   </a>
@@ -1729,10 +1789,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#lazy-and-streaming-larger-than-memory" class="md-nav__link">
+  <a href="#lazy-mode-and-streaming-bigger-than-memory" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lazy and streaming: larger than memory
+        Lazy mode and streaming: bigger than memory
       
     </span>
   </a>
@@ -1740,10 +1800,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#window-functions-and-joins" class="md-nav__link">
+  <a href="#joins-and-window-functions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Window functions and joins
+        Joins and window functions
       
     </span>
   </a>
@@ -1756,22 +1816,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#53-duckdb" class="md-nav__link">
+  <a href="#63-duckdb" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.3 DuckDB
+        6.3 DuckDB
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="5.3 DuckDB">
+    <nav class="md-nav" aria-label="6.3 DuckDB">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#query-remote-files-without-downloading" class="md-nav__link">
+  <a href="#query-files-on-the-internet-without-downloading-them" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Query remote files without downloading
+        Query files on the internet without downloading them
       
     </span>
   </a>
@@ -1790,10 +1850,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#useful-features" class="md-nav__link">
+  <a href="#handy-duckdb-commands" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Useful features
+        Handy DuckDB commands
       
     </span>
   </a>
@@ -1806,22 +1866,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#54-dask" class="md-nav__link">
+  <a href="#64-dask" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.4 Dask
+        6.4 Dask
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="5.4 Dask">
+    <nav class="md-nav" aria-label="6.4 Dask">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#dask-beyond-dataframes" class="md-nav__link">
+  <a href="#dask-is-not-only-for-dataframes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Dask beyond DataFrames
+        Dask is not only for DataFrames
       
     </span>
   </a>
@@ -1834,10 +1894,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#55-choosing-a-tool" class="md-nav__link">
+  <a href="#65-which-tool-should-i-choose" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.5 Choosing a tool
+        6.5 Which tool should I choose?
       
     </span>
   </a>
@@ -1845,10 +1905,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab-5-three-engines-one-question" class="md-nav__link">
+  <a href="#lab-6-three-tools-one-question" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 5 — Three engines, one question
+        Lab 6: Three tools, one question
       
     </span>
   </a>
@@ -1894,7 +1954,7 @@
 
 
   
-    <a href="https://github.com/seknewna/big-data-analytics-aims/edit/main/docs/chapters/05-polars-duckdb-dask.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/seknewna/big-data-analytics-aims/edit/main/docs/chapters/06-polars-duckdb-dask.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -1902,210 +1962,264 @@
   
 
 
-<h1 id="5-polars-duckdb-dask">5. Polars, DuckDB &amp; Dask<a class="headerlink" href="#5-polars-duckdb-dask" title="Permanent link">&para;</a></h1>
+<h1 id="6-polars-duckdb-and-dask">6. Polars, DuckDB and Dask<a class="headerlink" href="#6-polars-duckdb-and-dask" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
-<p class="admonition-title">Learning objectives</p>
+<p class="admonition-title">What you will learn</p>
 <ul>
-<li>Explain <strong>lazy evaluation</strong> and <strong>query optimisation</strong> and why they matter for big data.</li>
-<li>Write the same analysis in Polars, DuckDB (SQL) and Dask.</li>
-<li>Process datasets larger than RAM on a single machine with streaming execution.</li>
-<li>Choose between these tools and Spark for a given problem.</li>
+<li>What <strong>lazy evaluation</strong> means and why it helps with big data.</li>
+<li>How to write the same analysis in Polars, DuckDB (SQL) and Dask.</li>
+<li>How to process data bigger than your memory on a single computer.</li>
+<li>How to choose between these tools and Spark.</li>
 </ul>
 </div>
-<p>Modern single-node engines handle tens to hundreds of gigabytes on a laptop. Before you rent a cluster, try these.</p>
-<h2 id="51-eager-versus-lazy-evaluation">5.1 Eager versus lazy evaluation<a class="headerlink" href="#51-eager-versus-lazy-evaluation" title="Permanent link">&para;</a></h2>
-<p><strong>Eager</strong> (pandas): every line runs immediately and materialises a full intermediate result.</p>
-<p><strong>Lazy</strong> (Polars LazyFrame, Dask, Spark, DuckDB SQL): each line adds a step to a <strong>query plan</strong>; nothing runs until you ask for a result. The engine can then optimise the whole plan:</p>
+<p>Modern tools can handle tens or even hundreds of gigabytes on an ordinary laptop. Before you pay for a cluster, try these three.</p>
+<h2 id="61-eager-versus-lazy">6.1 Eager versus lazy<a class="headerlink" href="#61-eager-versus-lazy" title="Permanent link">&para;</a></h2>
+<p><strong>Eager</strong> tools, like pandas, run every line immediately. Each line creates a full new table in memory before the next line starts.</p>
+<p><strong>Lazy</strong> tools (Polars in lazy mode, DuckDB, Dask, Spark) work differently. Each line only adds a step to a plan. Nothing runs until you ask for the final result. Then the tool looks at the <strong>whole plan at once</strong> and finds a smarter way to run it.</p>
+<p>Think of shopping. An eager shopper goes to the market for tomatoes, comes home, goes back for onions, comes home, goes back for rice. A lazy shopper writes the full list first, then makes one trip and visits the stalls in the best order.</p>
+<p>When the tool sees the whole plan, it can:</p>
 <ul>
-<li><strong>Projection pushdown</strong> — read only needed columns.</li>
-<li><strong>Predicate pushdown</strong> — apply filters while reading (using Parquet statistics).</li>
-<li><strong>Operator fusion</strong> — combine steps into one pass over the data.</li>
-<li><strong>Streaming</strong> — process the data in batches, never holding it all in memory.</li>
+<li><strong>read only the columns you use</strong> (projection pushdown);</li>
+<li><strong>apply filters while reading the file</strong>, so unwanted rows are never loaded (predicate pushdown);</li>
+<li><strong>combine several steps into one pass</strong> over the data;</li>
+<li><strong>stream the data in batches</strong>, so the whole table never has to be in memory at once.</li>
 </ul>
 <pre class="mermaid"><code>flowchart LR
-    A[scan_parquet&lt;br/&gt;all 19 columns] --&gt; B[with_columns tip_pct] --&gt; C[filter fare &gt; 0] --&gt; D[group_by zone] --&gt; E[select 2 cols]
-    A2[scan only 3 columns&lt;br/&gt;filter during scan] --&gt; D2[compute + group_by in streaming batches]
-    E -. optimiser rewrites .-&gt; A2</code></pre>
-<h2 id="52-polars">5.2 Polars<a class="headerlink" href="#52-polars" title="Permanent link">&para;</a></h2>
-<p>Polars is a DataFrame library written in Rust, built on Arrow, multi-threaded by default, with an expressive expression API.</p>
-<h3 id="eager-basics">Eager basics<a class="headerlink" href="#eager-basics" title="Permanent link">&para;</a></h3>
+    A[Read all 19 columns] --&gt; B[Add tip_pct] --&gt; C[Keep fare &gt; 0] --&gt; D[Group by zone] --&gt; E[Keep 2 columns]
+    A2[Read only 3 columns,&lt;br/&gt;filtering while reading] --&gt; D2[Compute and group&lt;br/&gt;in small batches]
+    E -. the optimiser rewrites the plan .-&gt; A2</code></pre>
+<p>The top row is what you wrote. The bottom row is what a lazy engine actually runs.</p>
+<h2 id="62-polars">6.2 Polars<a class="headerlink" href="#62-polars" title="Permanent link">&para;</a></h2>
+<p>Polars is a DataFrame library like pandas, but written in Rust, built on Arrow, and it uses all your CPU cores automatically.</p>
+<h3 id="the-basics">The basics<a class="headerlink" href="#the-basics" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">polars</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pl</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pl</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">schema</span><span class="p">)</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">schema</span><span class="p">)</span>                       <span class="c1"># column names and types</span>
 <a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="n">out</span> <span class="o">=</span> <span class="p">(</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n">df</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"fare_amount"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>      <span class="o">.</span><span class="n">with_columns</span><span class="p">((</span><span class="mi">100</span> <span class="o">*</span> <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"tip_amount"</span><span class="p">)</span> <span class="o">/</span> <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"fare_amount"</span><span class="p">))</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"tip_pct"</span><span class="p">))</span>
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>      <span class="o">.</span><span class="n">group_by</span><span class="p">(</span><span class="s2">"PULocationID"</span><span class="p">)</span>
-<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>      <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">len</span><span class="p">()</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">),</span>
-<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>           <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"tip_pct"</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"mean_tip_pct"</span><span class="p">),</span>
-<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>           <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"trip_distance"</span><span class="p">)</span><span class="o">.</span><span class="n">median</span><span class="p">()</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"median_km"</span><span class="p">))</span>
-<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>      <span class="o">.</span><span class="n">sort</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">,</span> <span class="n">descending</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
-<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="p">)</span>
-<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="nb">print</span><span class="p">(</span><span class="n">out</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="n">result</span> <span class="o">=</span> <span class="p">(</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n">df</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"fare_amount"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span>                         <span class="c1"># keep paid trips</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>      <span class="o">.</span><span class="n">with_columns</span><span class="p">(</span>                                             <span class="c1"># add a new column</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>          <span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"tip_amount"</span><span class="p">)</span> <span class="o">/</span> <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"fare_amount"</span><span class="p">))</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"tip_pct"</span><span class="p">)</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>      <span class="p">)</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>      <span class="o">.</span><span class="n">group_by</span><span class="p">(</span><span class="s2">"PULocationID"</span><span class="p">)</span>                                  <span class="c1"># one group per pickup zone</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>      <span class="o">.</span><span class="n">agg</span><span class="p">(</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>          <span class="n">pl</span><span class="o">.</span><span class="n">len</span><span class="p">()</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">),</span>                               <span class="c1"># number of trips</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>          <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"tip_pct"</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"mean_tip_pct"</span><span class="p">),</span>        <span class="c1"># average tip %</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>          <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"trip_distance"</span><span class="p">)</span><span class="o">.</span><span class="n">median</span><span class="p">()</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"median_miles"</span><span class="p">),</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>      <span class="p">)</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>      <span class="o">.</span><span class="n">sort</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">,</span> <span class="n">descending</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>                            <span class="c1"># busiest zones first</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="p">)</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
 </code></pre></div>
-<h3 id="expressions-are-the-key-idea">Expressions are the key idea<a class="headerlink" href="#expressions-are-the-key-idea" title="Permanent link">&para;</a></h3>
-<p><code>pl.col("fare_amount") &gt; 0</code> is not computed immediately; it is an <strong>expression</strong> that Polars can optimise and run in parallel across columns.</p>
+<p><strong>Reading the code line by line:</strong> keep trips with a positive fare, add a <code>tip_pct</code> column, group by pickup zone, compute three summaries per zone, and sort. The brackets around the whole thing let us write one step per line.</p>
+<h3 id="expressions-the-key-idea-in-polars">Expressions: the key idea in Polars<a class="headerlink" href="#expressions-the-key-idea-in-polars" title="Permanent link">&para;</a></h3>
+<p><code>pl.col("fare_amount") &gt; 0</code> does not compute anything by itself. It is an <strong>expression</strong>: a description of a computation. Polars collects expressions and runs them in parallel, often on several columns at once.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">df</span><span class="o">.</span><span class="n">select</span><span class="p">(</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"tpep_pickup_datetime"</span><span class="p">)</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">hour</span><span class="p">()</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"hour"</span><span class="p">),</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"^.*_amount$"</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span>                       <span class="c1"># regex: all amount columns</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="n">pl</span><span class="o">.</span><span class="n">when</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"trip_distance"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">then</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">lit</span><span class="p">(</span><span class="s2">"long"</span><span class="p">))</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>      <span class="o">.</span><span class="n">otherwise</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">lit</span><span class="p">(</span><span class="s2">"short"</span><span class="p">))</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"trip_type"</span><span class="p">),</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="p">)</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"tpep_pickup_datetime"</span><span class="p">)</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">hour</span><span class="p">()</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"hour"</span><span class="p">),</span>   <span class="c1"># hour of the pickup</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"^.*_amount$"</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span>                              <span class="c1"># every column ending in "_amount"</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="n">pl</span><span class="o">.</span><span class="n">when</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"trip_distance"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">)</span>                     <span class="c1"># if ... then ... otherwise</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>      <span class="o">.</span><span class="n">then</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">lit</span><span class="p">(</span><span class="s2">"long"</span><span class="p">))</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>      <span class="o">.</span><span class="n">otherwise</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">lit</span><span class="p">(</span><span class="s2">"short"</span><span class="p">))</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>      <span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"trip_type"</span><span class="p">),</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="p">)</span>
 </code></pre></div>
-<h3 id="lazy-and-streaming-larger-than-memory">Lazy and streaming: larger than memory<a class="headerlink" href="#lazy-and-streaming-larger-than-memory" title="Permanent link">&para;</a></h3>
+<p>Notice the second line: a regular expression (<code>^.*_amount$</code>) selects all the money columns at once.</p>
+<h3 id="lazy-mode-and-streaming-bigger-than-memory">Lazy mode and streaming: bigger than memory<a class="headerlink" href="#lazy-mode-and-streaming-bigger-than-memory" title="Permanent link">&para;</a></h3>
+<p>To use lazy mode, start with <code>scan_parquet</code> instead of <code>read_parquet</code>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">lazy</span> <span class="o">=</span> <span class="p">(</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">pl</span><span class="o">.</span><span class="n">scan_parquet</span><span class="p">(</span><span class="s2">"data/yellow_2024_*.parquet"</span><span class="p">)</span>      <span class="c1"># glob over many files, nothing read yet</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">pl</span><span class="o">.</span><span class="n">scan_parquet</span><span class="p">(</span><span class="s2">"data/yellow_2024_*.parquet"</span><span class="p">)</span>   <span class="c1"># many files; nothing is read yet</span>
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>      <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"fare_amount"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span>
 <a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>      <span class="o">.</span><span class="n">group_by</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"tpep_pickup_datetime"</span><span class="p">)</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">month</span><span class="p">()</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"month"</span><span class="p">))</span>
 <a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>      <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">len</span><span class="p">(),</span> <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"total_amount"</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
 <a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>      <span class="o">.</span><span class="n">sort</span><span class="p">(</span><span class="s2">"month"</span><span class="p">)</span>
 <a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="p">)</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="nb">print</span><span class="p">(</span><span class="n">lazy</span><span class="o">.</span><span class="n">explain</span><span class="p">())</span>                 <span class="c1"># inspect the optimised plan</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="n">result</span> <span class="o">=</span> <span class="n">lazy</span><span class="o">.</span><span class="n">collect</span><span class="p">(</span><span class="n">engine</span><span class="o">=</span><span class="s2">"streaming"</span><span class="p">)</span>   <span class="c1"># batch-wise execution, low memory</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="nb">print</span><span class="p">(</span><span class="n">lazy</span><span class="o">.</span><span class="n">explain</span><span class="p">())</span>                        <span class="c1"># show the optimised plan</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="n">result</span> <span class="o">=</span> <span class="n">lazy</span><span class="o">.</span><span class="n">collect</span><span class="p">(</span><span class="n">engine</span><span class="o">=</span><span class="s2">"streaming"</span><span class="p">)</span>    <span class="c1"># now run it, in small batches</span>
 </code></pre></div>
-<p>Look for <code>PROJECT 3/19 COLUMNS</code> and <code>SELECTION</code> inside the scan in the plan: proof of pushdown.</p>
-<h3 id="window-functions-and-joins">Window functions and joins<a class="headerlink" href="#window-functions-and-joins" title="Permanent link">&para;</a></h3>
+<p><strong>What happens:</strong></p>
+<ul>
+<li><code>scan_parquet</code> with <code>*</code> in the file name points at all the matching files, but reads nothing.</li>
+<li><code>explain()</code> prints the plan Polars will run. Look for <code>PROJECT 3/19 COLUMNS</code> (only 3 of the 19 columns will be read) and <code>SELECTION</code> inside the scan (the filter happens while reading).</li>
+<li><code>collect(engine="streaming")</code> runs the plan in batches, so memory use stays low.</li>
+</ul>
+<h3 id="joins-and-window-functions">Joins and window functions<a class="headerlink" href="#joins-and-window-functions" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">zones</span> <span class="o">=</span> <span class="n">pl</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv"</span><span class="p">)</span>
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
-<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="n">ranked</span> <span class="o">=</span> <span class="p">(</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="n">top3</span> <span class="o">=</span> <span class="p">(</span>
 <a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="n">df</span><span class="o">.</span><span class="n">lazy</span><span class="p">()</span>
-<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>      <span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">zones</span><span class="o">.</span><span class="n">lazy</span><span class="p">(),</span> <span class="n">left_on</span><span class="o">=</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s2">"LocationID"</span><span class="p">)</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>      <span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">zones</span><span class="o">.</span><span class="n">lazy</span><span class="p">(),</span> <span class="n">left_on</span><span class="o">=</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s2">"LocationID"</span><span class="p">)</span>  <span class="c1"># add zone names</span>
 <a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>      <span class="o">.</span><span class="n">group_by</span><span class="p">([</span><span class="s2">"Borough"</span><span class="p">,</span> <span class="s2">"Zone"</span><span class="p">])</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">len</span><span class="p">()</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">))</span>
-<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>      <span class="o">.</span><span class="n">with_columns</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">)</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="n">descending</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">over</span><span class="p">(</span><span class="s2">"Borough"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"rank_in_borough"</span><span class="p">))</span>
-<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>      <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"rank_in_borough"</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mi">3</span><span class="p">)</span>
-<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>      <span class="o">.</span><span class="n">collect</span><span class="p">()</span>
-<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="p">)</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>      <span class="o">.</span><span class="n">with_columns</span><span class="p">(</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>          <span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"trips"</span><span class="p">)</span><span class="o">.</span><span class="n">rank</span><span class="p">(</span><span class="n">descending</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>            <span class="o">.</span><span class="n">over</span><span class="p">(</span><span class="s2">"Borough"</span><span class="p">)</span>                         <span class="c1"># rank within each borough</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>            <span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"rank_in_borough"</span><span class="p">)</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>      <span class="p">)</span>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>      <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">pl</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"rank_in_borough"</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mi">3</span><span class="p">)</span>        <span class="c1"># keep the top 3 per borough</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>      <span class="o">.</span><span class="n">collect</span><span class="p">()</span>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="p">)</span>
 </code></pre></div>
-<h2 id="53-duckdb">5.3 DuckDB<a class="headerlink" href="#53-duckdb" title="Permanent link">&para;</a></h2>
-<p>DuckDB is an in-process analytical SQL database — "SQLite for analytics". There is no server; it runs inside Python, queries Parquet/CSV/JSON files directly (including over HTTP and S3), spills to disk when memory runs out, and uses all cores.</p>
+<p><code>.over("Borough")</code> is a <strong>window function</strong>. It ranks zones separately inside each borough, without collapsing the rows. You will meet window functions again in Spark (Chapter 8).</p>
+<h2 id="63-duckdb">6.3 DuckDB<a class="headerlink" href="#63-duckdb" title="Permanent link">&para;</a></h2>
+<p>DuckDB is a SQL database that runs <strong>inside your Python program</strong>. There is no server to install. People often describe it as "SQLite for analytics". It:</p>
+<ul>
+<li>reads Parquet, CSV and JSON files directly, even over the internet;</li>
+<li>uses all your cores;</li>
+<li>writes temporary data to disk when memory runs out, instead of crashing.</li>
+</ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">duckdb</span>
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">con</span> <span class="o">=</span> <span class="n">duckdb</span><span class="o">.</span><span class="n">connect</span><span class="p">()</span>            <span class="c1"># in-memory; use duckdb.connect("lab.duckdb") to persist</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">con</span> <span class="o">=</span> <span class="n">duckdb</span><span class="o">.</span><span class="n">connect</span><span class="p">()</span>     <span class="c1"># an in-memory database; use duckdb.connect("lab.duckdb") to save it</span>
 <a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>
 <a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="n">con</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"""</span>
 <a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="s2">    SELECT PULocationID,</span>
-<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="s2">           count(*)                          AS trips,</span>
-<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="s2">           avg(tip_amount / fare_amount)*100 AS mean_tip_pct,</span>
-<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="s2">           quantile_cont(trip_distance, 0.5) AS median_km</span>
-<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="s2">    FROM 'data/yellow_2024_*.parquet'</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="s2">           count(*)                            AS trips,</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="s2">           avg(tip_amount / fare_amount) * 100 AS mean_tip_pct,</span>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="s2">           quantile_cont(trip_distance, 0.5)   AS median_miles</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="s2">    FROM 'data/yellow_2024_*.parquet'          -- query the files directly</span>
 <a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="s2">    WHERE fare_amount &gt; 0</span>
-<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="s2">    GROUP BY 1</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="s2">    GROUP BY 1                                 -- 1 means the first column, PULocationID</span>
 <a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="s2">    ORDER BY trips DESC</span>
 <a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="s2">    LIMIT 10</span>
 <a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a><span class="s2">"""</span><span class="p">)</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </code></pre></div>
-<h3 id="query-remote-files-without-downloading">Query remote files without downloading<a class="headerlink" href="#query-remote-files-without-downloading" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">con</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"INSTALL httpfs; LOAD httpfs;"</span><span class="p">)</span>
+<p>Notice that the <code>FROM</code> clause is just a file name with a wildcard. There is no "load" step.</p>
+<h3 id="query-files-on-the-internet-without-downloading-them">Query files on the internet without downloading them<a class="headerlink" href="#query-files-on-the-internet-without-downloading-them" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">con</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"INSTALL httpfs; LOAD httpfs;"</span><span class="p">)</span>     <span class="c1"># add support for http and s3 addresses</span>
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="n">con</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"""</span>
 <a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="s2">    SELECT count(*), avg(trip_distance)</span>
 <a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="s2">    FROM 'https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-03.parquet'</span>
 <a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="s2">"""</span><span class="p">)</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </code></pre></div>
-<p>Because of Parquet footers and HTTP range requests, DuckDB fetches only the bytes it needs.</p>
+<p><strong>How can this be fast?</strong> DuckDB first reads the small Parquet footer (Chapter 3). The footer tells it exactly where the <code>trip_distance</code> column sits inside the file. DuckDB then downloads just those bytes, not the whole file.</p>
 <h3 id="mix-sql-and-dataframes">Mix SQL and DataFrames<a class="headerlink" href="#mix-sql-and-dataframes" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
-<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="n">zones</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv"</span><span class="p">)</span>
-<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>
-<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="n">top</span> <span class="o">=</span> <span class="n">con</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"""</span>
-<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="s2">    SELECT z.Borough, count(*) AS trips</span>
-<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="s2">    FROM 'data/yellow_2024_01.parquet' t</span>
-<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="s2">    JOIN zones z ON t.PULocationID = z.LocationID</span>
-<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="s2">    GROUP BY 1 ORDER BY 2 DESC</span>
-<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="s2">"""</span><span class="p">)</span><span class="o">.</span><span class="n">pl</span><span class="p">()</span>          <span class="c1"># .df() for pandas, .arrow() for Arrow, .pl() for Polars</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="n">zones</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv"</span><span class="p">)</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="n">by_borough</span> <span class="o">=</span> <span class="n">con</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"""</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="s2">    SELECT z.Borough, count(*) AS trips</span>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="s2">    FROM 'data/yellow_2024_01.parquet' AS t</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="s2">    JOIN zones AS z ON t.PULocationID = z.LocationID    -- zones is the pandas DataFrame above</span>
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="s2">    GROUP BY 1</span>
+<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="s2">    ORDER BY 2 DESC</span>
+<a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a><span class="s2">"""</span><span class="p">)</span><span class="o">.</span><span class="n">pl</span><span class="p">()</span>        <span class="c1"># get the result as Polars; use .df() for pandas or .arrow() for Arrow</span>
 </code></pre></div>
-<h3 id="useful-features">Useful features<a class="headerlink" href="#useful-features" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="k">EXPLAIN</span><span class="w"> </span><span class="k">ANALYZE</span><span class="w"> </span><span class="k">SELECT</span><span class="w"> </span><span class="p">...;</span><span class="w">                          </span><span class="c1">-- plan with timings</span>
-<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="k">COPY</span><span class="w"> </span><span class="p">(</span><span class="k">SELECT</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="s1">'raw/*.csv'</span><span class="p">)</span><span class="w"> </span><span class="k">TO</span><span class="w"> </span><span class="s1">'clean'</span><span class="w"> </span><span class="p">(</span><span class="n">FORMAT</span><span class="w"> </span><span class="n">parquet</span><span class="p">,</span><span class="w"> </span><span class="n">PARTITION_BY</span><span class="w"> </span><span class="p">(</span><span class="k">year</span><span class="p">,</span><span class="w"> </span><span class="k">month</span><span class="p">));</span>
-<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="n">SUMMARIZE</span><span class="w"> </span><span class="k">SELECT</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="s1">'data/yellow_2024_01.parquet'</span><span class="p">;</span><span class="w">   </span><span class="c1">-- instant data profile</span>
-<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="k">SET</span><span class="w"> </span><span class="n">memory_limit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'4GB'</span><span class="p">;</span><span class="w"> </span><span class="k">SET</span><span class="w"> </span><span class="n">threads</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span>
+<p>DuckDB can see the pandas DataFrame <code>zones</code> simply by its variable name.</p>
+<h3 id="handy-duckdb-commands">Handy DuckDB commands<a class="headerlink" href="#handy-duckdb-commands" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="k">EXPLAIN</span><span class="w"> </span><span class="k">ANALYZE</span><span class="w"> </span><span class="k">SELECT</span><span class="w"> </span><span class="p">...;</span><span class="w">          </span><span class="c1">-- show the plan and how long each step took</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="c1">-- Convert a folder of CSV files into partitioned Parquet in one command</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="k">COPY</span><span class="w"> </span><span class="p">(</span><span class="k">SELECT</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="s1">'raw/*.csv'</span><span class="p">)</span><span class="w"> </span><span class="k">TO</span><span class="w"> </span><span class="s1">'clean'</span><span class="w"> </span><span class="p">(</span><span class="n">FORMAT</span><span class="w"> </span><span class="n">parquet</span><span class="p">,</span><span class="w"> </span><span class="n">PARTITION_BY</span><span class="w"> </span><span class="p">(</span><span class="k">year</span><span class="p">,</span><span class="w"> </span><span class="k">month</span><span class="p">));</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="n">SUMMARIZE</span><span class="w"> </span><span class="k">SELECT</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="s1">'data/yellow_2024_01.parquet'</span><span class="p">;</span><span class="w">   </span><span class="c1">-- instant profile of every column</span>
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="k">SET</span><span class="w"> </span><span class="n">memory_limit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'4GB'</span><span class="p">;</span><span class="w">            </span><span class="c1">-- stay within 4 GB of memory</span>
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="k">SET</span><span class="w"> </span><span class="n">threads</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span><span class="w">                     </span><span class="c1">-- use 4 cores</span>
 </code></pre></div>
-<h2 id="54-dask">5.4 Dask<a class="headerlink" href="#54-dask" title="Permanent link">&para;</a></h2>
-<p>Dask parallelises the familiar pandas and NumPy APIs by splitting data into many smaller pandas DataFrames (partitions) and building a <strong>task graph</strong>. It scales from a laptop to a cluster with the same code.</p>
+<h2 id="64-dask">6.4 Dask<a class="headerlink" href="#64-dask" title="Permanent link">&para;</a></h2>
+<p>Dask lets you keep the familiar pandas and NumPy style, but splits the data into many small pandas DataFrames called <strong>partitions</strong>. It builds a <strong>task graph</strong> (a plan of small tasks) and runs the tasks in parallel. The same code runs on a laptop or on a cluster.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">dask.dataframe</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">dd</span>
 <a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">dask.distributed</span><span class="w"> </span><span class="kn">import</span> <span class="n">Client</span>
 <a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>
-<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="n">client</span> <span class="o">=</span> <span class="n">Client</span><span class="p">()</span>            <span class="c1"># local cluster: one worker per core; dashboard link printed</span>
-<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="nb">print</span><span class="p">(</span><span class="n">client</span><span class="o">.</span><span class="n">dashboard_link</span><span class="p">)</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="n">client</span> <span class="o">=</span> <span class="n">Client</span><span class="p">()</span>               <span class="c1"># start a local "cluster": one worker per core</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="nb">print</span><span class="p">(</span><span class="n">client</span><span class="o">.</span><span class="n">dashboard_link</span><span class="p">)</span>    <span class="c1"># open this link to watch the work live</span>
 <a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a>
-<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="n">ddf</span> <span class="o">=</span> <span class="n">dd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="s2">"data/yellow_2024_*.parquet"</span><span class="p">,</span>
-<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>                      <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">,</span> <span class="s2">"tip_amount"</span><span class="p">,</span> <span class="s2">"trip_distance"</span><span class="p">])</span>
-<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="nb">print</span><span class="p">(</span><span class="n">ddf</span><span class="o">.</span><span class="n">npartitions</span><span class="p">)</span>
-<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a>
-<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="n">result</span> <span class="o">=</span> <span class="p">(</span><span class="n">ddf</span><span class="p">[</span><span class="n">ddf</span><span class="o">.</span><span class="n">fare_amount</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">]</span>
-<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>          <span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">tip_pct</span><span class="o">=</span><span class="k">lambda</span> <span class="n">d</span><span class="p">:</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">d</span><span class="o">.</span><span class="n">tip_amount</span> <span class="o">/</span> <span class="n">d</span><span class="o">.</span><span class="n">fare_amount</span><span class="p">)</span>
-<a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a>          <span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"PULocationID"</span><span class="p">)</span>
-<a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a>          <span class="o">.</span><span class="n">agg</span><span class="p">({</span><span class="s2">"tip_pct"</span><span class="p">:</span> <span class="s2">"mean"</span><span class="p">,</span> <span class="s2">"trip_distance"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"mean"</span><span class="p">,</span> <span class="s2">"max"</span><span class="p">]}))</span>
-<a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a>
-<a id="__codelineno-8-16" name="__codelineno-8-16" href="#__codelineno-8-16"></a><span class="n">result</span><span class="o">.</span><span class="n">visualize</span><span class="p">(</span><span class="s2">"graph.png"</span><span class="p">)</span>   <span class="c1"># optional: draw the task graph (needs graphviz)</span>
-<a id="__codelineno-8-17" name="__codelineno-8-17" href="#__codelineno-8-17"></a><span class="n">pdf</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">compute</span><span class="p">()</span>          <span class="c1"># execute → pandas DataFrame</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="n">ddf</span> <span class="o">=</span> <span class="n">dd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>    <span class="s2">"data/yellow_2024_*.parquet"</span><span class="p">,</span>
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>    <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">,</span> <span class="s2">"tip_amount"</span><span class="p">,</span> <span class="s2">"trip_distance"</span><span class="p">],</span>
+<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="p">)</span>
+<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Number of partitions:"</span><span class="p">,</span> <span class="n">ddf</span><span class="o">.</span><span class="n">npartitions</span><span class="p">)</span>
+<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>
+<a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a><span class="n">result</span> <span class="o">=</span> <span class="p">(</span>
+<a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a>    <span class="n">ddf</span><span class="p">[</span><span class="n">ddf</span><span class="o">.</span><span class="n">fare_amount</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">]</span>
+<a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a>       <span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">tip_pct</span><span class="o">=</span><span class="k">lambda</span> <span class="n">d</span><span class="p">:</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">d</span><span class="o">.</span><span class="n">tip_amount</span> <span class="o">/</span> <span class="n">d</span><span class="o">.</span><span class="n">fare_amount</span><span class="p">)</span>
+<a id="__codelineno-8-16" name="__codelineno-8-16" href="#__codelineno-8-16"></a>       <span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"PULocationID"</span><span class="p">)</span>
+<a id="__codelineno-8-17" name="__codelineno-8-17" href="#__codelineno-8-17"></a>       <span class="o">.</span><span class="n">agg</span><span class="p">({</span><span class="s2">"tip_pct"</span><span class="p">:</span> <span class="s2">"mean"</span><span class="p">,</span> <span class="s2">"trip_distance"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"mean"</span><span class="p">,</span> <span class="s2">"max"</span><span class="p">]})</span>
+<a id="__codelineno-8-18" name="__codelineno-8-18" href="#__codelineno-8-18"></a><span class="p">)</span>
+<a id="__codelineno-8-19" name="__codelineno-8-19" href="#__codelineno-8-19"></a>
+<a id="__codelineno-8-20" name="__codelineno-8-20" href="#__codelineno-8-20"></a><span class="n">pdf</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">compute</span><span class="p">()</span>          <span class="c1"># nothing ran until now; the result is a normal pandas DataFrame</span>
 </code></pre></div>
-<h3 id="dask-beyond-dataframes">Dask beyond DataFrames<a class="headerlink" href="#dask-beyond-dataframes" title="Permanent link">&para;</a></h3>
+<p><strong>What to notice:</strong> the code looks almost exactly like pandas. The difference is the last line. Until you call <code>.compute()</code>, Dask only builds a plan. Open the dashboard link while it runs: you will see each core working on its partitions. It is a wonderful teaching tool.</p>
+<h3 id="dask-is-not-only-for-dataframes">Dask is not only for DataFrames<a class="headerlink" href="#dask-is-not-only-for-dataframes" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">dask.array</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">da</span>
-<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="n">x</span> <span class="o">=</span> <span class="n">da</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">random</span><span class="p">((</span><span class="mi">100_000</span><span class="p">,</span> <span class="mi">10_000</span><span class="p">),</span> <span class="n">chunks</span><span class="o">=</span><span class="p">(</span><span class="mi">10_000</span><span class="p">,</span> <span class="mi">10_000</span><span class="p">))</span>   <span class="c1"># 8 GB, never all in RAM</span>
-<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="nb">print</span><span class="p">((</span><span class="n">x</span> <span class="o">-</span> <span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">))</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)[:</span><span class="mi">5</span><span class="p">]</span><span class="o">.</span><span class="n">compute</span><span class="p">())</span>
-<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>
-<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="kn">import</span><span class="w"> </span><span class="nn">dask</span>
-<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="nd">@dask</span><span class="o">.</span><span class="n">delayed</span>
-<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="k">def</span><span class="w"> </span><span class="nf">process</span><span class="p">(</span><span class="n">path</span><span class="p">):</span> <span class="o">...</span>
-<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="n">results</span> <span class="o">=</span> <span class="n">dask</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="o">*</span><span class="p">[</span><span class="n">process</span><span class="p">(</span><span class="n">p</span><span class="p">)</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">paths</span><span class="p">])</span>   <span class="c1"># parallelise arbitrary Python</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="c1"># An 8 GB array, split into 10 blocks of 800 MB. It never sits in memory all at once.</span>
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="n">x</span> <span class="o">=</span> <span class="n">da</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">random</span><span class="p">((</span><span class="mi">100_000</span><span class="p">,</span> <span class="mi">10_000</span><span class="p">),</span> <span class="n">chunks</span><span class="o">=</span><span class="p">(</span><span class="mi">10_000</span><span class="p">,</span> <span class="mi">10_000</span><span class="p">))</span>
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="nb">print</span><span class="p">((</span><span class="n">x</span> <span class="o">-</span> <span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">))</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)[:</span><span class="mi">5</span><span class="p">]</span><span class="o">.</span><span class="n">compute</span><span class="p">())</span>
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>
+<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="kn">import</span><span class="w"> </span><span class="nn">dask</span>
+<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a>
+<a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a><span class="nd">@dask</span><span class="o">.</span><span class="n">delayed</span>                    <span class="c1"># turn any Python function into a lazy task</span>
+<a id="__codelineno-9-10" name="__codelineno-9-10" href="#__codelineno-9-10"></a><span class="k">def</span><span class="w"> </span><span class="nf">process</span><span class="p">(</span><span class="n">path</span><span class="p">):</span>
+<a id="__codelineno-9-11" name="__codelineno-9-11" href="#__codelineno-9-11"></a>    <span class="o">...</span>                          <span class="c1"># your own code</span>
+<a id="__codelineno-9-12" name="__codelineno-9-12" href="#__codelineno-9-12"></a>
+<a id="__codelineno-9-13" name="__codelineno-9-13" href="#__codelineno-9-13"></a><span class="n">results</span> <span class="o">=</span> <span class="n">dask</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="o">*</span><span class="p">[</span><span class="n">process</span><span class="p">(</span><span class="n">p</span><span class="p">)</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">paths</span><span class="p">])</span>   <span class="c1"># run all of them in parallel</span>
 </code></pre></div>
-<p>Dask arrays power <strong>xarray</strong> for climate and satellite data (Chapter 10), and Dask-ML for scalable scikit-learn (Chapter 8). Open the dashboard while jobs run: the task stream, progress bars and memory panels are excellent teaching tools.</p>
-<h2 id="55-choosing-a-tool">5.5 Choosing a tool<a class="headerlink" href="#55-choosing-a-tool" title="Permanent link">&para;</a></h2>
+<p>Dask arrays power <strong>xarray</strong>, which we use for climate and satellite data in Chapter 10.</p>
+<h2 id="65-which-tool-should-i-choose">6.5 Which tool should I choose?<a class="headerlink" href="#65-which-tool-should-i-choose" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Situation</th>
-<th>Recommended</th>
+<th>Your situation</th>
+<th>Good choice</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Data fits comfortably in RAM, team knows pandas</td>
-<td>pandas (with Arrow dtypes)</td>
+<td>The data fits easily in memory and your team knows pandas</td>
+<td>pandas (with Arrow types)</td>
 </tr>
 <tr>
-<td>1–200 GB on one machine, DataFrame style</td>
-<td><strong>Polars</strong> (lazy + streaming)</td>
+<td>1 to 200 GB on one machine, you like DataFrames</td>
+<td><strong>Polars</strong> (lazy and streaming)</td>
 </tr>
 <tr>
-<td>1–200 GB on one machine, SQL style, ad-hoc exploration of files</td>
+<td>1 to 200 GB on one machine, you like SQL, you want to explore files quickly</td>
 <td><strong>DuckDB</strong></td>
 </tr>
 <tr>
-<td>Need the pandas/NumPy/scikit-learn API on multiple machines, or arbitrary Python task parallelism, or n-dimensional arrays</td>
+<td>You want pandas, NumPy or scikit-learn style on several machines, or arrays, or to parallelise your own Python functions</td>
 <td><strong>Dask</strong></td>
 </tr>
 <tr>
-<td>Multi-terabyte data, shared clusters, streaming, mature ecosystem, JVM integration</td>
-<td><strong>Spark</strong> (Chapters 6–9)</td>
+<td>Many terabytes, shared clusters, streaming, a big ecosystem</td>
+<td><strong>Spark</strong> (Chapters 7 to 9)</td>
 </tr>
 </tbody>
 </table>
-<p>These tools interoperate through Arrow, so you can mix them in one notebook.</p>
-<h2 id="lab-5-three-engines-one-question">Lab 5 — Three engines, one question<a class="headerlink" href="#lab-5-three-engines-one-question" title="Permanent link">&para;</a></h2>
-<p>Using 3–12 months of NYC yellow taxi data (choose a size that is larger than comfortable for pandas on your machine):</p>
-<p><strong>Question:</strong> for each hour of the day and day of the week, what is the median trip speed (km/h) in Manhattan? (Distance is in miles: multiply by 1.609.)</p>
+<p>These tools all speak Arrow, so you can mix them freely in one notebook.</p>
+<h2 id="lab-6-three-tools-one-question">Lab 6: Three tools, one question<a class="headerlink" href="#lab-6-three-tools-one-question" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Lab notebook</p>
+<p>Work through this lab in the notebook <strong><code>labs/notebooks/lab06_polars_duckdb_dask.ipynb</code></strong> from the course repository, or <a href="https://colab.research.google.com/github/seknewna/big-data-analytics-aims/blob/main/labs/notebooks/lab06_polars_duckdb_dask.ipynb">open it in Google Colab</a>. In class we do the core steps together; the steps below are the full lab, to finish on your own.</p>
+</div>
+<p>Use 3 to 12 months of New York taxi data. Pick a size that feels too big for pandas on your computer.</p>
+<p><strong>The question:</strong> for each hour of the day and each day of the week, what is the median trip speed (in km/h) in Manhattan? Distances are in miles, so multiply by 1.609 to get kilometres.</p>
 <ol>
-<li>Answer it in pandas (if possible), Polars lazy, DuckDB SQL, and Dask.</li>
-<li>Record wall-clock time and peak memory for each (use <code>/usr/bin/time -v python script.py</code> on Linux, or <code>memory_profiler</code>).</li>
-<li>Print the Polars plan and DuckDB <code>EXPLAIN</code> output; identify the pushdowns.</li>
-<li>Plot a heatmap (hour × weekday) of median speed.</li>
-<li>Write a half-page recommendation: which engine would you choose for this team, and why?</li>
+<li>Answer the question with pandas (if it fits), Polars in lazy mode, DuckDB, and Dask.</li>
+<li>Record how long each one takes and its peak memory. On Linux you can run <code>/usr/bin/time -v python script.py</code>; elsewhere use <code>memory_profiler</code>.</li>
+<li>Print the Polars plan and the DuckDB <code>EXPLAIN</code> output. Point out where the pushdowns happen.</li>
+<li>Draw a heatmap of median speed: hours along one axis, weekdays along the other.</li>
+<li>Write half a page: which tool would you recommend to a team doing this every week, and why?</li>
 </ol>
 <h2 id="check-yourself">Check yourself<a class="headerlink" href="#check-yourself" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Why can a lazy engine use less memory than an eager one for the same query?</li>
-<li>In Dask, what is a partition? What happens if you have 3 partitions and 16 cores?</li>
+<li>Why can a lazy tool use less memory than an eager one for the same question?</li>
+<li>In Dask, what is a partition? What happens if you have only 3 partitions and 16 cores?</li>
 <li>When is DuckDB a better choice than Spark? When is it worse?</li>
 </ol>
+<details class="success">
+<summary>Answer to question 2</summary>
+<p>A partition is one small pandas DataFrame, one piece of the full table. With 3 partitions, at most 3 cores can work at the same time, and the other 13 sit idle. You would want at least 16 partitions, and usually two to four times more.</p>
+</details>
 <h2 id="further-reading">Further reading<a class="headerlink" href="#further-reading" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Polars user guide: <a href="https://docs.pola.rs/">docs.pola.rs</a></li>
 <li>DuckDB documentation: <a href="https://duckdb.org/docs/">duckdb.org/docs</a></li>
 <li>Dask tutorial: <a href="https://tutorial.dask.org/">tutorial.dask.org</a></li>
-<li>Raasveldt &amp; Mühleisen (2019). <em>DuckDB: an Embeddable Analytical Database</em>. SIGMOD.</li>
+<li>Raasveldt and Mühleisen (2019). <em>DuckDB: an Embeddable Analytical Database</em>. SIGMOD.</li>
 </ul>
 
 
@@ -2144,7 +2258,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../04-distributed-computing/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. Distributed computing &amp; MapReduce">
+          <a href="../05-distributed-computing/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. Distributed computing and MapReduce">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2154,20 +2268,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                4. Distributed computing & MapReduce
+                5. Distributed computing and MapReduce
               </div>
             </div>
           </a>
         
         
           
-          <a href="../06-spark-fundamentals/" class="md-footer__link md-footer__link--next" aria-label="Next: 6. Apache Spark fundamentals">
+          <a href="../07-spark-fundamentals/" class="md-footer__link md-footer__link--next" aria-label="Next: 7. Apache Spark basics">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                6. Apache Spark fundamentals
+                7. Apache Spark basics
               </div>
             </div>
             <div class="md-footer__button md-icon">

@@ -6,16 +6,16 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="From theory to practice — a Masters course at AIMS Rwanda">
+        <meta name="description" content="From theory to practice: a Masters course at AIMS Rwanda">
       
       
-        <meta name="author" content="AIMS Rwanda — Big Data Analytics">
+        <meta name="author" content="AIMS Rwanda, Big Data Analytics">
       
       
         <link rel="canonical" href="https://seknewna.github.io/big-data-analytics-aims/chapters/01-introduction/">
       
       
-        <link rel="prev" href="../../setup/">
+        <link rel="prev" href="../../before-day-1/">
       
       
         <link rel="next" href="../02-python-at-scale/">
@@ -417,6 +417,8 @@
       
         
       
+        
+      
     
     
     
@@ -476,7 +478,7 @@
   <span class="md-ellipsis">
     
   
-    Syllabus & schedule
+    Syllabus and schedule
   
 
     
@@ -504,7 +506,35 @@
   <span class="md-ellipsis">
     
   
-    Environment setup
+    Setting up your computer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../before-day-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before day 1
   
 
     
@@ -535,6 +565,8 @@
   
     
     
+      
+        
       
         
       
@@ -677,10 +709,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#11-a-working-definition" class="md-nav__link">
+  <a href="#11-so-what-is-big-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.1 A working definition
+        1.1 So, what is big data?
       
     </span>
   </a>
@@ -699,22 +731,44 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#13-back-of-the-envelope-estimation" class="md-nav__link">
+  <a href="#13-estimate-before-you-compute" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.3 Back-of-the-envelope estimation
+        1.3 Estimate before you compute
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="1.3 Back-of-the-envelope estimation">
+    <nav class="md-nav" aria-label="1.3 Estimate before you compute">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#worked-example-will-it-fit" class="md-nav__link">
+  <a href="#sizes-to-remember" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Worked example: will it fit?
+        Sizes to remember
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#speeds-to-remember" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Speeds to remember
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-will-my-data-fit-in-memory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Worked example: will my data fit in memory?
       
     </span>
   </a>
@@ -727,22 +781,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#14-scaling-up-versus-scaling-out" class="md-nav__link">
+  <a href="#14-a-bigger-computer-or-more-computers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.4 Scaling up versus scaling out
+        1.4 A bigger computer, or more computers?
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="1.4 Scaling up versus scaling out">
+    <nav class="md-nav" aria-label="1.4 A bigger computer, or more computers?">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#amdahls-law-the-limit-of-parallelism" class="md-nav__link">
+  <a href="#amdahls-law-why-more-computers-is-not-always-faster" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Amdahl's law — the limit of parallelism
+        Amdahl's law: why more computers is not always faster
       
     </span>
   </a>
@@ -755,10 +809,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#15-the-big-data-landscape-and-this-course" class="md-nav__link">
+  <a href="#15-which-tool-for-which-size" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.5 The big data landscape and this course
+        1.5 Which tool for which size?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.5 Which tool for which size?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-short-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A short history
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-the-life-of-a-big-data-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6 The life of a big data project
       
     </span>
   </a>
@@ -766,21 +848,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#16-the-big-data-lifecycle" class="md-nav__link">
+  <a href="#lab-1-estimate-before-you-compute" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.6 The big data lifecycle
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#lab-1-estimating-before-computing" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lab 1 — Estimating before computing
+        Lab 1: Estimate before you compute
       
     </span>
   </a>
@@ -860,7 +931,7 @@
   <span class="md-ellipsis">
     
   
-    3. Storage, file formats & data lakes
+    3. Storing data well
   
 
     
@@ -881,14 +952,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../04-distributed-computing/" class="md-nav__link">
+      <a href="../04-apis-scraping/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Distributed computing & MapReduce
+    4. Collecting data: APIs and web scraping
   
 
     
@@ -909,14 +980,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../05-polars-duckdb-dask/" class="md-nav__link">
+      <a href="../05-distributed-computing/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Polars, DuckDB & Dask
+    5. Distributed computing and MapReduce
   
 
     
@@ -937,14 +1008,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../06-spark-fundamentals/" class="md-nav__link">
+      <a href="../06-polars-duckdb-dask/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Apache Spark fundamentals
+    6. Polars, DuckDB and Dask
   
 
     
@@ -965,14 +1036,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-spark-sql-performance/" class="md-nav__link">
+      <a href="../07-spark-fundamentals/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Spark SQL & performance tuning
+    7. Apache Spark basics
   
 
     
@@ -993,14 +1064,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../08-ml-at-scale/" class="md-nav__link">
+      <a href="../08-spark-sql-performance/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. Machine learning at scale
+    8. Spark SQL and making Spark fast
   
 
     
@@ -1028,7 +1099,7 @@
   <span class="md-ellipsis">
     
   
-    9. Streaming analytics
+    9. Streaming data
   
 
     
@@ -1056,7 +1127,7 @@
   <span class="md-ellipsis">
     
   
-    10. Geospatial & satellite big data
+    10. Maps and satellite data
   
 
     
@@ -1084,7 +1155,7 @@
   <span class="md-ellipsis">
     
   
-    11. Text & graph analytics at scale
+    11. Text and networks
   
 
     
@@ -1112,7 +1183,7 @@
   <span class="md-ellipsis">
     
   
-    12. Pipelines, orchestration & the cloud
+    12. Pipelines and the cloud
   
 
     
@@ -1140,7 +1211,35 @@
   <span class="md-ellipsis">
     
   
-    13. Ethics, privacy & governance
+    13. Ethics, privacy and the law
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14-ml-at-scale-optional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Optional: machine learning at scale
   
 
     
@@ -1254,7 +1353,7 @@
   <span class="md-ellipsis">
     
   
-    A1 Formats & single-node engines
+    A1 File formats and fast tools
   
 
     
@@ -1282,7 +1381,7 @@
   <span class="md-ellipsis">
     
   
-    A2 MapReduce & Spark
+    A2 MapReduce and Spark
   
 
     
@@ -1303,14 +1402,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a3-ml/" class="md-nav__link">
+      <a href="../../assignments/a3-streaming/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A3 Machine learning at scale
+    A3 Streaming
   
 
     
@@ -1331,42 +1430,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a4-streaming/" class="md-nav__link">
+      <a href="../../assignments/a4-geospatial/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A4 Streaming
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../assignments/a5-geospatial/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    A5 Geospatial Rwanda
+    A4 Geospatial data for Rwanda
   
 
     
@@ -1395,6 +1466,34 @@
     
   
     Capstone project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assignments/optional-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Optional machine learning exercise
   
 
     
@@ -1491,7 +1590,7 @@
   <span class="md-ellipsis">
     
   
-    Big data sources
+    Where to find big data
   
 
     
@@ -1623,10 +1722,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#11-a-working-definition" class="md-nav__link">
+  <a href="#11-so-what-is-big-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.1 A working definition
+        1.1 So, what is big data?
       
     </span>
   </a>
@@ -1645,22 +1744,44 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#13-back-of-the-envelope-estimation" class="md-nav__link">
+  <a href="#13-estimate-before-you-compute" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.3 Back-of-the-envelope estimation
+        1.3 Estimate before you compute
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="1.3 Back-of-the-envelope estimation">
+    <nav class="md-nav" aria-label="1.3 Estimate before you compute">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#worked-example-will-it-fit" class="md-nav__link">
+  <a href="#sizes-to-remember" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Worked example: will it fit?
+        Sizes to remember
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#speeds-to-remember" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Speeds to remember
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-will-my-data-fit-in-memory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Worked example: will my data fit in memory?
       
     </span>
   </a>
@@ -1673,22 +1794,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#14-scaling-up-versus-scaling-out" class="md-nav__link">
+  <a href="#14-a-bigger-computer-or-more-computers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.4 Scaling up versus scaling out
+        1.4 A bigger computer, or more computers?
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="1.4 Scaling up versus scaling out">
+    <nav class="md-nav" aria-label="1.4 A bigger computer, or more computers?">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#amdahls-law-the-limit-of-parallelism" class="md-nav__link">
+  <a href="#amdahls-law-why-more-computers-is-not-always-faster" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Amdahl's law — the limit of parallelism
+        Amdahl's law: why more computers is not always faster
       
     </span>
   </a>
@@ -1701,10 +1822,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#15-the-big-data-landscape-and-this-course" class="md-nav__link">
+  <a href="#15-which-tool-for-which-size" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.5 The big data landscape and this course
+        1.5 Which tool for which size?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.5 Which tool for which size?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-short-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A short history
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-the-life-of-a-big-data-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6 The life of a big data project
       
     </span>
   </a>
@@ -1712,21 +1861,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#16-the-big-data-lifecycle" class="md-nav__link">
+  <a href="#lab-1-estimate-before-you-compute" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.6 The big data lifecycle
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#lab-1-estimating-before-computing" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Lab 1 — Estimating before computing
+        Lab 1: Estimate before you compute
       
     </span>
   </a>
@@ -1782,267 +1920,311 @@
 
 <h1 id="1-what-is-big-data">1. What is big data?<a class="headerlink" href="#1-what-is-big-data" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
-<p class="admonition-title">Learning objectives</p>
-<p>After this chapter you can:</p>
+<p class="admonition-title">What you will learn</p>
+<p>By the end of this chapter you will be able to:</p>
 <ul>
-<li>define big data operationally, rather than by a fixed size threshold;</li>
-<li>describe the 5 Vs and give an African example of each;</li>
-<li>estimate the memory and time cost of a dataset before you load it;</li>
-<li>explain why we scale <strong>out</strong> (more machines) instead of only scaling <strong>up</strong> (a bigger machine);</li>
-<li>place the tools of this course on a map of data size versus complexity.</li>
+<li>say when data becomes "big", in a practical way;</li>
+<li>describe the 5 Vs of big data, with African examples;</li>
+<li>estimate how much memory a dataset needs before you load it;</li>
+<li>explain the difference between buying a bigger computer and using many computers;</li>
+<li>know which tool in this course fits which size of data.</li>
 </ul>
 </div>
-<h2 id="11-a-working-definition">1.1 A working definition<a class="headerlink" href="#11-a-working-definition" title="Permanent link">&para;</a></h2>
-<p>There is no magic number of gigabytes at which data becomes "big". A useful, operational definition is:</p>
+<h2 id="11-so-what-is-big-data">1.1 So, what is big data?<a class="headerlink" href="#11-so-what-is-big-data" title="Permanent link">&para;</a></h2>
+<p>People often ask: "How many gigabytes make data big?" There is no fixed number. Here is a more useful way to think about it:</p>
 <blockquote>
-<p><strong>Data is "big" when the way you have been processing it stops working</strong> — it no longer fits in memory, takes too long, arrives too fast, or is too varied for your current tools — and you must change your <em>architecture</em>, not just your code.</p>
+<p><strong>Data is big when your usual way of working stops working.</strong></p>
 </blockquote>
-<p>For a pandas user on an 8 GB laptop, a 5 GB CSV is big data. For a bank, it may be 50 TB of transactions. The principles are the same; the course teaches you to recognise the moment you cross the line and to choose the right next tool.</p>
+<p>Maybe the file no longer fits in your computer's memory. Maybe your code takes all night. Maybe new data arrives faster than you can process it. When that happens, writing slightly better code is not enough. You need a different approach.</p>
+<p>So "big" depends on who you are. For a student with an 8 GB laptop and pandas, a 5 GB file is big data. For a bank, big data might be 50 terabytes of transactions. The ideas in this course are the same for both. You will learn to notice when you have crossed the line, and to choose the right tool next.</p>
 <h2 id="12-the-5-vs">1.2 The 5 Vs<a class="headerlink" href="#12-the-5-vs" title="Permanent link">&para;</a></h2>
+<p>A popular way to describe big data is with five words that start with V. Each one describes a different reason data can be hard to handle.</p>
 <table>
 <thead>
 <tr>
 <th>V</th>
-<th>Meaning</th>
-<th>African / Rwandan example</th>
+<th>What it means</th>
+<th>An example from Africa</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>Volume</strong></td>
-<td>Amount of data</td>
-<td>Sentinel-2 satellite imagery of Africa: petabytes, updated every 5 days</td>
+<td>There is a lot of data</td>
+<td>Satellite images of Africa from Sentinel-2: thousands of terabytes, with new images every 5 days</td>
 </tr>
 <tr>
 <td><strong>Velocity</strong></td>
-<td>Speed of arrival and required response time</td>
-<td>Mobile money transactions: MTN MoMo and Airtel Money process millions per day; fraud must be flagged in milliseconds</td>
+<td>Data arrives fast and needs a fast response</td>
+<td>Mobile money (MTN MoMo, Airtel Money): millions of payments per day, and fraud must be caught in milliseconds</td>
 </tr>
 <tr>
 <td><strong>Variety</strong></td>
-<td>Diversity of structure</td>
-<td>A health ministry combining DHIS2 tables, scanned forms, SMS reports and GPS of clinics</td>
+<td>Data comes in many shapes</td>
+<td>A health ministry mixing DHIS2 tables, scanned forms, SMS reports and clinic GPS points</td>
 </tr>
 <tr>
 <td><strong>Veracity</strong></td>
-<td>Quality and trustworthiness</td>
-<td>Crowd-sourced OpenStreetMap roads; sensor readings with gaps during power cuts</td>
+<td>Data may be messy or wrong</td>
+<td>OpenStreetMap roads drawn by volunteers; sensors with gaps during power cuts</td>
 </tr>
 <tr>
 <td><strong>Value</strong></td>
-<td>Usefulness for decisions</td>
-<td>Rainfall forecasts that change when farmers plant beans in Rwanda's Season A</td>
+<td>Data is only worth something if it helps a decision</td>
+<td>Rainfall forecasts that help farmers decide when to plant beans in Rwanda's Season A</td>
 </tr>
 </tbody>
 </table>
-<p>Some authors add <strong>Variability</strong> (meaning changes over time — e.g., the word "airtime" in text) and <strong>Visualisation</strong>. Do not memorise lists; ask instead which V is making <em>your</em> problem hard, because each V calls for a different solution:</p>
+<p>You do not need to memorise the list. Instead, ask yourself: <strong>which V is causing my problem?</strong> Each V has its own solution, and each is covered in a different chapter:</p>
 <ul>
-<li>Volume → distributed storage and computation (Chapters 3–7).</li>
-<li>Velocity → stream processing (Chapter 9).</li>
-<li>Variety → schema-on-read, data lakes, flexible formats (Chapter 3).</li>
-<li>Veracity → validation, data quality pipelines (Chapter 12).</li>
-<li>Value → good questions, sound statistics, ethics (Chapters 8 and 13).</li>
+<li><strong>Getting the data at all:</strong> collect it from APIs and websites (Chapter 4).</li>
+<li><strong>Volume:</strong> store it well and split the work across many machines (Chapters 3 and 5 to 8).</li>
+<li><strong>Velocity:</strong> process data as it arrives, called stream processing (Chapter 9).</li>
+<li><strong>Variety:</strong> use flexible storage such as data lakes (Chapter 3).</li>
+<li><strong>Veracity:</strong> check data quality automatically in pipelines (Chapter 12).</li>
+<li><strong>Value:</strong> ask good questions and use data responsibly (Chapter 13).</li>
 </ul>
-<h2 id="13-back-of-the-envelope-estimation">1.3 Back-of-the-envelope estimation<a class="headerlink" href="#13-back-of-the-envelope-estimation" title="Permanent link">&para;</a></h2>
-<p>Good data engineers estimate before they compute. Memorise these orders of magnitude:</p>
+<h2 id="13-estimate-before-you-compute">1.3 Estimate before you compute<a class="headerlink" href="#13-estimate-before-you-compute" title="Permanent link">&para;</a></h2>
+<p>Good data scientists do a quick calculation before running anything heavy. It saves hours of waiting for code that was never going to work.</p>
+<h3 id="sizes-to-remember">Sizes to remember<a class="headerlink" href="#sizes-to-remember" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
 <th>Unit</th>
 <th>Bytes</th>
-<th>Intuition</th>
+<th>To give you a feel</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1 KB</td>
-<td><span class="arithmatex">\(10^3\)</span></td>
-<td>A short text message record</td>
+<td>1 KB (kilobyte)</td>
+<td>1,000</td>
+<td>One short text message record</td>
 </tr>
 <tr>
-<td>1 MB</td>
-<td><span class="arithmatex">\(10^6\)</span></td>
-<td>A photo</td>
+<td>1 MB (megabyte)</td>
+<td>1 million</td>
+<td>One phone photo</td>
 </tr>
 <tr>
-<td>1 GB</td>
-<td><span class="arithmatex">\(10^9\)</span></td>
-<td>One month of NYC yellow-taxi trips as Parquet is ~50 MB; as CSV ~500 MB</td>
+<td>1 GB (gigabyte)</td>
+<td>1 billion</td>
+<td>One month of New York taxi trips as a CSV file (about 500 MB)</td>
 </tr>
 <tr>
-<td>1 TB</td>
-<td><span class="arithmatex">\(10^{12}\)</span></td>
-<td>A large laptop disk</td>
+<td>1 TB (terabyte)</td>
+<td>1 thousand billion</td>
+<td>A large laptop hard drive</td>
 </tr>
 <tr>
-<td>1 PB</td>
-<td><span class="arithmatex">\(10^{15}\)</span></td>
-<td>Large satellite archives</td>
+<td>1 PB (petabyte)</td>
+<td>1 million billion</td>
+<td>A big satellite image archive</td>
 </tr>
 </tbody>
 </table>
-<p>And these approximate latencies (the "numbers every programmer should know", rounded):</p>
+<h3 id="speeds-to-remember">Speeds to remember<a class="headerlink" href="#speeds-to-remember" title="Permanent link">&para;</a></h3>
+<p>Computers read data from different places at very different speeds. These rough numbers explain almost every design choice in big data:</p>
 <table>
 <thead>
 <tr>
-<th>Operation</th>
-<th>Time</th>
+<th>Reading data from...</th>
+<th>Takes about</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Read from L1 CPU cache</td>
-<td>~1 ns</td>
+<td>The CPU's own cache</td>
+<td>1 nanosecond</td>
 </tr>
 <tr>
-<td>Read from RAM</td>
-<td>~100 ns</td>
+<td>RAM (memory)</td>
+<td>100 nanoseconds</td>
 </tr>
 <tr>
-<td>Read 1 MB sequentially from RAM</td>
-<td>~10 µs</td>
+<td>An SSD disk, 1 MB</td>
+<td>0.2 to 1 millisecond</td>
 </tr>
 <tr>
-<td>Read 1 MB sequentially from SSD</td>
-<td>~200 µs–1 ms</td>
+<td>An old spinning hard disk, 1 MB</td>
+<td>5 milliseconds</td>
 </tr>
 <tr>
-<td>Read 1 MB sequentially from spinning disk</td>
-<td>~5 ms</td>
+<td>Another computer in the same data centre</td>
+<td>0.5 milliseconds</td>
 </tr>
 <tr>
-<td>Network round trip within a datacentre</td>
-<td>~0.5 ms</td>
-</tr>
-<tr>
-<td>Network round trip Kigali ↔ Europe</td>
-<td>~100–150 ms</td>
+<td>A server in Europe, from Kigali</td>
+<td>100 to 150 milliseconds</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Lesson:</strong> RAM is roughly 10–100× faster than disk, and disk is far faster than the wide-area network. Big data systems are designed around <strong>moving computation to the data</strong>, not data to the computation.</p>
-<h3 id="worked-example-will-it-fit">Worked example: will it fit?<a class="headerlink" href="#worked-example-will-it-fit" title="Permanent link">&para;</a></h3>
-<p>A national survey has 12 million rows and 40 columns: 30 float64 columns, 10 string columns averaging 15 characters.</p>
+<p><strong>The big lesson:</strong> memory is much faster than disk, and disk is much faster than the internet. Moving data is slow and expensive. That is why big data tools try to <strong>send the computation to where the data is</strong>, instead of moving the data to the computation.</p>
+<h3 id="worked-example-will-my-data-fit-in-memory">Worked example: will my data fit in memory?<a class="headerlink" href="#worked-example-will-my-data-fit-in-memory" title="Permanent link">&para;</a></h3>
+<p>A national survey has 12 million rows and 40 columns:</p>
+<ul>
+<li>30 columns are decimal numbers;</li>
+<li>10 columns are text, about 15 characters each.</li>
+</ul>
+<p><strong>Numbers.</strong> pandas stores each decimal number (a <code>float64</code>) in 8 bytes:</p>
 <div class="arithmatex">\[
-\text{floats: } 12\times10^6 \times 30 \times 8 \text{ B} = 2.88 \text{ GB}
+12{,}000{,}000 \text{ rows} \times 30 \text{ columns} \times 8 \text{ bytes} = 2.88 \text{ GB}
 \]</div>
-<p>pandas stores Python strings with ~50 bytes of object overhead each, so</p>
+<p><strong>Text.</strong> pandas stores each piece of text as a Python object. Each object costs about 50 bytes of overhead, plus the characters themselves:</p>
 <div class="arithmatex">\[
-\text{strings: } 12\times10^6 \times 10 \times (50 + 15) \text{ B} \approx 7.8 \text{ GB}
+12{,}000{,}000 \times 10 \times (50 + 15) \text{ bytes} \approx 7.8 \text{ GB}
 \]</div>
-<p>Total ≈ 10.7 GB <strong>before</strong> any copies made during operations (a <code>merge</code> or <code>groupby</code> can easily double peak memory). On an 8 GB laptop this fails. Chapter 2 shows how to cut it to ~2 GB with better dtypes; Chapter 5 shows how to avoid loading it at all.</p>
+<p><strong>Total:</strong> about 10.7 GB. And that is just to hold the data. Operations like <code>merge</code> or <code>groupby</code> make temporary copies, so you may need twice as much. On an 8 GB laptop, this will crash.</p>
+<p>Chapter 2 shows how to shrink this to about 2 GB by choosing better data types. Chapter 6 shows how to avoid loading it all at once.</p>
+<p>Here is the same calculation as a small Python function you can reuse:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">estimate_gb</span><span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="n">n_float</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">n_int</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">n_str</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">avg_str_len</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">str_overhead</span><span class="o">=</span><span class="mi">50</span><span class="p">):</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">    </span><span class="sd">"""Rough in-memory size of a pandas DataFrame in GB."""</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n">b</span> <span class="o">=</span> <span class="n">rows</span> <span class="o">*</span> <span class="p">(</span><span class="n">n_float</span> <span class="o">*</span> <span class="mi">8</span> <span class="o">+</span> <span class="n">n_int</span> <span class="o">*</span> <span class="mi">8</span> <span class="o">+</span> <span class="n">n_str</span> <span class="o">*</span> <span class="p">(</span><span class="n">str_overhead</span> <span class="o">+</span> <span class="n">avg_str_len</span><span class="p">))</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="k">return</span> <span class="n">b</span> <span class="o">/</span> <span class="mf">1e9</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">estimate_gb</span><span class="p">(</span><span class="mi">12_000_000</span><span class="p">,</span><span class="w"> </span><span class="n">n_float</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span><span class="w"> </span><span class="n">n_str</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="n">avg_str_len</span><span class="o">=</span><span class="mi">15</span><span class="p">)</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> GB"</span><span class="p">)</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">    </span><span class="sd">"""Give a rough estimate of how much memory a pandas DataFrame needs, in GB."""</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n">bytes_for_numbers</span> <span class="o">=</span> <span class="n">rows</span> <span class="o">*</span> <span class="p">(</span><span class="n">n_float</span> <span class="o">*</span> <span class="mi">8</span> <span class="o">+</span> <span class="n">n_int</span> <span class="o">*</span> <span class="mi">8</span><span class="p">)</span>        <span class="c1"># 8 bytes per number</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n">bytes_for_text</span> <span class="o">=</span> <span class="n">rows</span> <span class="o">*</span> <span class="n">n_str</span> <span class="o">*</span> <span class="p">(</span><span class="n">str_overhead</span> <span class="o">+</span> <span class="n">avg_str_len</span><span class="p">)</span>  <span class="c1"># object overhead + characters</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="k">return</span> <span class="p">(</span><span class="n">bytes_for_numbers</span> <span class="o">+</span> <span class="n">bytes_for_text</span><span class="p">)</span> <span class="o">/</span> <span class="mf">1e9</span>            <span class="c1"># convert bytes to GB</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="c1"># Our survey: 12 million rows, 30 decimal columns, 10 text columns of ~15 characters</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">estimate_gb</span><span class="p">(</span><span class="mi">12_000_000</span><span class="p">,</span><span class="w"> </span><span class="n">n_float</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span><span class="w"> </span><span class="n">n_str</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="n">avg_str_len</span><span class="o">=</span><span class="mi">15</span><span class="p">)</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> GB"</span><span class="p">)</span>
 </code></pre></div>
-<h2 id="14-scaling-up-versus-scaling-out">1.4 Scaling up versus scaling out<a class="headerlink" href="#14-scaling-up-versus-scaling-out" title="Permanent link">&para;</a></h2>
+<p><strong>What the code does:</strong> it multiplies rows by columns by bytes per value, exactly as we did by hand, and then divides by one billion to turn bytes into gigabytes. The <code>:.1f</code> in the print statement shows one decimal place.</p>
+<h2 id="14-a-bigger-computer-or-more-computers">1.4 A bigger computer, or more computers?<a class="headerlink" href="#14-a-bigger-computer-or-more-computers" title="Permanent link">&para;</a></h2>
+<p>When your work grows too large, you have two choices.</p>
 <pre class="mermaid"><code>flowchart LR
-    A[Workload grows] --&gt; B{Strategy}
-    B --&gt;|Scale up / vertical| C[Bigger machine:&lt;br/&gt;more RAM, more cores]
-    B --&gt;|Scale out / horizontal| D[More machines&lt;br/&gt;working together]
-    C --&gt; E[Simple code&lt;br/&gt;Hard ceiling, expensive at the top]
-    D --&gt; F[Near-unlimited capacity&lt;br/&gt;Coordination, network, failures]</code></pre>
-<p><strong>Scaling up</strong> is underrated: a single modern server with 1 TB of RAM and 128 cores handles a surprising amount of "big" data, and tools like Polars and DuckDB (Chapter 5) exploit it brilliantly. <strong>Scaling out</strong> becomes necessary when data exceeds what one machine can store or process in acceptable time, or when you need fault tolerance.</p>
-<h3 id="amdahls-law-the-limit-of-parallelism">Amdahl's law — the limit of parallelism<a class="headerlink" href="#amdahls-law-the-limit-of-parallelism" title="Permanent link">&para;</a></h3>
-<p>If a fraction <span class="arithmatex">\(p\)</span> of a job can be parallelised and the rest <span class="arithmatex">\((1-p)\)</span> is serial, the maximum speed-up on <span class="arithmatex">\(N\)</span> workers is</p>
+    A[My work is too big] --&gt; B{What do I do?}
+    B --&gt;|Scale up| C[Buy a bigger computer:&lt;br/&gt;more memory, more cores]
+    B --&gt;|Scale out| D[Use many computers&lt;br/&gt;working together]
+    C --&gt; E[Easy: same code&lt;br/&gt;But there is a limit, and it gets expensive]
+    D --&gt; F[Almost no limit&lt;br/&gt;But harder: network, coordination, failures]</code></pre>
+<p><strong>Scaling up</strong> means buying one more powerful machine. Do not underestimate it. A single modern server with 1 TB of memory and 128 cores can handle a lot. Tools like Polars and DuckDB (Chapter 6) make excellent use of one strong machine.</p>
+<p><strong>Scaling out</strong> means using a group of computers, called a <strong>cluster</strong>. You need it when the data is too large for one machine, when one machine is too slow, or when you cannot afford to lose work if a machine breaks.</p>
+<h3 id="amdahls-law-why-more-computers-is-not-always-faster">Amdahl's law: why more computers is not always faster<a class="headerlink" href="#amdahls-law-why-more-computers-is-not-always-faster" title="Permanent link">&para;</a></h3>
+<p>Imagine you and nine friends must prepare food for a wedding. Chopping vegetables can be shared: ten people chop ten times faster. But the single pot can only cook one dish at a time, no matter how many people help. The cooking time does not shrink.</p>
+<p>Computer jobs are the same. Some parts can be shared between workers, and some parts cannot. Amdahl's law tells us the best possible speed-up.</p>
+<p>Let <span class="arithmatex">\(p\)</span> be the share of the job that can run in parallel (for example, <span class="arithmatex">\(p = 0.95\)</span> means 95%). With <span class="arithmatex">\(N\)</span> workers, the speed-up is:</p>
 <div class="arithmatex">\[
-S(N) = \frac{1}{(1-p) + \dfrac{p}{N}}, \qquad \lim_{N\to\infty} S(N) = \frac{1}{1-p}.
+S(N) = \frac{1}{(1-p) + \dfrac{p}{N}}
 \]</div>
-<p>With <span class="arithmatex">\(p = 0.95\)</span>, even infinitely many machines give at most a 20× speed-up. In big data jobs the serial parts are things like reading a single gzip file, a final sort on one machine, or collecting results to the driver.</p>
+<p>As <span class="arithmatex">\(N\)</span> becomes very large, <span class="arithmatex">\(p/N\)</span> becomes almost zero, so the speed-up can never be more than:</p>
+<div class="arithmatex">\[
+\frac{1}{1-p}
+\]</div>
+<p><strong>Example:</strong> if 95% of the job can be shared, the maximum speed-up is <span class="arithmatex">\(1 / 0.05 = 20\)</span>. Even with a million computers, the job is at most 20 times faster. The 5% that cannot be shared becomes the bottleneck.</p>
+<p>In big data, the parts that cannot be shared are things like reading one big compressed file, sorting everything on one machine at the end, or collecting all results back to your laptop.</p>
+<p>This code draws the speed-up for different values of <span class="arithmatex">\(p\)</span>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">N</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">257</span><span class="p">)</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.9</span><span class="p">,</span> <span class="mf">0.95</span><span class="p">,</span> <span class="mf">0.99</span><span class="p">):</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">N</span><span class="p">,</span> <span class="mi">1</span> <span class="o">/</span> <span class="p">((</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="p">)</span> <span class="o">+</span> <span class="n">p</span> <span class="o">/</span> <span class="n">N</span><span class="p">),</span> <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"p = </span><span class="si">{</span><span class="n">p</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="n">plt</span><span class="o">.</span><span class="n">xscale</span><span class="p">(</span><span class="s2">"log"</span><span class="p">,</span> <span class="n">base</span><span class="o">=</span><span class="mi">2</span><span class="p">);</span> <span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"workers N"</span><span class="p">);</span> <span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"speed-up"</span><span class="p">)</span>
-<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">();</span> <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Amdahl's law"</span><span class="p">);</span> <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">N</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">257</span><span class="p">)</span>               <span class="c1"># number of workers: 1, 2, 3, ..., 256</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.9</span><span class="p">,</span> <span class="mf">0.95</span><span class="p">,</span> <span class="mf">0.99</span><span class="p">):</span>    <span class="c1"># how much of the job can be shared</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">speedup</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">/</span> <span class="p">((</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="p">)</span> <span class="o">+</span> <span class="n">p</span> <span class="o">/</span> <span class="n">N</span><span class="p">)</span> <span class="c1"># Amdahl's formula</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">N</span><span class="p">,</span> <span class="n">speedup</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"p = </span><span class="si">{</span><span class="n">p</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="n">plt</span><span class="o">.</span><span class="n">xscale</span><span class="p">(</span><span class="s2">"log"</span><span class="p">,</span> <span class="n">base</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>           <span class="c1"># put workers on a log scale: 1, 2, 4, 8, ...</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"Number of workers N"</span><span class="p">)</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"Speed-up"</span><span class="p">)</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Amdahl's law"</span><span class="p">)</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </code></pre></div>
-<p><strong>Gustafson's law</strong> offers the optimistic counterpoint: in practice we use more machines to process <em>more data</em> in the same time, and the parallel fraction grows with the problem size.</p>
-<h2 id="15-the-big-data-landscape-and-this-course">1.5 The big data landscape and this course<a class="headerlink" href="#15-the-big-data-landscape-and-this-course" title="Permanent link">&para;</a></h2>
+<p><strong>What to look for in the plot:</strong> every curve flattens out. Adding workers helps a lot at first, then less and less. The flatter the curve, the more the serial part dominates.</p>
+<p>There is also a more hopeful view, called <strong>Gustafson's law</strong>. In practice, when we get more machines, we usually give them <em>more data</em> rather than the same data. Then the shareable part grows, and adding machines keeps paying off.</p>
+<h2 id="15-which-tool-for-which-size">1.5 Which tool for which size?<a class="headerlink" href="#15-which-tool-for-which-size" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Data size (on disk)</th>
-<th>Typical tool</th>
+<th>Size of data on disk</th>
+<th>Tools that usually work</th>
 <th>Chapter</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>&lt; 1 GB</td>
+<td>Less than 1 GB</td>
 <td>pandas, NumPy</td>
 <td>2</td>
 </tr>
 <tr>
-<td>1–100 GB</td>
-<td>Polars, DuckDB, pandas with chunking, Dask on one machine</td>
+<td>1 GB to 100 GB</td>
+<td>Polars, DuckDB, pandas with chunks, Dask on one machine</td>
 <td>2, 5</td>
 </tr>
 <tr>
-<td>100 GB – 10 TB</td>
-<td>Spark or Dask on a cluster; cloud warehouses (BigQuery, Snowflake)</td>
-<td>6–8</td>
+<td>100 GB to 10 TB</td>
+<td>Spark or Dask on a cluster; cloud warehouses like BigQuery</td>
+<td>6, 7</td>
 </tr>
 <tr>
-<td>&gt; 10 TB, or continuous streams</td>
-<td>Spark / Flink clusters, Kafka, lakehouse tables</td>
-<td>3, 9, 12</td>
+<td>More than 10 TB, or never-ending streams</td>
+<td>Spark clusters, Kafka, lakehouse tables</td>
+<td>3, 8, 11</td>
 </tr>
 </tbody>
 </table>
-<p>A brief history helps students see why tools look the way they do:</p>
+<h3 id="a-short-history">A short history<a class="headerlink" href="#a-short-history" title="Permanent link">&para;</a></h3>
+<p>Knowing where the tools came from helps you understand why they look the way they do.</p>
 <ul>
-<li><strong>2003–2004</strong> Google publishes the <em>Google File System</em> and <em>MapReduce</em> papers.</li>
-<li><strong>2006</strong> Hadoop (HDFS + MapReduce) brings these ideas to open source.</li>
-<li><strong>2010–2014</strong> Spark (UC Berkeley AMPLab) keeps data in memory between steps; becomes an Apache top-level project.</li>
-<li><strong>2016+</strong> Apache Arrow standardises in-memory columnar data across languages.</li>
-<li><strong>2019+</strong> Lakehouse table formats (Delta Lake, Apache Iceberg, Apache Hudi) bring database guarantees to files in object storage.</li>
-<li><strong>2020s</strong> Fast single-node engines (DuckDB, Polars) shrink the set of problems that truly need a cluster; Spark 4 adds Spark Connect for thin clients.</li>
+<li><strong>2003 to 2004:</strong> Google publishes two papers, one on the Google File System and one on MapReduce. They describe how Google spreads data and work over thousands of cheap computers.</li>
+<li><strong>2006:</strong> Hadoop brings these ideas to the open-source world.</li>
+<li><strong>2010 to 2014:</strong> Spark is created at UC Berkeley. Its big idea is to keep data in memory between steps, which makes it much faster than Hadoop.</li>
+<li><strong>2016 onwards:</strong> Apache Arrow creates a common way to store tables in memory, so different tools can share data easily.</li>
+<li><strong>2019 onwards:</strong> Delta Lake, Apache Iceberg and Apache Hudi bring database features (safe updates, history) to plain files in cloud storage.</li>
+<li><strong>2020s:</strong> fast single-machine tools like DuckDB and Polars mean that many problems no longer need a cluster at all.</li>
 </ul>
-<h2 id="16-the-big-data-lifecycle">1.6 The big data lifecycle<a class="headerlink" href="#16-the-big-data-lifecycle" title="Permanent link">&para;</a></h2>
+<h2 id="16-the-life-of-a-big-data-project">1.6 The life of a big data project<a class="headerlink" href="#16-the-life-of-a-big-data-project" title="Permanent link">&para;</a></h2>
 <pre class="mermaid"><code>flowchart LR
-    I[Ingest] --&gt; S[Store] --&gt; P[Process / clean] --&gt; A[Analyse / model] --&gt; V[Visualise / serve] --&gt; D[Decide]
-    D -.feedback.-&gt; I
-    G[Governance, privacy, security] --- S
+    I[Collect] --&gt; S[Store] --&gt; P[Clean] --&gt; A[Analyse] --&gt; V[Share results] --&gt; D[Decide]
+    D -.new questions.-&gt; I
+    G[Rules: ethics, privacy, security] --- S
     G --- P
     G --- A</code></pre>
-<p>Each stage has its own tools, and every stage is governed by ethics and law (Chapter 13).</p>
-<h2 id="lab-1-estimating-before-computing">Lab 1 — Estimating before computing<a class="headerlink" href="#lab-1-estimating-before-computing" title="Permanent link">&para;</a></h2>
-<ol>
-<li>Run the environment check in <a href="../../setup/">Setup</a>.</li>
-<li>Download one month of NYC yellow taxi data (Parquet):
-   <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span><span class="o">,</span><span class="w"> </span><span class="nn">os</span><span class="o">,</span><span class="w"> </span><span class="nn">urllib.request</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">url</span> <span class="o">=</span> <span class="s2">"https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet"</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="s2">"data"</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">memory_usage</span><span class="p">(</span><span class="n">deep</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="mf">1e9</span><span class="p">,</span> <span class="s2">"GB in memory"</span><span class="p">)</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="nb">print</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">getsize</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span> <span class="o">/</span> <span class="mf">1e9</span><span class="p">,</span> <span class="s2">"GB on disk"</span><span class="p">)</span>
-</code></pre></div></li>
-<li>Explain the ratio between in-memory and on-disk size.</li>
-<li>Estimate the memory needed for <strong>all</strong> of 2024 (12 months). Would it fit on your machine? On a 64 GB server?</li>
-<li>Using Amdahl's law, if reading files is 20% of your job and cannot be parallelised, what is the best speed-up on 16 cores?</li>
-</ol>
+<p>Every project moves through these stages. Each stage has its own tools, and every stage must respect ethics and the law (Chapter 13). The first stage, collecting data from APIs and websites, is the subject of Chapter 4.</p>
+<h2 id="lab-1-estimate-before-you-compute">Lab 1: Estimate before you compute<a class="headerlink" href="#lab-1-estimate-before-you-compute" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Lab notebook</p>
+<p>Work through this lab in the notebook <strong><code>labs/notebooks/lab01_what_is_big_data.ipynb</code></strong> from the course repository, or <a href="https://colab.research.google.com/github/seknewna/big-data-analytics-aims/blob/main/labs/notebooks/lab01_what_is_big_data.ipynb">open it in Google Colab</a>. In class we do the core steps together; the steps below are the full lab, to finish on your own.</p>
+</div>
+<p>In this lab you download one month of New York taxi trips and compare its size on disk with its size in memory.</p>
+<p><strong>Step 1.</strong> Run the environment check in <a href="../../setup/">Setting up your computer</a>.</p>
+<p><strong>Step 2.</strong> Download the data and measure it:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">urllib.request</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="c1"># The New York taxi commission publishes one file per month</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="n">url</span> <span class="o">=</span> <span class="s2">"https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet"</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="s2">"data"</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>                        <span class="c1"># create a data folder if missing</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span>       <span class="c1"># load the file into pandas</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Rows and columns:"</span><span class="p">,</span> <span class="n">df</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="n">in_memory</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">memory_usage</span><span class="p">(</span><span class="n">deep</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="mf">1e9</span>         <span class="c1"># deep=True counts text properly</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="n">on_disk</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">getsize</span><span class="p">(</span><span class="s2">"data/yellow_2024_01.parquet"</span><span class="p">)</span> <span class="o">/</span> <span class="mf">1e9</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"In memory: </span><span class="si">{</span><span class="n">in_memory</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> GB"</span><span class="p">)</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"On disk:   </span><span class="si">{</span><span class="n">on_disk</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> GB"</span><span class="p">)</span>
+<a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Memory is </span><span class="si">{</span><span class="n">in_memory</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">on_disk</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> times bigger than the file"</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>What the code does:</strong> it downloads one Parquet file (a compressed file format, explained in Chapter 3), loads it, and prints both sizes. <code>memory_usage(deep=True)</code> asks pandas to count the real memory used by every column, including text.</p>
+<p><strong>Step 3.</strong> In your own words, explain why the data takes more space in memory than on disk. (Hint: the file is compressed.)</p>
+<p><strong>Step 4.</strong> Estimate how much memory you would need for <strong>all 12 months</strong> of 2024. Would that fit on your laptop? On a server with 64 GB?</p>
+<p><strong>Step 5.</strong> Suppose reading the files is 20% of your job and cannot be shared between cores. Use Amdahl's law to find the best speed-up you can get with 16 cores.</p>
 <h2 id="check-yourself">Check yourself<a class="headerlink" href="#check-yourself" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Give an example where data is small in volume but still "big" because of velocity.</li>
-<li>Why might a 30 GB dataset be easier to process on one large machine than on a cluster of ten small ones?</li>
-<li>A job is 99% parallelisable. What is the speed-up on 100 workers? On 1000?</li>
+<li>Give an example of data that is small in size but still "big" because of how fast it arrives.</li>
+<li>Why might a 30 GB dataset be easier to handle on one large computer than on ten small ones?</li>
+<li>A job is 99% shareable. What is the speed-up with 100 workers? With 1,000?</li>
 </ol>
 <details class="success">
-<summary>Answer to 3</summary>
-<p><span class="arithmatex">\(S(100) = 1/(0.01 + 0.0099) \approx 50.3\)</span>; <span class="arithmatex">\(S(1000) = 1/(0.01 + 0.00099) \approx 91\)</span>. The ceiling is 100.</p>
+<summary>Answer to question 3</summary>
+<p>With 100 workers: <span class="arithmatex">\(S = 1/(0.01 + 0.99/100) = 1/0.0199 \approx 50\)</span>.
+With 1,000 workers: <span class="arithmatex">\(S = 1/(0.01 + 0.99/1000) \approx 91\)</span>.
+The speed-up can never pass 100, because 1% of the job is always done by one worker.</p>
 </details>
 <h2 id="further-reading">Further reading<a class="headerlink" href="#further-reading" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Dean, J. &amp; Ghemawat, S. (2004). <em>MapReduce: Simplified Data Processing on Large Clusters</em>. OSDI.</li>
-<li>Kleppmann, <em>Designing Data-Intensive Applications</em>, Chapter 1.</li>
-<li>McSherry, F., Isard, M. &amp; Murray, D. (2015). <em>Scalability! But at what COST?</em> HotOS — a classic warning against using a cluster when one laptop thread would do.</li>
+<li>Dean, J. and Ghemawat, S. (2004). <em>MapReduce: Simplified Data Processing on Large Clusters</em>. OSDI.</li>
+<li>Kleppmann, M. <em>Designing Data-Intensive Applications</em>, Chapter 1.</li>
+<li>McSherry, F., Isard, M. and Murray, D. (2015). <em>Scalability! But at what COST?</em> HotOS. A famous warning: sometimes one laptop beats a whole cluster.</li>
 </ul>
 
 
@@ -2081,7 +2263,7 @@ S(N) = \frac{1}{(1-p) + \dfrac{p}{N}}, \qquad \lim_{N\to\infty} S(N) = \frac{1}{
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../../setup/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Environment setup">
+          <a href="../../before-day-1/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Before day 1">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2091,7 +2273,7 @@ S(N) = \frac{1}{(1-p) + \dfrac{p}{N}}, \qquad \lim_{N\to\infty} S(N) = \frac{1}{
                 Previous
               </span>
               <div class="md-ellipsis">
-                Environment setup
+                Before day 1
               </div>
             </div>
           </a>

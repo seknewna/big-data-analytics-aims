@@ -6,19 +6,19 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="From theory to practice — a Masters course at AIMS Rwanda">
+        <meta name="description" content="From theory to practice: a Masters course at AIMS Rwanda">
       
       
-        <meta name="author" content="AIMS Rwanda — Big Data Analytics">
+        <meta name="author" content="AIMS Rwanda, Big Data Analytics">
       
       
-        <link rel="canonical" href="https://seknewna.github.io/big-data-analytics-aims/chapters/04-distributed-computing/">
+        <link rel="canonical" href="https://seknewna.github.io/big-data-analytics-aims/chapters/05-distributed-computing/">
       
       
-        <link rel="prev" href="../03-storage-formats/">
+        <link rel="prev" href="../04-apis-scraping/">
       
       
-        <link rel="next" href="../05-polars-duckdb-dask/">
+        <link rel="next" href="../06-polars-duckdb-dask/">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>4. Distributed computing & MapReduce - Big Data Analytics with Python</title>
+        <title>5. Distributed computing and MapReduce - Big Data Analytics with Python</title>
       
     
     
@@ -82,7 +82,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#4-distributed-computing-mapreduce" class="md-skip">
+        <a href="#5-distributed-computing-and-mapreduce" class="md-skip">
           Skip to content
         </a>
       
@@ -116,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              4. Distributed computing & MapReduce
+              5. Distributed computing and MapReduce
             
           </span>
         </div>
@@ -417,6 +417,8 @@
       
         
       
+        
+      
     
     
     
@@ -476,7 +478,7 @@
   <span class="md-ellipsis">
     
   
-    Syllabus & schedule
+    Syllabus and schedule
   
 
     
@@ -504,7 +506,35 @@
   <span class="md-ellipsis">
     
   
-    Environment setup
+    Setting up your computer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../before-day-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before day 1
   
 
     
@@ -535,6 +565,8 @@
   
     
     
+      
+        
       
         
       
@@ -680,7 +712,35 @@
   <span class="md-ellipsis">
     
   
-    3. Storage, file formats & data lakes
+    3. Storing data well
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-apis-scraping/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Collecting data: APIs and web scraping
   
 
     
@@ -717,7 +777,7 @@
   <span class="md-ellipsis">
     
   
-    4. Distributed computing & MapReduce
+    5. Distributed computing and MapReduce
   
 
     
@@ -735,7 +795,7 @@
   <span class="md-ellipsis">
     
   
-    4. Distributed computing & MapReduce
+    5. Distributed computing and MapReduce
   
 
     
@@ -761,10 +821,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#41-why-distributed-computing-is-hard" class="md-nav__link">
+  <a href="#51-why-is-distributed-computing-hard" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.1 Why distributed computing is hard
+        5.1 Why is distributed computing hard?
       
     </span>
   </a>
@@ -772,10 +832,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#42-anatomy-of-a-cluster" class="md-nav__link">
+  <a href="#52-what-a-cluster-looks-like" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.2 Anatomy of a cluster
+        5.2 What a cluster looks like
       
     </span>
   </a>
@@ -783,10 +843,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#43-narrow-versus-wide-operations" class="md-nav__link">
+  <a href="#53-two-kinds-of-operations-narrow-and-wide" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.3 Narrow versus wide operations
+        5.3 Two kinds of operations: narrow and wide
       
     </span>
   </a>
@@ -794,22 +854,33 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#44-the-mapreduce-model" class="md-nav__link">
+  <a href="#54-the-mapreduce-model" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.4 The MapReduce model
+        5.4 The MapReduce model
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="4.4 The MapReduce model">
+    <nav class="md-nav" aria-label="5.4 The MapReduce model">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#word-count-the-hello-world-of-big-data" class="md-nav__link">
+  <a href="#counting-words-the-hello-world-of-big-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Word count, the "hello world" of big data
+        Counting words: the "hello world" of big data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-combiner-a-small-optimisation-that-matters-a-lot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The combiner: a small optimisation that matters a lot
       
     </span>
   </a>
@@ -828,10 +899,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#thinking-in-mapreduce-more-patterns" class="md-nav__link">
+  <a href="#thinking-in-mapreduce-more-examples" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Thinking in MapReduce: more patterns
+        Thinking in MapReduce: more examples
       
     </span>
   </a>
@@ -844,10 +915,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#45-fault-tolerance" class="md-nav__link">
+  <a href="#55-surviving-failures" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.5 Fault tolerance
+        5.5 Surviving failures
       
     </span>
   </a>
@@ -855,10 +926,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#46-the-cap-theorem" class="md-nav__link">
+  <a href="#56-the-cap-theorem" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.6 The CAP theorem
+        5.6 The CAP theorem
       
     </span>
   </a>
@@ -866,10 +937,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#47-hadoop-today" class="md-nav__link">
+  <a href="#57-what-happened-to-hadoop" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.7 Hadoop today
+        5.7 What happened to Hadoop?
       
     </span>
   </a>
@@ -877,10 +948,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab-4-your-own-mapreduce" class="md-nav__link">
+  <a href="#lab-5-your-own-mapreduce" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 4 — Your own MapReduce
+        Lab 5: Your own MapReduce
       
     </span>
   </a>
@@ -925,14 +996,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../05-polars-duckdb-dask/" class="md-nav__link">
+      <a href="../06-polars-duckdb-dask/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Polars, DuckDB & Dask
+    6. Polars, DuckDB and Dask
   
 
     
@@ -953,14 +1024,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../06-spark-fundamentals/" class="md-nav__link">
+      <a href="../07-spark-fundamentals/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Apache Spark fundamentals
+    7. Apache Spark basics
   
 
     
@@ -981,42 +1052,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-spark-sql-performance/" class="md-nav__link">
+      <a href="../08-spark-sql-performance/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Spark SQL & performance tuning
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../08-ml-at-scale/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    8. Machine learning at scale
+    8. Spark SQL and making Spark fast
   
 
     
@@ -1044,7 +1087,7 @@
   <span class="md-ellipsis">
     
   
-    9. Streaming analytics
+    9. Streaming data
   
 
     
@@ -1072,7 +1115,7 @@
   <span class="md-ellipsis">
     
   
-    10. Geospatial & satellite big data
+    10. Maps and satellite data
   
 
     
@@ -1100,7 +1143,7 @@
   <span class="md-ellipsis">
     
   
-    11. Text & graph analytics at scale
+    11. Text and networks
   
 
     
@@ -1128,7 +1171,7 @@
   <span class="md-ellipsis">
     
   
-    12. Pipelines, orchestration & the cloud
+    12. Pipelines and the cloud
   
 
     
@@ -1156,7 +1199,35 @@
   <span class="md-ellipsis">
     
   
-    13. Ethics, privacy & governance
+    13. Ethics, privacy and the law
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14-ml-at-scale-optional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Optional: machine learning at scale
   
 
     
@@ -1270,7 +1341,7 @@
   <span class="md-ellipsis">
     
   
-    A1 Formats & single-node engines
+    A1 File formats and fast tools
   
 
     
@@ -1298,7 +1369,7 @@
   <span class="md-ellipsis">
     
   
-    A2 MapReduce & Spark
+    A2 MapReduce and Spark
   
 
     
@@ -1319,14 +1390,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a3-ml/" class="md-nav__link">
+      <a href="../../assignments/a3-streaming/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A3 Machine learning at scale
+    A3 Streaming
   
 
     
@@ -1347,42 +1418,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a4-streaming/" class="md-nav__link">
+      <a href="../../assignments/a4-geospatial/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A4 Streaming
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../assignments/a5-geospatial/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    A5 Geospatial Rwanda
+    A4 Geospatial data for Rwanda
   
 
     
@@ -1411,6 +1454,34 @@
     
   
     Capstone project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assignments/optional-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Optional machine learning exercise
   
 
     
@@ -1507,7 +1578,7 @@
   <span class="md-ellipsis">
     
   
-    Big data sources
+    Where to find big data
   
 
     
@@ -1639,10 +1710,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#41-why-distributed-computing-is-hard" class="md-nav__link">
+  <a href="#51-why-is-distributed-computing-hard" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.1 Why distributed computing is hard
+        5.1 Why is distributed computing hard?
       
     </span>
   </a>
@@ -1650,10 +1721,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#42-anatomy-of-a-cluster" class="md-nav__link">
+  <a href="#52-what-a-cluster-looks-like" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.2 Anatomy of a cluster
+        5.2 What a cluster looks like
       
     </span>
   </a>
@@ -1661,10 +1732,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#43-narrow-versus-wide-operations" class="md-nav__link">
+  <a href="#53-two-kinds-of-operations-narrow-and-wide" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.3 Narrow versus wide operations
+        5.3 Two kinds of operations: narrow and wide
       
     </span>
   </a>
@@ -1672,22 +1743,33 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#44-the-mapreduce-model" class="md-nav__link">
+  <a href="#54-the-mapreduce-model" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.4 The MapReduce model
+        5.4 The MapReduce model
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="4.4 The MapReduce model">
+    <nav class="md-nav" aria-label="5.4 The MapReduce model">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#word-count-the-hello-world-of-big-data" class="md-nav__link">
+  <a href="#counting-words-the-hello-world-of-big-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Word count, the "hello world" of big data
+        Counting words: the "hello world" of big data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-combiner-a-small-optimisation-that-matters-a-lot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The combiner: a small optimisation that matters a lot
       
     </span>
   </a>
@@ -1706,10 +1788,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#thinking-in-mapreduce-more-patterns" class="md-nav__link">
+  <a href="#thinking-in-mapreduce-more-examples" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Thinking in MapReduce: more patterns
+        Thinking in MapReduce: more examples
       
     </span>
   </a>
@@ -1722,10 +1804,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#45-fault-tolerance" class="md-nav__link">
+  <a href="#55-surviving-failures" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.5 Fault tolerance
+        5.5 Surviving failures
       
     </span>
   </a>
@@ -1733,10 +1815,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#46-the-cap-theorem" class="md-nav__link">
+  <a href="#56-the-cap-theorem" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.6 The CAP theorem
+        5.6 The CAP theorem
       
     </span>
   </a>
@@ -1744,10 +1826,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#47-hadoop-today" class="md-nav__link">
+  <a href="#57-what-happened-to-hadoop" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.7 Hadoop today
+        5.7 What happened to Hadoop?
       
     </span>
   </a>
@@ -1755,10 +1837,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lab-4-your-own-mapreduce" class="md-nav__link">
+  <a href="#lab-5-your-own-mapreduce" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 4 — Your own MapReduce
+        Lab 5: Your own MapReduce
       
     </span>
   </a>
@@ -1804,7 +1886,7 @@
 
 
   
-    <a href="https://github.com/seknewna/big-data-analytics-aims/edit/main/docs/chapters/04-distributed-computing.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+    <a href="https://github.com/seknewna/big-data-analytics-aims/edit/main/docs/chapters/05-distributed-computing.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
@@ -1812,244 +1894,296 @@
   
 
 
-<h1 id="4-distributed-computing-mapreduce">4. Distributed computing &amp; MapReduce<a class="headerlink" href="#4-distributed-computing-mapreduce" title="Permanent link">&para;</a></h1>
+<h1 id="5-distributed-computing-and-mapreduce">5. Distributed computing and MapReduce<a class="headerlink" href="#5-distributed-computing-and-mapreduce" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
-<p class="admonition-title">Learning objectives</p>
+<p class="admonition-title">What you will learn</p>
 <ul>
-<li>Describe the architecture of a cluster: driver/master, workers, storage, network.</li>
-<li>Explain data parallelism, partitioning, and the cost of a shuffle.</li>
-<li>Express computations in the MapReduce model and implement a MapReduce engine in Python.</li>
-<li>Explain fault tolerance through replication and recomputation.</li>
-<li>State the CAP theorem and apply it to real systems.</li>
+<li>What a cluster looks like: a coordinator, workers, storage and the network between them.</li>
+<li>What partitions are, and why moving data between machines (a "shuffle") is expensive.</li>
+<li>How to think in MapReduce, and how to build a small MapReduce engine yourself.</li>
+<li>How clusters survive machine failures.</li>
+<li>What the CAP theorem says, with real examples.</li>
 </ul>
 </div>
-<h2 id="41-why-distributed-computing-is-hard">4.1 Why distributed computing is hard<a class="headerlink" href="#41-why-distributed-computing-is-hard" title="Permanent link">&para;</a></h2>
-<p>The "fallacies of distributed computing" (Peter Deutsch and colleagues at Sun) are assumptions that newcomers make and that are false:</p>
+<h2 id="51-why-is-distributed-computing-hard">5.1 Why is distributed computing hard?<a class="headerlink" href="#51-why-is-distributed-computing-hard" title="Permanent link">&para;</a></h2>
+<p>Working with many computers sounds simple: split the work, run it in parallel, collect the results. In practice, a lot can go wrong. Engineers at Sun Microsystems listed the false assumptions that beginners make. They are known as the <strong>fallacies of distributed computing</strong>:</p>
 <ol>
-<li>The network is reliable.</li>
-<li>Latency is zero.</li>
-<li>Bandwidth is infinite.</li>
+<li>The network never fails.</li>
+<li>Sending data takes no time.</li>
+<li>The network can carry unlimited data.</li>
 <li>The network is secure.</li>
-<li>Topology doesn't change.</li>
-<li>There is one administrator.</li>
-<li>Transport cost is zero.</li>
-<li>The network is homogeneous.</li>
+<li>The layout of the network never changes.</li>
+<li>There is one person in charge.</li>
+<li>Moving data costs nothing.</li>
+<li>All machines are the same.</li>
 </ol>
-<p>With 1,000 machines each failing on average once every three years, you expect roughly one failure <strong>per day</strong>. Big data frameworks exist so that you, the analyst, do not have to handle these issues by hand.</p>
-<h2 id="42-anatomy-of-a-cluster">4.2 Anatomy of a cluster<a class="headerlink" href="#42-anatomy-of-a-cluster" title="Permanent link">&para;</a></h2>
+<p><strong>A small calculation.</strong> Suppose one computer breaks, on average, once every three years. If you have 1,000 computers, you can expect about <strong>one failure every day</strong>. In a cluster, failure is normal, not exceptional.</p>
+<p>The good news: big data frameworks like Spark handle these problems for you. Your job is to understand what they do, so you can use them well.</p>
+<h2 id="52-what-a-cluster-looks-like">5.2 What a cluster looks like<a class="headerlink" href="#52-what-a-cluster-looks-like" title="Permanent link">&para;</a></h2>
 <pre class="mermaid"><code>flowchart TB
-    U[You: notebook / script] --&gt; D[Driver / master&lt;br/&gt;plans the job, schedules tasks]
-    D --&gt; W1[Worker 1&lt;br/&gt;executes tasks on partitions]
+    U[You: notebook or script] --&gt; D[Driver / coordinator&lt;br/&gt;plans the job and hands out tasks]
+    D --&gt; W1[Worker 1&lt;br/&gt;runs tasks on pieces of data]
     D --&gt; W2[Worker 2]
     D --&gt; W3[Worker 3]
-    W1 &lt;--&gt; S[(Distributed storage&lt;br/&gt;HDFS / S3)]
+    W1 &lt;--&gt; S[(Shared storage&lt;br/&gt;HDFS or S3)]
     W2 &lt;--&gt; S
     W3 &lt;--&gt; S
     W1 &lt;-. shuffle .-&gt; W2
     W2 &lt;-. shuffle .-&gt; W3</code></pre>
+<p>Three words you will use all the time:</p>
 <ul>
-<li>Data is split into <strong>partitions</strong> (chunks), e.g. HDFS blocks or Parquet row groups.</li>
-<li>A <strong>task</strong> is one unit of work on one partition. With 1,000 partitions and 100 cores, tasks run in ~10 waves.</li>
-<li><strong>Data locality</strong>: the scheduler prefers to run a task on the machine that already holds its partition.</li>
+<li><strong>Partition:</strong> one piece of the data. A big table might be split into 1,000 partitions.</li>
+<li><strong>Task:</strong> the work done on one partition by one CPU core. With 1,000 partitions and 100 cores, the tasks run in about 10 rounds.</li>
+<li><strong>Data locality:</strong> the coordinator tries to run each task on the machine that already holds that partition, so the data does not need to travel over the network.</li>
 </ul>
-<h2 id="43-narrow-versus-wide-operations">4.3 Narrow versus wide operations<a class="headerlink" href="#43-narrow-versus-wide-operations" title="Permanent link">&para;</a></h2>
+<h2 id="53-two-kinds-of-operations-narrow-and-wide">5.3 Two kinds of operations: narrow and wide<a class="headerlink" href="#53-two-kinds-of-operations-narrow-and-wide" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Narrow (no data movement)</th>
-<th>Wide (requires a shuffle)</th>
+<th>Narrow: no data needs to move</th>
+<th>Wide: data must move between machines</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>map</code>, <code>filter</code>, select columns, add a column</td>
-<td><code>groupBy</code> + aggregate, <code>join</code>, <code>distinct</code>, <code>orderBy</code>, <code>repartition</code></td>
+<td>Change each row (<code>map</code>), keep some rows (<code>filter</code>), select columns, add a column</td>
+<td>Group and summarise (<code>groupBy</code>), <code>join</code>, remove duplicates (<code>distinct</code>), sort (<code>orderBy</code>)</td>
 </tr>
 <tr>
-<td>Each output partition depends on one input partition</td>
-<td>Each output partition needs data from <strong>many</strong> input partitions</td>
+<td>Each output piece comes from one input piece</td>
+<td>Each output piece needs rows from <strong>many</strong> input pieces</td>
 </tr>
 </tbody>
 </table>
-<p>A <strong>shuffle</strong> redistributes records across the network so that all records with the same key land on the same machine. It involves serialising data, writing to local disk, network transfer, and reading back. <strong>Shuffles are the main cost of distributed jobs</strong>; much of performance tuning (Chapter 7) is about avoiding or shrinking them.</p>
-<h2 id="44-the-mapreduce-model">4.4 The MapReduce model<a class="headerlink" href="#44-the-mapreduce-model" title="Permanent link">&para;</a></h2>
-<p>MapReduce expresses a computation as two user functions:</p>
+<p>Think about counting trips per district. The trips for "Huye" might be spread across all 100 machines. To count them, all "Huye" rows must be brought together on one machine. This movement of data, so that all rows with the same key end up together, is called a <strong>shuffle</strong>.</p>
+<p>A shuffle is expensive. Each machine must:</p>
+<ol>
+<li>convert its rows into bytes;</li>
+<li>write them to its local disk;</li>
+<li>send them over the network;</li>
+<li>the receiving machines read them back.</li>
+</ol>
+<p><strong>Shuffles are the main cost of distributed jobs.</strong> Much of making Spark fast (Chapter 8) is about avoiding shuffles or making them smaller.</p>
+<h2 id="54-the-mapreduce-model">5.4 The MapReduce model<a class="headerlink" href="#54-the-mapreduce-model" title="Permanent link">&para;</a></h2>
+<p>MapReduce asks you to write just two functions. The framework does everything else.</p>
+<ul>
+<li><strong>map:</strong> takes one input record and produces zero or more <code>(key, value)</code> pairs.</li>
+<li><strong>reduce:</strong> takes one key and the list of all values for that key, and produces a result.</li>
+</ul>
+<p>In mathematical notation:</p>
 <div class="arithmatex">\[
 \text{map}: (k_1, v_1) \rightarrow \text{list}(k_2, v_2) \qquad
 \text{reduce}: (k_2, \text{list}(v_2)) \rightarrow \text{list}(v_3)
 \]</div>
-<p>The framework does everything else: split input, run maps in parallel, <strong>shuffle and sort</strong> by <span class="arithmatex">\(k_2\)</span>, run reduces in parallel, handle failures.</p>
+<p>Between the two, the framework <strong>shuffles and sorts</strong> all pairs so that each reducer receives every value for its keys.</p>
 <pre class="mermaid"><code>flowchart LR
-    I1[Split 1] --&gt; M1[map]
-    I2[Split 2] --&gt; M2[map]
-    I3[Split 3] --&gt; M3[map]
-    M1 --&gt; SH{shuffle &amp; sort&lt;br/&gt;by key}
+    I1[Piece 1] --&gt; M1[map]
+    I2[Piece 2] --&gt; M2[map]
+    I3[Piece 3] --&gt; M3[map]
+    M1 --&gt; SH{shuffle and sort&lt;br/&gt;by key}
     M2 --&gt; SH
     M3 --&gt; SH
-    SH --&gt; R1[reduce: keys A–M]
-    SH --&gt; R2[reduce: keys N–Z]
-    R1 --&gt; O1[Output 1]
-    R2 --&gt; O2[Output 2]</code></pre>
-<h3 id="word-count-the-hello-world-of-big-data">Word count, the "hello world" of big data<a class="headerlink" href="#word-count-the-hello-world-of-big-data" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>map("doc1", "umuganda is community work")  → (umuganda,1) (is,1) (community,1) (work,1)
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>map("doc2", "community work on saturday")   → (community,1) (work,1) (on,1) (saturday,1)
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>shuffle → community:[1,1]  work:[1,1]  umuganda:[1] ...
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>reduce("community", [1,1]) → (community, 2)
+    SH --&gt; R1[reduce: keys A to M]
+    SH --&gt; R2[reduce: keys N to Z]
+    R1 --&gt; O1[Result 1]
+    R2 --&gt; O2[Result 2]</code></pre>
+<h3 id="counting-words-the-hello-world-of-big-data">Counting words: the "hello world" of big data<a class="headerlink" href="#counting-words-the-hello-world-of-big-data" title="Permanent link">&para;</a></h3>
+<p>Let's count words in two short documents:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>map("doc1", "umuganda is community work")  →  (umuganda,1) (is,1) (community,1) (work,1)
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>map("doc2", "community work on saturday")   →  (community,1) (work,1) (on,1) (saturday,1)
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>shuffle  →  community: [1, 1]    work: [1, 1]    umuganda: [1]    ...
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>reduce("community", [1, 1])  →  (community, 2)
 </code></pre></div>
-<p>A <strong>combiner</strong> is a mini-reduce run on each mapper's output before the shuffle, turning <code>(work,1),(work,1),(work,1)</code> into <code>(work,3)</code> locally. It is valid when the reduce function is associative and commutative (sum, max — but not mean, unless you carry (sum, count) as in Chapter 2).</p>
+<p>The map step turns each word into the pair <code>(word, 1)</code>. The shuffle groups all the 1s for the same word. The reduce step adds them up.</p>
+<h3 id="the-combiner-a-small-optimisation-that-matters-a-lot">The combiner: a small optimisation that matters a lot<a class="headerlink" href="#the-combiner-a-small-optimisation-that-matters-a-lot" title="Permanent link">&para;</a></h3>
+<p>Imagine one mapper sees the word "work" 3,000 times. It would send <code>(work, 1)</code> 3,000 times over the network. A <strong>combiner</strong> adds them up on the mapper's machine first and sends a single <code>(work, 3000)</code>.</p>
+<p>You can only use a combiner when the reduce operation gives the same result no matter how you group or order the values. Sum and max are fine. A plain mean is not, because the average of averages is wrong. For a mean, send <code>(sum, count)</code> pairs instead, as you learned in Chapter 2.</p>
 <h3 id="build-your-own-mapreduce-engine">Build your own MapReduce engine<a class="headerlink" href="#build-your-own-mapreduce-engine" title="Permanent link">&para;</a></h3>
-<p>This is the core lab of the chapter. It runs on one machine using processes, but has exactly the structure of Hadoop.</p>
+<p>This is the heart of the chapter. The engine below runs on one computer using several processes, but its structure is exactly the same as Hadoop's. Save it as <code>minimr.py</code> (it is also in the <code>labs/</code> folder of the course repository).</p>
 <div class="highlight"><span class="filename">minimr.py</span><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">defaultdict</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">concurrent.futures</span><span class="w"> </span><span class="kn">import</span> <span class="n">ProcessPoolExecutor</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">itertools</span><span class="w"> </span><span class="kn">import</span> <span class="n">chain</span>
 <a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
 <a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>
 <a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="k">def</span><span class="w"> </span><span class="nf">_partition</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">n_reducers</span><span class="p">):</span>
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">    </span><span class="sd">"""Deterministic hash partitioner (Python's hash() is randomised per process)."""</span>
-<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="n">hashlib</span><span class="o">.</span><span class="n">md5</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">key</span><span class="p">)</span><span class="o">.</span><span class="n">encode</span><span class="p">())</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">(),</span> <span class="mi">16</span><span class="p">)</span> <span class="o">%</span> <span class="n">n_reducers</span>
-<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>
-<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="k">def</span><span class="w"> </span><span class="nf">_map_task</span><span class="p">(</span><span class="n">args</span><span class="p">):</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="n">mapper</span><span class="p">,</span> <span class="n">combiner</span><span class="p">,</span> <span class="n">chunk</span><span class="p">,</span> <span class="n">n_reducers</span> <span class="o">=</span> <span class="n">args</span>
-<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>    <span class="n">buckets</span> <span class="o">=</span> <span class="p">[</span><span class="n">defaultdict</span><span class="p">(</span><span class="nb">list</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n_reducers</span><span class="p">)]</span>
-<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>    <span class="k">for</span> <span class="n">record</span> <span class="ow">in</span> <span class="n">chunk</span><span class="p">:</span>
-<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>        <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">mapper</span><span class="p">(</span><span class="n">record</span><span class="p">):</span>
-<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>            <span class="n">buckets</span><span class="p">[</span><span class="n">_partition</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">n_reducers</span><span class="p">)][</span><span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">v</span><span class="p">)</span>
-<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>    <span class="k">if</span> <span class="n">combiner</span><span class="p">:</span>                                   <span class="c1"># local pre-aggregation</span>
-<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>        <span class="n">buckets</span> <span class="o">=</span> <span class="p">[{</span><span class="n">k</span><span class="p">:</span> <span class="p">[</span><span class="n">combiner</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">vs</span><span class="p">)]</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">vs</span> <span class="ow">in</span> <span class="n">b</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">buckets</span><span class="p">]</span>
-<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>    <span class="k">return</span> <span class="n">buckets</span>
-<a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>
-<a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a><span class="k">def</span><span class="w"> </span><span class="nf">_reduce_task</span><span class="p">(</span><span class="n">args</span><span class="p">):</span>
-<a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>    <span class="n">reducer</span><span class="p">,</span> <span class="n">groups</span> <span class="o">=</span> <span class="n">args</span>
-<a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>    <span class="k">return</span> <span class="p">[(</span><span class="n">k</span><span class="p">,</span> <span class="n">reducer</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">vs</span><span class="p">))</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">vs</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">groups</span><span class="o">.</span><span class="n">items</span><span class="p">())]</span>
-<a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>
-<a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a><span class="k">def</span><span class="w"> </span><span class="nf">map_reduce</span><span class="p">(</span><span class="n">records</span><span class="p">,</span> <span class="n">mapper</span><span class="p">,</span> <span class="n">reducer</span><span class="p">,</span> <span class="n">combiner</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">n_mappers</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">n_reducers</span><span class="o">=</span><span class="mi">2</span><span class="p">):</span>
-<a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a>    <span class="n">records</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">records</span><span class="p">)</span>
-<a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a>    <span class="n">size</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">records</span><span class="p">)</span> <span class="o">//</span> <span class="n">n_mappers</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a>    <span class="n">chunks</span> <span class="o">=</span> <span class="p">[</span><span class="n">records</span><span class="p">[</span><span class="n">i</span><span class="p">:</span><span class="n">i</span> <span class="o">+</span> <span class="n">size</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">records</span><span class="p">),</span> <span class="n">size</span><span class="p">)]</span>
-<a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a>    <span class="k">with</span> <span class="n">ProcessPoolExecutor</span><span class="p">(</span><span class="n">n_mappers</span><span class="p">)</span> <span class="k">as</span> <span class="n">ex</span><span class="p">:</span>
-<a id="__codelineno-1-29" name="__codelineno-1-29" href="#__codelineno-1-29"></a>        <span class="n">map_out</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">ex</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">_map_task</span><span class="p">,</span> <span class="p">[(</span><span class="n">mapper</span><span class="p">,</span> <span class="n">combiner</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">n_reducers</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">chunks</span><span class="p">]))</span>
-<a id="__codelineno-1-30" name="__codelineno-1-30" href="#__codelineno-1-30"></a>        <span class="c1"># shuffle: gather bucket r from every mapper</span>
-<a id="__codelineno-1-31" name="__codelineno-1-31" href="#__codelineno-1-31"></a>        <span class="n">shuffled</span> <span class="o">=</span> <span class="p">[]</span>
-<a id="__codelineno-1-32" name="__codelineno-1-32" href="#__codelineno-1-32"></a>        <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n_reducers</span><span class="p">):</span>
-<a id="__codelineno-1-33" name="__codelineno-1-33" href="#__codelineno-1-33"></a>            <span class="n">merged</span> <span class="o">=</span> <span class="n">defaultdict</span><span class="p">(</span><span class="nb">list</span><span class="p">)</span>
-<a id="__codelineno-1-34" name="__codelineno-1-34" href="#__codelineno-1-34"></a>            <span class="k">for</span> <span class="n">buckets</span> <span class="ow">in</span> <span class="n">map_out</span><span class="p">:</span>
-<a id="__codelineno-1-35" name="__codelineno-1-35" href="#__codelineno-1-35"></a>                <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">vs</span> <span class="ow">in</span> <span class="n">buckets</span><span class="p">[</span><span class="n">r</span><span class="p">]</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-<a id="__codelineno-1-36" name="__codelineno-1-36" href="#__codelineno-1-36"></a>                    <span class="n">merged</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">vs</span><span class="p">)</span>
-<a id="__codelineno-1-37" name="__codelineno-1-37" href="#__codelineno-1-37"></a>            <span class="n">shuffled</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">merged</span><span class="p">)</span>
-<a id="__codelineno-1-38" name="__codelineno-1-38" href="#__codelineno-1-38"></a>        <span class="n">red_out</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">ex</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">_reduce_task</span><span class="p">,</span> <span class="p">[(</span><span class="n">reducer</span><span class="p">,</span> <span class="n">g</span><span class="p">)</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">shuffled</span><span class="p">]))</span>
-<a id="__codelineno-1-39" name="__codelineno-1-39" href="#__codelineno-1-39"></a>    <span class="k">return</span> <span class="nb">list</span><span class="p">(</span><span class="n">chain</span><span class="o">.</span><span class="n">from_iterable</span><span class="p">(</span><span class="n">red_out</span><span class="p">))</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">    </span><span class="sd">"""Decide which reducer receives a key.</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="sd">    We use md5 instead of Python's hash(), because hash() gives different</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="sd">    answers in different processes. Every mapper must agree on where a key goes.</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="sd">    """</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>    <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="n">hashlib</span><span class="o">.</span><span class="n">md5</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">key</span><span class="p">)</span><span class="o">.</span><span class="n">encode</span><span class="p">())</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">(),</span> <span class="mi">16</span><span class="p">)</span> <span class="o">%</span> <span class="n">n_reducers</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="k">def</span><span class="w"> </span><span class="nf">_map_task</span><span class="p">(</span><span class="n">args</span><span class="p">):</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="w">    </span><span class="sd">"""Run the mapper on one chunk and sort its output into one bucket per reducer."""</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>    <span class="n">mapper</span><span class="p">,</span> <span class="n">combiner</span><span class="p">,</span> <span class="n">chunk</span><span class="p">,</span> <span class="n">n_reducers</span> <span class="o">=</span> <span class="n">args</span>
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>    <span class="n">buckets</span> <span class="o">=</span> <span class="p">[</span><span class="n">defaultdict</span><span class="p">(</span><span class="nb">list</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n_reducers</span><span class="p">)]</span>
+<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>    <span class="k">for</span> <span class="n">record</span> <span class="ow">in</span> <span class="n">chunk</span><span class="p">:</span>
+<a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>        <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">mapper</span><span class="p">(</span><span class="n">record</span><span class="p">):</span>
+<a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>            <span class="n">buckets</span><span class="p">[</span><span class="n">_partition</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">n_reducers</span><span class="p">)][</span><span class="n">key</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+<a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>    <span class="k">if</span> <span class="n">combiner</span><span class="p">:</span>
+<a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>        <span class="c1"># pre-aggregate on this machine before anything is "sent"</span>
+<a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>        <span class="n">buckets</span> <span class="o">=</span> <span class="p">[{</span><span class="n">k</span><span class="p">:</span> <span class="p">[</span><span class="n">combiner</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">vs</span><span class="p">)]</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">vs</span> <span class="ow">in</span> <span class="n">b</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span> <span class="k">for</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">buckets</span><span class="p">]</span>
+<a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a>    <span class="k">return</span> <span class="n">buckets</span>
+<a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a>
+<a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a><span class="k">def</span><span class="w"> </span><span class="nf">_reduce_task</span><span class="p">(</span><span class="n">args</span><span class="p">):</span>
+<a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a><span class="w">    </span><span class="sd">"""Run the reducer on every key this reducer is responsible for."""</span>
+<a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a>    <span class="n">reducer</span><span class="p">,</span> <span class="n">groups</span> <span class="o">=</span> <span class="n">args</span>
+<a id="__codelineno-1-29" name="__codelineno-1-29" href="#__codelineno-1-29"></a>    <span class="k">return</span> <span class="p">[(</span><span class="n">key</span><span class="p">,</span> <span class="n">reducer</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">values</span><span class="p">))</span> <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">values</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">groups</span><span class="o">.</span><span class="n">items</span><span class="p">())]</span>
+<a id="__codelineno-1-30" name="__codelineno-1-30" href="#__codelineno-1-30"></a>
+<a id="__codelineno-1-31" name="__codelineno-1-31" href="#__codelineno-1-31"></a><span class="k">def</span><span class="w"> </span><span class="nf">map_reduce</span><span class="p">(</span><span class="n">records</span><span class="p">,</span> <span class="n">mapper</span><span class="p">,</span> <span class="n">reducer</span><span class="p">,</span> <span class="n">combiner</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">n_mappers</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">n_reducers</span><span class="o">=</span><span class="mi">2</span><span class="p">):</span>
+<a id="__codelineno-1-32" name="__codelineno-1-32" href="#__codelineno-1-32"></a>    <span class="c1"># 1. Split the input into one chunk per mapper</span>
+<a id="__codelineno-1-33" name="__codelineno-1-33" href="#__codelineno-1-33"></a>    <span class="n">records</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">records</span><span class="p">)</span>
+<a id="__codelineno-1-34" name="__codelineno-1-34" href="#__codelineno-1-34"></a>    <span class="n">size</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">records</span><span class="p">)</span> <span class="o">//</span> <span class="n">n_mappers</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-1-35" name="__codelineno-1-35" href="#__codelineno-1-35"></a>    <span class="n">chunks</span> <span class="o">=</span> <span class="p">[</span><span class="n">records</span><span class="p">[</span><span class="n">i</span><span class="p">:</span><span class="n">i</span> <span class="o">+</span> <span class="n">size</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">records</span><span class="p">),</span> <span class="n">size</span><span class="p">)]</span>
+<a id="__codelineno-1-36" name="__codelineno-1-36" href="#__codelineno-1-36"></a>
+<a id="__codelineno-1-37" name="__codelineno-1-37" href="#__codelineno-1-37"></a>    <span class="k">with</span> <span class="n">ProcessPoolExecutor</span><span class="p">(</span><span class="n">n_mappers</span><span class="p">)</span> <span class="k">as</span> <span class="n">pool</span><span class="p">:</span>
+<a id="__codelineno-1-38" name="__codelineno-1-38" href="#__codelineno-1-38"></a>        <span class="c1"># 2. MAP: each process handles one chunk</span>
+<a id="__codelineno-1-39" name="__codelineno-1-39" href="#__codelineno-1-39"></a>        <span class="n">map_out</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">pool</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">_map_task</span><span class="p">,</span>
+<a id="__codelineno-1-40" name="__codelineno-1-40" href="#__codelineno-1-40"></a>                                <span class="p">[(</span><span class="n">mapper</span><span class="p">,</span> <span class="n">combiner</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">n_reducers</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">chunks</span><span class="p">]))</span>
+<a id="__codelineno-1-41" name="__codelineno-1-41" href="#__codelineno-1-41"></a>
+<a id="__codelineno-1-42" name="__codelineno-1-42" href="#__codelineno-1-42"></a>        <span class="c1"># 3. SHUFFLE: collect bucket r from every mapper and give it to reducer r</span>
+<a id="__codelineno-1-43" name="__codelineno-1-43" href="#__codelineno-1-43"></a>        <span class="n">shuffled</span> <span class="o">=</span> <span class="p">[]</span>
+<a id="__codelineno-1-44" name="__codelineno-1-44" href="#__codelineno-1-44"></a>        <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n_reducers</span><span class="p">):</span>
+<a id="__codelineno-1-45" name="__codelineno-1-45" href="#__codelineno-1-45"></a>            <span class="n">merged</span> <span class="o">=</span> <span class="n">defaultdict</span><span class="p">(</span><span class="nb">list</span><span class="p">)</span>
+<a id="__codelineno-1-46" name="__codelineno-1-46" href="#__codelineno-1-46"></a>            <span class="k">for</span> <span class="n">buckets</span> <span class="ow">in</span> <span class="n">map_out</span><span class="p">:</span>
+<a id="__codelineno-1-47" name="__codelineno-1-47" href="#__codelineno-1-47"></a>                <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">values</span> <span class="ow">in</span> <span class="n">buckets</span><span class="p">[</span><span class="n">r</span><span class="p">]</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+<a id="__codelineno-1-48" name="__codelineno-1-48" href="#__codelineno-1-48"></a>                    <span class="n">merged</span><span class="p">[</span><span class="n">key</span><span class="p">]</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">values</span><span class="p">)</span>
+<a id="__codelineno-1-49" name="__codelineno-1-49" href="#__codelineno-1-49"></a>            <span class="n">shuffled</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">merged</span><span class="p">)</span>
+<a id="__codelineno-1-50" name="__codelineno-1-50" href="#__codelineno-1-50"></a>
+<a id="__codelineno-1-51" name="__codelineno-1-51" href="#__codelineno-1-51"></a>        <span class="c1"># 4. REDUCE: each process handles the keys of one reducer</span>
+<a id="__codelineno-1-52" name="__codelineno-1-52" href="#__codelineno-1-52"></a>        <span class="n">red_out</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">pool</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">_reduce_task</span><span class="p">,</span> <span class="p">[(</span><span class="n">reducer</span><span class="p">,</span> <span class="n">g</span><span class="p">)</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">shuffled</span><span class="p">]))</span>
+<a id="__codelineno-1-53" name="__codelineno-1-53" href="#__codelineno-1-53"></a>
+<a id="__codelineno-1-54" name="__codelineno-1-54" href="#__codelineno-1-54"></a>    <span class="k">return</span> <span class="nb">list</span><span class="p">(</span><span class="n">chain</span><span class="o">.</span><span class="n">from_iterable</span><span class="p">(</span><span class="n">red_out</span><span class="p">))</span>   <span class="c1"># join all reducers' results into one list</span>
 </code></pre></div>
+<p><strong>How to read this engine:</strong> follow the four numbered comments. They match the four stages of the diagram: split, map, shuffle, reduce. The <code>_partition</code> function is what makes the shuffle work: it guarantees that every occurrence of the same key, from any mapper, lands at the same reducer.</p>
+<p>Now we can count words in just a few lines:</p>
 <div class="highlight"><span class="filename">wordcount.py</span><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">minimr</span><span class="w"> </span><span class="kn">import</span> <span class="n">map_reduce</span>
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
 <a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="k">def</span><span class="w"> </span><span class="nf">mapper</span><span class="p">(</span><span class="n">line</span><span class="p">):</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="k">for</span> <span class="n">w</span> <span class="ow">in</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="sa">r</span><span class="s2">"[a-zà-ÿ']+"</span><span class="p">,</span> <span class="n">line</span><span class="o">.</span><span class="n">lower</span><span class="p">()):</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>        <span class="k">yield</span> <span class="n">w</span><span class="p">,</span> <span class="mi">1</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="k">def</span><span class="w"> </span><span class="nf">reducer</span><span class="p">(</span><span class="n">word</span><span class="p">,</span> <span class="n">counts</span><span class="p">):</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">counts</span><span class="p">)</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>
-<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
-<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>    <span class="n">lines</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"corpus.txt"</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
-<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>    <span class="n">result</span> <span class="o">=</span> <span class="n">map_reduce</span><span class="p">(</span><span class="n">lines</span><span class="p">,</span> <span class="n">mapper</span><span class="p">,</span> <span class="n">reducer</span><span class="p">,</span> <span class="n">combiner</span><span class="o">=</span><span class="n">reducer</span><span class="p">)</span>
-<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>    <span class="k">for</span> <span class="n">w</span><span class="p">,</span> <span class="n">c</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="o">-</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">])[:</span><span class="mi">20</span><span class="p">]:</span>
-<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>        <span class="nb">print</span><span class="p">(</span><span class="n">w</span><span class="p">,</span> <span class="n">c</span><span class="p">)</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="sd">"""For every word in the line, emit (word, 1)."""</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="k">for</span> <span class="n">word</span> <span class="ow">in</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="sa">r</span><span class="s2">"[a-zà-ÿ']+"</span><span class="p">,</span> <span class="n">line</span><span class="o">.</span><span class="n">lower</span><span class="p">()):</span>   <span class="c1"># letters, including accents</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>        <span class="k">yield</span> <span class="n">word</span><span class="p">,</span> <span class="mi">1</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="k">def</span><span class="w"> </span><span class="nf">reducer</span><span class="p">(</span><span class="n">word</span><span class="p">,</span> <span class="n">counts</span><span class="p">):</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">    </span><span class="sd">"""Add up all the 1s for one word."""</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>    <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">counts</span><span class="p">)</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"corpus.txt"</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>        <span class="n">result</span> <span class="o">=</span> <span class="n">map_reduce</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">mapper</span><span class="p">,</span> <span class="n">reducer</span><span class="p">,</span> <span class="n">combiner</span><span class="o">=</span><span class="n">reducer</span><span class="p">)</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>    <span class="k">for</span> <span class="n">word</span><span class="p">,</span> <span class="n">count</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="o">-</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">])[:</span><span class="mi">20</span><span class="p">]:</span>   <span class="c1"># 20 most frequent</span>
+<a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>        <span class="nb">print</span><span class="p">(</span><span class="n">word</span><span class="p">,</span> <span class="n">count</span><span class="p">)</span>
 </code></pre></div>
-<h3 id="thinking-in-mapreduce-more-patterns">Thinking in MapReduce: more patterns<a class="headerlink" href="#thinking-in-mapreduce-more-patterns" title="Permanent link">&para;</a></h3>
+<p><strong>Why can the reducer also be the combiner?</strong> Because adding numbers in groups gives the same total as adding them all at once: (1+1) + (1+1+1) = 5.</p>
+<h3 id="thinking-in-mapreduce-more-examples">Thinking in MapReduce: more examples<a class="headerlink" href="#thinking-in-mapreduce-more-examples" title="Permanent link">&para;</a></h3>
+<p>Once you see the pattern, many problems fit it.</p>
 <table>
 <thead>
 <tr>
 <th>Problem</th>
-<th>Map emits</th>
-<th>Reduce computes</th>
+<th>The map step emits</th>
+<th>The reduce step computes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Mean fare per zone</td>
+<td>Average fare per zone</td>
 <td><code>(zone, (fare, 1))</code></td>
-<td><code>(Σfare / Σcount)</code></td>
+<td>total fare ÷ total count</td>
 </tr>
 <tr>
-<td>Inverted index (search engine)</td>
-<td><code>(word, doc_id)</code></td>
-<td>sorted list of doc_ids</td>
+<td>Search engine index</td>
+<td><code>(word, document_id)</code></td>
+<td>the sorted list of documents containing the word</td>
 </tr>
 <tr>
-<td>Max temperature per station per year</td>
-<td><code>((station, year), temp)</code></td>
-<td><code>max</code></td>
+<td>Hottest day per weather station per year</td>
+<td><code>((station, year), temperature)</code></td>
+<td>the maximum</td>
 </tr>
 <tr>
-<td>Reduce-side join of trips and zones</td>
-<td><code>(zone_id, ("T", trip))</code>, <code>(zone_id, ("Z", name))</code></td>
-<td>pair each trip with the zone name</td>
+<td>Join trips with zone names</td>
+<td><code>(zone_id, ("trip", trip))</code> and <code>(zone_id, ("zone", name))</code></td>
+<td>attach the zone name to each trip</td>
 </tr>
 <tr>
-<td>Matrix–vector product <span class="arithmatex">\(y = Ax\)</span></td>
-<td>for <span class="arithmatex">\(a_{ij}\)</span>: <code>(i, a_ij * x_j)</code></td>
-<td><code>y_i = Σ</code></td>
+<td>Matrix times vector, <span class="arithmatex">\(y = Ax\)</span></td>
+<td>for each entry <span class="arithmatex">\(a_{ij}\)</span>: <code>(i, a_ij * x_j)</code></td>
+<td><span class="arithmatex">\(y_i\)</span> = the sum of the values</td>
 </tr>
 </tbody>
 </table>
-<h2 id="45-fault-tolerance">4.5 Fault tolerance<a class="headerlink" href="#45-fault-tolerance" title="Permanent link">&para;</a></h2>
-<p>Two strategies:</p>
+<h2 id="55-surviving-failures">5.5 Surviving failures<a class="headerlink" href="#55-surviving-failures" title="Permanent link">&para;</a></h2>
+<p>Clusters use two main strategies.</p>
 <ol>
-<li><strong>Replication of data.</strong> HDFS stores each block on 3 machines. Losing a disk loses nothing.</li>
-<li><strong>Re-execution of tasks.</strong> Map and reduce functions are deterministic and side-effect free, so a failed task is simply re-run elsewhere. Hadoop writes intermediate results to disk for this reason — making it robust but slow for iterative algorithms.</li>
+<li><strong>Keep copies of the data.</strong> HDFS stores each block on 3 different machines. If one disk dies, nothing is lost.</li>
+<li><strong>Re-run failed tasks.</strong> Map and reduce functions always give the same output for the same input, and they do not change anything outside themselves. So if a task fails, the coordinator simply runs it again on another machine. Hadoop also writes every intermediate result to disk so it can restart from there. This makes Hadoop reliable but slow, especially for algorithms that loop many times.</li>
 </ol>
-<p><strong>Spark's insight (Chapter 6):</strong> instead of writing every intermediate result to disk, remember the <em>lineage</em> — the recipe of transformations that produced each partition — and recompute lost partitions on demand. Keep data in memory between steps. This makes iterative machine learning 10–100× faster than Hadoop MapReduce.</p>
-<p><strong>Stragglers:</strong> one slow machine delays the whole stage. Frameworks launch <em>speculative</em> backup copies of slow tasks and take whichever finishes first.</p>
-<h2 id="46-the-cap-theorem">4.6 The CAP theorem<a class="headerlink" href="#46-the-cap-theorem" title="Permanent link">&para;</a></h2>
-<p>In a distributed data store, when a <strong>network partition</strong> (P) occurs — some machines cannot talk to others — you must choose between:</p>
+<p><strong>Spark's clever idea (Chapter 7).</strong> Instead of writing every intermediate result to disk, Spark remembers the <strong>recipe</strong> that produced each partition. This recipe is called the <strong>lineage</strong>. If a partition is lost, Spark re-cooks it from the recipe. Spark also keeps data in memory between steps. For machine learning, which loops over the same data many times, this makes Spark 10 to 100 times faster than Hadoop.</p>
+<p><strong>Slow machines.</strong> One slow machine can hold back the whole job, because the next stage waits for every task to finish. These slow tasks are called <strong>stragglers</strong>. Frameworks start a backup copy of a slow task on another machine and use whichever finishes first. This is called <strong>speculative execution</strong>.</p>
+<h2 id="56-the-cap-theorem">5.6 The CAP theorem<a class="headerlink" href="#56-the-cap-theorem" title="Permanent link">&para;</a></h2>
+<p>Imagine a mobile money company with two data centres, one in Kigali and one in Rubavu. One day the cable between them is cut. Both data centres still work, but they cannot talk to each other. This is called a <strong>network partition</strong>.</p>
+<p>A customer in Rubavu checks their balance. The Rubavu data centre has two options:</p>
 <ul>
-<li><strong>Consistency (C):</strong> every read sees the most recent write;</li>
-<li><strong>Availability (A):</strong> every request receives a (non-error) response.</li>
+<li><strong>Answer now</strong>, even though the balance might be out of date. This chooses <strong>Availability (A)</strong>.</li>
+<li><strong>Refuse to answer</strong> until it can confirm the latest balance with Kigali. This chooses <strong>Consistency (C)</strong>.</li>
 </ul>
-<p>You cannot have both during a partition. Partitions <em>will</em> happen, so the real choice is C or A when they do.</p>
+<p>It cannot do both. That is the <strong>CAP theorem</strong>: during a network <strong>P</strong>artition, a distributed database must choose between <strong>C</strong>onsistency (every read sees the latest write) and <strong>A</strong>vailability (every request gets an answer).</p>
+<p>Since network problems will always happen eventually, the real question is: <strong>when they happen, do you prefer correct answers or any answer?</strong></p>
 <table>
 <thead>
 <tr>
-<th>System behaviour during a partition</th>
+<th>What the system does during a partition</th>
 <th>Choice</th>
 <th>Examples</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Refuse writes/reads that might be stale</td>
-<td>CP</td>
-<td>HBase, MongoDB (default majority settings), ZooKeeper, banking ledgers</td>
+<td>Refuses requests that might give stale answers</td>
+<td>CP (consistency)</td>
+<td>HBase, MongoDB with default settings, ZooKeeper, bank ledgers</td>
 </tr>
 <tr>
-<td>Keep answering, reconcile later</td>
-<td>AP</td>
+<td>Keeps answering and fixes differences later</td>
+<td>AP (availability)</td>
 <td>Cassandra, DynamoDB (default), DNS</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Example — mobile money.</strong> A balance must never be double-spent: choose consistency for the ledger. A "recent transactions" display can tolerate being seconds stale: choose availability.</p>
-<p>The <strong>PACELC</strong> extension adds: <em>Else</em> (no partition), trade <strong>Latency</strong> against <strong>Consistency</strong>.</p>
-<h2 id="47-hadoop-today">4.7 Hadoop today<a class="headerlink" href="#47-hadoop-today" title="Permanent link">&para;</a></h2>
-<p>Hadoop MapReduce is rarely used for new projects, but its ideas — HDFS, partitioning, shuffle, YARN resource management — live on inside Spark, Dask, Flink and cloud services. Understanding MapReduce makes every later tool easier to reason about.</p>
-<h2 id="lab-4-your-own-mapreduce">Lab 4 — Your own MapReduce<a class="headerlink" href="#lab-4-your-own-mapreduce" title="Permanent link">&para;</a></h2>
+<p><strong>Back to mobile money.</strong> The account balance must never allow the same money to be spent twice, so the ledger chooses consistency. The "recent transactions" screen can be a few seconds out of date, so it can choose availability. One company, two different choices.</p>
+<p>There is also an extension called <strong>PACELC</strong>: if there is a Partition, choose between Availability and Consistency; Else, choose between Latency (speed) and Consistency.</p>
+<h2 id="57-what-happened-to-hadoop">5.7 What happened to Hadoop?<a class="headerlink" href="#57-what-happened-to-hadoop" title="Permanent link">&para;</a></h2>
+<p>Few new projects use Hadoop MapReduce today. But its ideas (HDFS, partitions, shuffles, resource management with YARN) live on inside Spark, Dask, Flink and cloud services. Once you understand MapReduce, every tool in the rest of this course becomes easier to understand.</p>
+<h2 id="lab-5-your-own-mapreduce">Lab 5: Your own MapReduce<a class="headerlink" href="#lab-5-your-own-mapreduce" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Lab notebook</p>
+<p>Work through this lab in the notebook <strong><code>labs/notebooks/lab05_mapreduce.ipynb</code></strong> from the course repository, or <a href="https://colab.research.google.com/github/seknewna/big-data-analytics-aims/blob/main/labs/notebooks/lab05_mapreduce.ipynb">open it in Google Colab</a>. In class we do the core steps together; the steps below are the full lab, to finish on your own.</p>
+</div>
 <ol>
-<li>Download a large text corpus. Suggestions: the Kinyarwanda Wikipedia dump (<code>rwwiki</code>) from <a href="https://dumps.wikimedia.org/rwwiki/">dumps.wikimedia.org</a>, or an English Wikipedia sample, or Project Gutenberg books.</li>
-<li>Run <code>wordcount.py</code> with and without the combiner. Measure the number of <code>(key, value)</code> pairs shuffled in each case.</li>
-<li>Write a mapper/reducer computing the <strong>mean and standard deviation of trip distance per pickup zone</strong> from a taxi CSV, using a combiner that is mathematically correct.</li>
-<li>Implement a <strong>reduce-side join</strong> between trips and the taxi zone lookup table (<code>taxi_zone_lookup.csv</code> from the NYC TLC website).</li>
-<li>Vary <code>n_mappers</code> from 1 to 8 and plot run time. Where does the speed-up stop, and why?</li>
+<li>Get a large text file. Good choices: the Kinyarwanda Wikipedia dump (<code>rwwiki</code>) from <a href="https://dumps.wikimedia.org/rwwiki/">dumps.wikimedia.org</a>, part of English Wikipedia, or books from Project Gutenberg.</li>
+<li>Run <code>wordcount.py</code> with and without the combiner. Count how many <code>(key, value)</code> pairs are shuffled in each case. <em>Hint: add a counter inside <code>map_reduce</code> after the map step.</em></li>
+<li>Write a mapper and reducer that compute the <strong>mean and standard deviation of trip distance per pickup zone</strong> from a taxi CSV file. Use a combiner that is mathematically correct.</li>
+<li>Join trips with the taxi zone names (<code>taxi_zone_lookup.csv</code>) using the "reduce-side join" pattern from the table above.</li>
+<li>Change <code>n_mappers</code> from 1 to 8 and plot the run time. Where does the speed-up stop? Why?</li>
 </ol>
 <h2 id="check-yourself">Check yourself<a class="headerlink" href="#check-yourself" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Why must the combiner be associative and commutative?</li>
-<li>Which of these needs a shuffle: (a) convert fares to RWF, (b) count trips per day, (c) remove trips with zero distance, (d) sort by fare?</li>
-<li>A Rwandan telecom's subscriber database must keep serving calls even if the link between Kigali and Rubavu datacentres fails. Which CAP choice? What risk does that create?</li>
+<li>Why must a combiner give the same result regardless of how the values are grouped?</li>
+<li>Which of these need a shuffle? (a) convert fares from dollars to francs, (b) count trips per day, (c) remove trips with zero distance, (d) sort trips by fare.</li>
+<li>A Rwandan telecom must keep connecting calls even if the link between its Kigali and Rubavu data centres fails. Is that a CP or an AP choice? What risk does it create?</li>
 </ol>
+<details class="success">
+<summary>Answer to question 2</summary>
+<p>(b) and (d) need a shuffle. Counting per day must bring all trips of the same day together, and sorting must compare rows from every partition. (a) and (c) work row by row, so each partition can be handled on its own.</p>
+</details>
 <h2 id="further-reading">Further reading<a class="headerlink" href="#further-reading" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Dean &amp; Ghemawat (2004), <em>MapReduce</em>. Ghemawat, Gobioff &amp; Leung (2003), <em>The Google File System</em>.</li>
-<li>Leskovec, Rajaraman &amp; Ullman, <em>Mining of Massive Datasets</em>, Chapter 2 (free at mmds.org).</li>
+<li>Dean and Ghemawat (2004), <em>MapReduce</em>. Ghemawat, Gobioff and Leung (2003), <em>The Google File System</em>.</li>
+<li>Leskovec, Rajaraman and Ullman, <em>Mining of Massive Datasets</em>, Chapter 2 (free at mmds.org).</li>
 <li>Brewer, E. (2012). <em>CAP Twelve Years Later: How the "Rules" Have Changed</em>. IEEE Computer.</li>
 </ul>
 
@@ -2089,7 +2223,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../03-storage-formats/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Storage, file formats &amp; data lakes">
+          <a href="../04-apis-scraping/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. Collecting data: APIs and web scraping">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2099,20 +2233,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                3. Storage, file formats & data lakes
+                4. Collecting data: APIs and web scraping
               </div>
             </div>
           </a>
         
         
           
-          <a href="../05-polars-duckdb-dask/" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Polars, DuckDB &amp; Dask">
+          <a href="../06-polars-duckdb-dask/" class="md-footer__link md-footer__link--next" aria-label="Next: 6. Polars, DuckDB and Dask">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                5. Polars, DuckDB & Dask
+                6. Polars, DuckDB and Dask
               </div>
             </div>
             <div class="md-footer__button md-icon">

@@ -6,10 +6,10 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="From theory to practice — a Masters course at AIMS Rwanda">
+        <meta name="description" content="From theory to practice: a Masters course at AIMS Rwanda">
       
       
-        <meta name="author" content="AIMS Rwanda — Big Data Analytics">
+        <meta name="author" content="AIMS Rwanda, Big Data Analytics">
       
       
         <link rel="canonical" href="https://seknewna.github.io/big-data-analytics-aims/chapters/02-python-at-scale/">
@@ -417,6 +417,8 @@
       
         
       
+        
+      
     
     
     
@@ -476,7 +478,7 @@
   <span class="md-ellipsis">
     
   
-    Syllabus & schedule
+    Syllabus and schedule
   
 
     
@@ -504,7 +506,35 @@
   <span class="md-ellipsis">
     
   
-    Environment setup
+    Setting up your computer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../before-day-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before day 1
   
 
     
@@ -535,6 +565,8 @@
   
     
     
+      
+        
       
         
       
@@ -716,22 +748,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#22-why-loops-are-slow-and-vectorisation-is-fast" class="md-nav__link">
+  <a href="#22-why-loops-are-slow-and-vectorised-code-is-fast" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.2 Why loops are slow and vectorisation is fast
+        2.2 Why loops are slow and vectorised code is fast
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="2.2 Why loops are slow and vectorisation is fast">
+    <nav class="md-nav" aria-label="2.2 Why loops are slow and vectorised code is fast">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#memory-layout-matters" class="md-nav__link">
+  <a href="#why-the-layout-of-memory-matters" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Memory layout matters
+        Why the layout of memory matters
       
     </span>
   </a>
@@ -739,10 +771,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#avoid-apply-with-python-functions" class="md-nav__link">
+  <a href="#avoid-apply-with-your-own-python-function" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Avoid apply with Python functions
+        Avoid apply with your own Python function
       
     </span>
   </a>
@@ -755,33 +787,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#23-shrinking-dataframes-with-dtypes" class="md-nav__link">
+  <a href="#23-make-dataframes-smaller-with-the-right-data-types" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.3 Shrinking DataFrames with dtypes
+        2.3 Make DataFrames smaller with the right data types
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#24-data-larger-than-memory-chunking" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2.4 Data larger than memory: chunking
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="2.4 Data larger than memory: chunking">
+    <nav class="md-nav" aria-label="2.3 Make DataFrames smaller with the right data types">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#which-statistics-can-be-combined-across-chunks" class="md-nav__link">
+  <a href="#even-better-choose-types-while-reading" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Which statistics can be combined across chunks?
+        Even better: choose types while reading
       
     </span>
   </a>
@@ -794,10 +815,49 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#25-using-all-your-cores" class="md-nav__link">
+  <a href="#24-when-the-file-is-bigger-than-memory-chunking" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.5 Using all your cores
+        2.4 When the file is bigger than memory: chunking
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.4 When the file is bigger than memory: chunking">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#which-summaries-can-be-combined" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which summaries can be combined?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#combining-variances-optional-maths" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Combining variances (optional maths)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#25-using-all-the-cores-of-your-cpu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 Using all the cores of your CPU
       
     </span>
   </a>
@@ -808,7 +868,7 @@
   <a href="#lab-2-make-it-fit-make-it-fast" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 2 — Make it fit, make it fast
+        Lab 2: Make it fit, make it fast
       
     </span>
   </a>
@@ -860,7 +920,7 @@
   <span class="md-ellipsis">
     
   
-    3. Storage, file formats & data lakes
+    3. Storing data well
   
 
     
@@ -881,14 +941,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../04-distributed-computing/" class="md-nav__link">
+      <a href="../04-apis-scraping/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Distributed computing & MapReduce
+    4. Collecting data: APIs and web scraping
   
 
     
@@ -909,14 +969,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../05-polars-duckdb-dask/" class="md-nav__link">
+      <a href="../05-distributed-computing/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Polars, DuckDB & Dask
+    5. Distributed computing and MapReduce
   
 
     
@@ -937,14 +997,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../06-spark-fundamentals/" class="md-nav__link">
+      <a href="../06-polars-duckdb-dask/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Apache Spark fundamentals
+    6. Polars, DuckDB and Dask
   
 
     
@@ -965,14 +1025,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-spark-sql-performance/" class="md-nav__link">
+      <a href="../07-spark-fundamentals/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Spark SQL & performance tuning
+    7. Apache Spark basics
   
 
     
@@ -993,14 +1053,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../08-ml-at-scale/" class="md-nav__link">
+      <a href="../08-spark-sql-performance/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. Machine learning at scale
+    8. Spark SQL and making Spark fast
   
 
     
@@ -1028,7 +1088,7 @@
   <span class="md-ellipsis">
     
   
-    9. Streaming analytics
+    9. Streaming data
   
 
     
@@ -1056,7 +1116,7 @@
   <span class="md-ellipsis">
     
   
-    10. Geospatial & satellite big data
+    10. Maps and satellite data
   
 
     
@@ -1084,7 +1144,7 @@
   <span class="md-ellipsis">
     
   
-    11. Text & graph analytics at scale
+    11. Text and networks
   
 
     
@@ -1112,7 +1172,7 @@
   <span class="md-ellipsis">
     
   
-    12. Pipelines, orchestration & the cloud
+    12. Pipelines and the cloud
   
 
     
@@ -1140,7 +1200,35 @@
   <span class="md-ellipsis">
     
   
-    13. Ethics, privacy & governance
+    13. Ethics, privacy and the law
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14-ml-at-scale-optional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Optional: machine learning at scale
   
 
     
@@ -1254,7 +1342,7 @@
   <span class="md-ellipsis">
     
   
-    A1 Formats & single-node engines
+    A1 File formats and fast tools
   
 
     
@@ -1282,7 +1370,7 @@
   <span class="md-ellipsis">
     
   
-    A2 MapReduce & Spark
+    A2 MapReduce and Spark
   
 
     
@@ -1303,14 +1391,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a3-ml/" class="md-nav__link">
+      <a href="../../assignments/a3-streaming/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A3 Machine learning at scale
+    A3 Streaming
   
 
     
@@ -1331,42 +1419,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../assignments/a4-streaming/" class="md-nav__link">
+      <a href="../../assignments/a4-geospatial/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    A4 Streaming
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../assignments/a5-geospatial/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    A5 Geospatial Rwanda
+    A4 Geospatial data for Rwanda
   
 
     
@@ -1395,6 +1455,34 @@
     
   
     Capstone project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assignments/optional-ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Optional machine learning exercise
   
 
     
@@ -1491,7 +1579,7 @@
   <span class="md-ellipsis">
     
   
-    Big data sources
+    Where to find big data
   
 
     
@@ -1634,22 +1722,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#22-why-loops-are-slow-and-vectorisation-is-fast" class="md-nav__link">
+  <a href="#22-why-loops-are-slow-and-vectorised-code-is-fast" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.2 Why loops are slow and vectorisation is fast
+        2.2 Why loops are slow and vectorised code is fast
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="2.2 Why loops are slow and vectorisation is fast">
+    <nav class="md-nav" aria-label="2.2 Why loops are slow and vectorised code is fast">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#memory-layout-matters" class="md-nav__link">
+  <a href="#why-the-layout-of-memory-matters" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Memory layout matters
+        Why the layout of memory matters
       
     </span>
   </a>
@@ -1657,10 +1745,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#avoid-apply-with-python-functions" class="md-nav__link">
+  <a href="#avoid-apply-with-your-own-python-function" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Avoid apply with Python functions
+        Avoid apply with your own Python function
       
     </span>
   </a>
@@ -1673,33 +1761,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#23-shrinking-dataframes-with-dtypes" class="md-nav__link">
+  <a href="#23-make-dataframes-smaller-with-the-right-data-types" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.3 Shrinking DataFrames with dtypes
+        2.3 Make DataFrames smaller with the right data types
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#24-data-larger-than-memory-chunking" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2.4 Data larger than memory: chunking
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="2.4 Data larger than memory: chunking">
+    <nav class="md-nav" aria-label="2.3 Make DataFrames smaller with the right data types">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#which-statistics-can-be-combined-across-chunks" class="md-nav__link">
+  <a href="#even-better-choose-types-while-reading" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Which statistics can be combined across chunks?
+        Even better: choose types while reading
       
     </span>
   </a>
@@ -1712,10 +1789,49 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#25-using-all-your-cores" class="md-nav__link">
+  <a href="#24-when-the-file-is-bigger-than-memory-chunking" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2.5 Using all your cores
+        2.4 When the file is bigger than memory: chunking
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.4 When the file is bigger than memory: chunking">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#which-summaries-can-be-combined" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which summaries can be combined?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#combining-variances-optional-maths" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Combining variances (optional maths)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#25-using-all-the-cores-of-your-cpu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 Using all the cores of your CPU
       
     </span>
   </a>
@@ -1726,7 +1842,7 @@
   <a href="#lab-2-make-it-fit-make-it-fast" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lab 2 — Make it fit, make it fast
+        Lab 2: Make it fit, make it fast
       
     </span>
   </a>
@@ -1782,168 +1898,231 @@
 
 <h1 id="2-python-at-scale-on-one-machine">2. Python at scale on one machine<a class="headerlink" href="#2-python-at-scale-on-one-machine" title="Permanent link">&para;</a></h1>
 <div class="admonition abstract">
-<p class="admonition-title">Learning objectives</p>
+<p class="admonition-title">What you will learn</p>
 <ul>
-<li>Measure time and memory of Python data code instead of guessing.</li>
-<li>Explain why vectorised NumPy/pandas code is 10–100× faster than loops.</li>
-<li>Reduce DataFrame memory with dtypes, categoricals and Arrow-backed strings.</li>
-<li>Process files larger than RAM with chunking and streaming aggregation.</li>
-<li>Use multiple CPU cores with <code>multiprocessing</code> and <code>concurrent.futures</code>.</li>
+<li>How to measure the time and memory your code uses, instead of guessing.</li>
+<li>Why NumPy and pandas operations are much faster than Python loops.</li>
+<li>How to make a DataFrame use far less memory by choosing the right data types.</li>
+<li>How to process a file that is bigger than your computer's memory.</li>
+<li>How to use all the cores of your CPU.</li>
 </ul>
 </div>
-<p>Before reaching for a cluster, squeeze your single machine. Many "big data problems" disappear with better dtypes and vectorisation.</p>
+<p>Before you reach for a cluster, get the most out of your own laptop. Many "big data problems" disappear once you pick better data types and stop writing slow loops.</p>
 <h2 id="21-measure-first">2.1 Measure first<a class="headerlink" href="#21-measure-first" title="Permanent link">&para;</a></h2>
-<blockquote>
-<p>"Premature optimisation is the root of all evil." — Donald Knuth</p>
-</blockquote>
-<p>Measure <strong>time</strong> and <strong>memory</strong>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">time</span><span class="o">,</span><span class="w"> </span><span class="nn">tracemalloc</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="k">def</span><span class="w"> </span><span class="nf">timed</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="n">repeat</span><span class="o">=</span><span class="mi">3</span><span class="p">):</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n">best</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="s2">"inf"</span><span class="p">)</span>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">repeat</span><span class="p">):</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>        <span class="n">t0</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">();</span> <span class="n">f</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">);</span> <span class="n">best</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">best</span><span class="p">,</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span> <span class="o">-</span> <span class="n">t0</span><span class="p">)</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="k">return</span> <span class="n">best</span>
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>
-<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="n">tracemalloc</span><span class="o">.</span><span class="n">start</span><span class="p">()</span>
-<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">rand</span><span class="p">(</span><span class="mi">10_000_000</span><span class="p">)</span>
-<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="n">current</span><span class="p">,</span> <span class="n">peak</span> <span class="o">=</span> <span class="n">tracemalloc</span><span class="o">.</span><span class="n">get_traced_memory</span><span class="p">()</span>
-<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"peak </span><span class="si">{</span><span class="n">peak</span><span class="o">/</span><span class="mf">1e6</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> MB"</span><span class="p">)</span>   <span class="c1"># ≈ 80 MB = 10M × 8 bytes</span>
-<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="n">tracemalloc</span><span class="o">.</span><span class="n">stop</span><span class="p">()</span>
+<p>The computer scientist Donald Knuth famously said that optimising too early is "the root of all evil". In other words: do not guess what is slow. Measure it.</p>
+<p>You can measure two things: <strong>time</strong> and <strong>memory</strong>.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">tracemalloc</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="k">def</span><span class="w"> </span><span class="nf">timed</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="n">repeat</span><span class="o">=</span><span class="mi">3</span><span class="p">):</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="sd">"""Run function f a few times and return the fastest time, in seconds."""</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n">best</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="s2">"inf"</span><span class="p">)</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">repeat</span><span class="p">):</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>        <span class="n">start</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span>        <span class="c1"># a very precise clock</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>        <span class="n">f</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">)</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>        <span class="n">best</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">best</span><span class="p">,</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span> <span class="o">-</span> <span class="n">start</span><span class="p">)</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>    <span class="k">return</span> <span class="n">best</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="n">tracemalloc</span><span class="o">.</span><span class="n">start</span><span class="p">()</span>                         <span class="c1"># start watching memory</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">rand</span><span class="p">(</span><span class="mi">10_000_000</span><span class="p">)</span>              <span class="c1"># 10 million random numbers</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="n">current</span><span class="p">,</span> <span class="n">peak</span> <span class="o">=</span> <span class="n">tracemalloc</span><span class="o">.</span><span class="n">get_traced_memory</span><span class="p">()</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Peak memory: </span><span class="si">{</span><span class="n">peak</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">1e6</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> MB"</span><span class="p">)</span>  <span class="c1"># about 80 MB = 10 million x 8 bytes</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="n">tracemalloc</span><span class="o">.</span><span class="n">stop</span><span class="p">()</span>
 </code></pre></div>
-<p>In Jupyter, use magics: <code>%timeit</code>, <code>%%time</code>, and after <code>%load_ext memory_profiler</code>, <code>%memit</code>.</p>
-<h2 id="22-why-loops-are-slow-and-vectorisation-is-fast">2.2 Why loops are slow and vectorisation is fast<a class="headerlink" href="#22-why-loops-are-slow-and-vectorisation-is-fast" title="Permanent link">&para;</a></h2>
-<p>A Python <code>for</code> loop over a list does, for every element: look up the object, check its type, dispatch the <code>+</code> operator, allocate a new Python object for the result. A NumPy operation runs one compiled C loop over a contiguous block of memory, uses CPU SIMD instructions, and keeps data in cache.</p>
+<p><strong>What the code does:</strong></p>
+<ul>
+<li><code>timed</code> runs a function three times and keeps the fastest run. We keep the fastest because the slower runs are usually disturbed by other programs on your computer.</li>
+<li><code>tracemalloc</code> records how much memory Python uses. Creating 10 million numbers uses about 80 MB, because each number takes 8 bytes.</li>
+</ul>
+<p>In Jupyter notebooks there are shortcuts called "magics":</p>
+<ul>
+<li><code>%timeit expression</code> times one line;</li>
+<li><code>%%time</code> at the top of a cell times the whole cell;</li>
+<li>after <code>%load_ext memory_profiler</code>, <code>%memit expression</code> measures memory.</li>
+</ul>
+<h2 id="22-why-loops-are-slow-and-vectorised-code-is-fast">2.2 Why loops are slow and vectorised code is fast<a class="headerlink" href="#22-why-loops-are-slow-and-vectorised-code-is-fast" title="Permanent link">&para;</a></h2>
+<p>Consider adding two lists of numbers with a Python <code>for</code> loop. For <strong>every single element</strong>, Python must:</p>
+<ol>
+<li>find the object in memory;</li>
+<li>check what type it is (integer? decimal? text?);</li>
+<li>look up how to do <code>+</code> for that type;</li>
+<li>create a brand new Python object to hold the answer.</li>
+</ol>
+<p>That is a lot of work for one addition.</p>
+<p>NumPy works differently. It stores numbers side by side in one block of memory, all of the same type. Then it runs one tight loop written in C. Modern CPUs can even process several numbers in a single instruction. We call this style <strong>vectorised</strong> code: you write one operation for the whole array instead of a loop.</p>
+<p>Let's compare:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">n</span> <span class="o">=</span> <span class="mi">5_000_000</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">rand</span><span class="p">(</span><span class="n">n</span><span class="p">);</span> <span class="n">b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">rand</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">la</span><span class="p">,</span> <span class="n">lb</span> <span class="o">=</span> <span class="n">a</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="n">b</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="k">def</span><span class="w"> </span><span class="nf">py_loop</span><span class="p">():</span>  <span class="k">return</span> <span class="p">[</span><span class="n">x</span> <span class="o">*</span> <span class="n">y</span> <span class="o">+</span> <span class="mi">1</span> <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">la</span><span class="p">,</span> <span class="n">lb</span><span class="p">)]</span>
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="k">def</span><span class="w"> </span><span class="nf">vectorised</span><span class="p">():</span> <span class="k">return</span> <span class="n">a</span> <span class="o">*</span> <span class="n">b</span> <span class="o">+</span> <span class="mi">1</span>
-<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>
-<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"loop       </span><span class="si">{</span><span class="n">timed</span><span class="p">(</span><span class="n">py_loop</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> s"</span><span class="p">)</span>
-<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"vectorised </span><span class="si">{</span><span class="n">timed</span><span class="p">(</span><span class="n">vectorised</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> s"</span><span class="p">)</span>   <span class="c1"># typically 50–100× faster</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">n</span> <span class="o">=</span> <span class="mi">5_000_000</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">a</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">rand</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="n">b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">rand</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="n">la</span><span class="p">,</span> <span class="n">lb</span> <span class="o">=</span> <span class="n">a</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="n">b</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>            <span class="c1"># the same numbers as ordinary Python lists</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="k">def</span><span class="w"> </span><span class="nf">python_loop</span><span class="p">():</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="k">return</span> <span class="p">[</span><span class="n">x</span> <span class="o">*</span> <span class="n">y</span> <span class="o">+</span> <span class="mi">1</span> <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">la</span><span class="p">,</span> <span class="n">lb</span><span class="p">)]</span>   <span class="c1"># one element at a time</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="k">def</span><span class="w"> </span><span class="nf">vectorised</span><span class="p">():</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>    <span class="k">return</span> <span class="n">a</span> <span class="o">*</span> <span class="n">b</span> <span class="o">+</span> <span class="mi">1</span>                              <span class="c1"># the whole array at once</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Python loop: </span><span class="si">{</span><span class="n">timed</span><span class="p">(</span><span class="n">python_loop</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> s"</span><span class="p">)</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Vectorised:  </span><span class="si">{</span><span class="n">timed</span><span class="p">(</span><span class="n">vectorised</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> s"</span><span class="p">)</span>  <span class="c1"># usually 50 to 100 times faster</span>
 </code></pre></div>
-<h3 id="memory-layout-matters">Memory layout matters<a class="headerlink" href="#memory-layout-matters" title="Permanent link">&para;</a></h3>
-<p>NumPy arrays are contiguous blocks with a fixed dtype. A pandas DataFrame is a collection of columns, each a NumPy (or Arrow) array. <strong>Columnar layout</strong> means summing one column reads only that column's memory — a theme we will meet again in Parquet (Chapter 3) and Spark (Chapter 6).</p>
-<h3 id="avoid-apply-with-python-functions">Avoid <code>apply</code> with Python functions<a class="headerlink" href="#avoid-apply-with-python-functions" title="Permanent link">&para;</a></h3>
+<p><strong>What to notice:</strong> both functions compute exactly the same thing. The only difference is <em>how</em>. The vectorised version is typically 50 to 100 times faster.</p>
+<h3 id="why-the-layout-of-memory-matters">Why the layout of memory matters<a class="headerlink" href="#why-the-layout-of-memory-matters" title="Permanent link">&para;</a></h3>
+<p>A pandas DataFrame is really a set of columns. Each column is one NumPy (or Arrow) array. This is called <strong>columnar</strong> storage. When you compute the sum of one column, the computer only reads that column's block of memory. Keep this idea in mind: it comes back in Parquet files (Chapter 3) and in Spark (Chapter 7).</p>
+<h3 id="avoid-apply-with-your-own-python-function">Avoid <code>apply</code> with your own Python function<a class="headerlink" href="#avoid-apply-with-your-own-python-function" title="Permanent link">&para;</a></h3>
+<p><code>df.apply(..., axis=1)</code> looks convenient, but it calls your Python function once <strong>per row</strong>. That brings back all the slowness of a loop.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"fare"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">exponential</span><span class="p">(</span><span class="mi">15</span><span class="p">,</span> <span class="mi">2_000_000</span><span class="p">),</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>                   <span class="s2">"dist"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">exponential</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">2_000_000</span><span class="p">)})</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="c1"># Slow: a Python function call per row</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="o">%</span><span class="n">timeit</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">r</span><span class="p">:</span> <span class="n">r</span><span class="o">.</span><span class="n">fare</span> <span class="o">/</span> <span class="n">r</span><span class="o">.</span><span class="n">dist</span> <span class="k">if</span> <span class="n">r</span><span class="o">.</span><span class="n">dist</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="s2">"fare"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">exponential</span><span class="p">(</span><span class="mi">15</span><span class="p">,</span> <span class="mi">2_000_000</span><span class="p">),</span>   <span class="c1"># 2 million fake taxi fares</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="s2">"dist"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">exponential</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">2_000_000</span><span class="p">),</span>    <span class="c1"># and trip distances</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="p">})</span>
 <a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="c1"># Fast: vectorised with np.where</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="o">%</span><span class="n">timeit</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">dist</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">,</span> <span class="n">df</span><span class="o">.</span><span class="n">fare</span> <span class="o">/</span> <span class="n">df</span><span class="o">.</span><span class="n">dist</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="c1"># Slow: Python runs the lambda 2 million times, once per row</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="n">slow</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">r</span><span class="p">:</span> <span class="n">r</span><span class="o">.</span><span class="n">fare</span> <span class="o">/</span> <span class="n">r</span><span class="o">.</span><span class="n">dist</span> <span class="k">if</span> <span class="n">r</span><span class="o">.</span><span class="n">dist</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="c1"># Fast: np.where works on whole columns at once</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="n">fast</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">dist</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">,</span> <span class="n">df</span><span class="o">.</span><span class="n">fare</span> <span class="o">/</span> <span class="n">df</span><span class="o">.</span><span class="n">dist</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
 </code></pre></div>
-<p>When logic truly cannot be vectorised, compile it with <strong>Numba</strong>:</p>
+<p><strong>How <code>np.where</code> works:</strong> <code>np.where(condition, value_if_true, value_if_false)</code> checks the condition for every row at once. Where the distance is positive, it takes fare divided by distance. Everywhere else, it puts <code>NaN</code> (missing).</p>
+<p>Sometimes your logic really cannot be vectorised, for example when each step depends on the previous one. Then you can use <strong>Numba</strong>, which compiles a Python function into fast machine code:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">numba</span><span class="w"> </span><span class="kn">import</span> <span class="n">njit</span>
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
-<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="nd">@njit</span>
-<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="k">def</span><span class="w"> </span><span class="nf">running_max_drawdown</span><span class="p">(</span><span class="n">prices</span><span class="p">):</span>
-<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>    <span class="n">peak</span> <span class="o">=</span> <span class="n">prices</span><span class="p">[</span><span class="mi">0</span><span class="p">];</span> <span class="n">worst</span> <span class="o">=</span> <span class="mf">0.0</span>
-<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">prices</span><span class="p">:</span>
-<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>        <span class="n">peak</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">peak</span><span class="p">,</span> <span class="n">p</span><span class="p">)</span>
-<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>        <span class="n">worst</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">worst</span><span class="p">,</span> <span class="p">(</span><span class="n">p</span> <span class="o">-</span> <span class="n">peak</span><span class="p">)</span> <span class="o">/</span> <span class="n">peak</span><span class="p">)</span>
-<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>    <span class="k">return</span> <span class="n">worst</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="nd">@njit</span>                                  <span class="c1"># "compile this function to machine code"</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="k">def</span><span class="w"> </span><span class="nf">max_drawdown</span><span class="p">(</span><span class="n">prices</span><span class="p">):</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">    </span><span class="sd">"""Largest fall from a previous peak, e.g. -0.25 means a 25% drop."""</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="n">peak</span> <span class="o">=</span> <span class="n">prices</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="n">worst</span> <span class="o">=</span> <span class="mf">0.0</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>    <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">prices</span><span class="p">:</span>                   <span class="c1"># a normal loop, but now it runs at C speed</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>        <span class="n">peak</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">peak</span><span class="p">,</span> <span class="n">p</span><span class="p">)</span>            <span class="c1"># highest price seen so far</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>        <span class="n">worst</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">worst</span><span class="p">,</span> <span class="p">(</span><span class="n">p</span> <span class="o">-</span> <span class="n">peak</span><span class="p">)</span> <span class="o">/</span> <span class="n">peak</span><span class="p">)</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>    <span class="k">return</span> <span class="n">worst</span>
 </code></pre></div>
-<h2 id="23-shrinking-dataframes-with-dtypes">2.3 Shrinking DataFrames with dtypes<a class="headerlink" href="#23-shrinking-dataframes-with-dtypes" title="Permanent link">&para;</a></h2>
+<p>The loop depends on the running <code>peak</code>, so it cannot be written as one array operation. With <code>@njit</code>, it still runs very fast.</p>
+<h2 id="23-make-dataframes-smaller-with-the-right-data-types">2.3 Make DataFrames smaller with the right data types<a class="headerlink" href="#23-make-dataframes-smaller-with-the-right-data-types" title="Permanent link">&para;</a></h2>
+<p>pandas often chooses data types that use more memory than needed. Choosing better ones is one of the easiest wins in this whole course.</p>
 <table>
 <thead>
 <tr>
-<th>Data</th>
-<th>Default dtype</th>
-<th>Better dtype</th>
-<th>Saving</th>
+<th>Kind of data</th>
+<th>pandas default</th>
+<th>A better choice</th>
+<th>Memory saving</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Integers 0–255 (e.g., passenger count)</td>
-<td>int64 (8 B)</td>
-<td>uint8 (1 B)</td>
-<td>8×</td>
+<td>Small whole numbers, 0 to 255 (e.g. passenger count)</td>
+<td><code>int64</code>, 8 bytes</td>
+<td><code>uint8</code>, 1 byte</td>
+<td>8 times smaller</td>
 </tr>
 <tr>
-<td>Floats where 7 digits suffice</td>
-<td>float64</td>
-<td>float32</td>
-<td>2×</td>
+<td>Decimals where 7 digits are enough</td>
+<td><code>float64</code>, 8 bytes</td>
+<td><code>float32</code>, 4 bytes</td>
+<td>2 times smaller</td>
 </tr>
 <tr>
-<td>Repeated strings (district, payment type)</td>
-<td>object (~50+ B each)</td>
-<td>category (1–4 B code)</td>
-<td>10–50×</td>
+<td>Text that repeats a lot (district, payment type)</td>
+<td><code>object</code>, 50+ bytes each</td>
+<td><code>category</code>, 1 to 4 bytes</td>
+<td>10 to 50 times smaller</td>
 </tr>
 <tr>
-<td>Unique strings</td>
-<td>object</td>
+<td>Text that is mostly unique</td>
+<td><code>object</code></td>
 <td><code>string[pyarrow]</code></td>
-<td>2–5×</td>
+<td>2 to 5 times smaller</td>
 </tr>
 <tr>
-<td>Booleans with missing values</td>
-<td>object</td>
+<td>True/False with missing values</td>
+<td><code>object</code></td>
 <td><code>boolean</code></td>
-<td>~8×</td>
+<td>about 8 times smaller</td>
 </tr>
 </tbody>
 </table>
+<p><strong>Why does <code>category</code> save so much?</strong> Imagine a column with "Gasabo" written one million times. A category column stores the word "Gasabo" once, in a small dictionary, and then stores a tiny number (like 3) in each row that points to it.</p>
+<p>The function below looks at each column and picks a smaller type automatically:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">optimise</span><span class="p">(</span><span class="n">df</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">cat_threshold</span><span class="o">=</span><span class="mf">0.05</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>    <span class="n">out</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>    <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">out</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>        <span class="n">s</span> <span class="o">=</span> <span class="n">out</span><span class="p">[</span><span class="n">col</span><span class="p">]</span>
-<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>        <span class="k">if</span> <span class="n">pd</span><span class="o">.</span><span class="n">api</span><span class="o">.</span><span class="n">types</span><span class="o">.</span><span class="n">is_integer_dtype</span><span class="p">(</span><span class="n">s</span><span class="p">):</span>
-<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>            <span class="n">out</span><span class="p">[</span><span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_numeric</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">downcast</span><span class="o">=</span><span class="s2">"integer"</span><span class="p">)</span>
-<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>        <span class="k">elif</span> <span class="n">pd</span><span class="o">.</span><span class="n">api</span><span class="o">.</span><span class="n">types</span><span class="o">.</span><span class="n">is_float_dtype</span><span class="p">(</span><span class="n">s</span><span class="p">):</span>
-<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>            <span class="n">out</span><span class="p">[</span><span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_numeric</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">downcast</span><span class="o">=</span><span class="s2">"float"</span><span class="p">)</span>
-<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>        <span class="k">elif</span> <span class="n">s</span><span class="o">.</span><span class="n">dtype</span> <span class="o">==</span> <span class="nb">object</span><span class="p">:</span>
-<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>            <span class="k">if</span> <span class="n">s</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="o">&lt;</span> <span class="n">cat_threshold</span><span class="p">:</span>
-<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>                <span class="n">out</span><span class="p">[</span><span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">"category"</span><span class="p">)</span>
-<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>            <span class="k">else</span><span class="p">:</span>
-<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>                <span class="n">out</span><span class="p">[</span><span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">"string[pyarrow]"</span><span class="p">)</span>
-<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a>    <span class="k">return</span> <span class="n">out</span>
-<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>
-<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a><span class="n">before</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">memory_usage</span><span class="p">(</span><span class="n">deep</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
-<a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a><span class="n">after</span> <span class="o">=</span> <span class="n">optimise</span><span class="p">(</span><span class="n">df</span><span class="p">)</span><span class="o">.</span><span class="n">memory_usage</span><span class="p">(</span><span class="n">deep</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
-<a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">before</span><span class="o">/</span><span class="mf">1e6</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> MB -&gt; </span><span class="si">{</span><span class="n">after</span><span class="o">/</span><span class="mf">1e6</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> MB"</span><span class="p">)</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">    </span><span class="sd">"""Return a copy of df that uses less memory."""</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>    <span class="n">out</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">out</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>        <span class="n">s</span> <span class="o">=</span> <span class="n">out</span><span class="p">[</span><span class="n">col</span><span class="p">]</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>        <span class="k">if</span> <span class="n">pd</span><span class="o">.</span><span class="n">api</span><span class="o">.</span><span class="n">types</span><span class="o">.</span><span class="n">is_integer_dtype</span><span class="p">(</span><span class="n">s</span><span class="p">):</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>            <span class="c1"># use the smallest integer type that can hold all values</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>            <span class="n">out</span><span class="p">[</span><span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_numeric</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">downcast</span><span class="o">=</span><span class="s2">"integer"</span><span class="p">)</span>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>        <span class="k">elif</span> <span class="n">pd</span><span class="o">.</span><span class="n">api</span><span class="o">.</span><span class="n">types</span><span class="o">.</span><span class="n">is_float_dtype</span><span class="p">(</span><span class="n">s</span><span class="p">):</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>            <span class="c1"># use float32 instead of float64 where possible</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>            <span class="n">out</span><span class="p">[</span><span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_numeric</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">downcast</span><span class="o">=</span><span class="s2">"float"</span><span class="p">)</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>        <span class="k">elif</span> <span class="n">s</span><span class="o">.</span><span class="n">dtype</span> <span class="o">==</span> <span class="nb">object</span><span class="p">:</span>
+<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>            <span class="c1"># if fewer than 5% of values are unique, the column repeats a lot</span>
+<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a>            <span class="k">if</span> <span class="n">s</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="o">&lt;</span> <span class="n">cat_threshold</span><span class="p">:</span>
+<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>                <span class="n">out</span><span class="p">[</span><span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">"category"</span><span class="p">)</span>
+<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a>            <span class="k">else</span><span class="p">:</span>
+<a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a>                <span class="n">out</span><span class="p">[</span><span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">"string[pyarrow]"</span><span class="p">)</span>
+<a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a>    <span class="k">return</span> <span class="n">out</span>
+<a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a>
+<a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a><span class="n">before</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">memory_usage</span><span class="p">(</span><span class="n">deep</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a><span class="n">after</span> <span class="o">=</span> <span class="n">optimise</span><span class="p">(</span><span class="n">df</span><span class="p">)</span><span class="o">.</span><span class="n">memory_usage</span><span class="p">(</span><span class="n">deep</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">before</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">1e6</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> MB  -&gt;  </span><span class="si">{</span><span class="n">after</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">1e6</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> MB"</span><span class="p">)</span>
 </code></pre></div>
-<p>Better still, <strong>declare dtypes when reading</strong>, so the large version never exists:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">dtypes</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"VendorID"</span><span class="p">:</span> <span class="s2">"uint8"</span><span class="p">,</span> <span class="s2">"passenger_count"</span><span class="p">:</span> <span class="s2">"float32"</span><span class="p">,</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>          <span class="s2">"payment_type"</span><span class="p">:</span> <span class="s2">"uint8"</span><span class="p">,</span> <span class="s2">"store_and_fwd_flag"</span><span class="p">:</span> <span class="s2">"category"</span><span class="p">}</span>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"trips.csv"</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">dtypes</span><span class="p">,</span> <span class="n">usecols</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="n">dtypes</span><span class="p">)</span> <span class="o">+</span> <span class="p">[</span><span class="s2">"fare_amount"</span><span class="p">],</span>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>                 <span class="n">engine</span><span class="o">=</span><span class="s2">"pyarrow"</span><span class="p">)</span>
+<p><strong>The rule for text columns:</strong> if a column has few distinct values compared to its length (for example 30 districts in 10 million rows), we make it a <code>category</code>. If most values are different (like names or IDs), we use the compact Arrow string type.</p>
+<h3 id="even-better-choose-types-while-reading">Even better: choose types while reading<a class="headerlink" href="#even-better-choose-types-while-reading" title="Permanent link">&para;</a></h3>
+<p>The function above still loads the big version first. It is better to tell pandas the types when you read the file, so the big version never exists:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">dtypes</span> <span class="o">=</span> <span class="p">{</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>    <span class="s2">"VendorID"</span><span class="p">:</span> <span class="s2">"uint8"</span><span class="p">,</span>              <span class="c1"># only a few vendors: 1 byte is enough</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>    <span class="s2">"passenger_count"</span><span class="p">:</span> <span class="s2">"float32"</span><span class="p">,</span>     <span class="c1"># float, because some values are missing</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>    <span class="s2">"payment_type"</span><span class="p">:</span> <span class="s2">"uint8"</span><span class="p">,</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>    <span class="s2">"store_and_fwd_flag"</span><span class="p">:</span> <span class="s2">"category"</span><span class="p">,</span> <span class="c1"># only "Y" or "N"</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="p">}</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a>    <span class="s2">"trips.csv"</span><span class="p">,</span>
+<a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>    <span class="n">dtype</span><span class="o">=</span><span class="n">dtypes</span><span class="p">,</span>
+<a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a>    <span class="n">usecols</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="n">dtypes</span><span class="p">)</span> <span class="o">+</span> <span class="p">[</span><span class="s2">"fare_amount"</span><span class="p">],</span>   <span class="c1"># load only these columns</span>
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a>    <span class="n">engine</span><span class="o">=</span><span class="s2">"pyarrow"</span><span class="p">,</span>                          <span class="c1"># a faster CSV reader</span>
+<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="p">)</span>
 </code></pre></div>
-<p><code>usecols</code> is the cheapest optimisation of all: never load columns you do not need.</p>
+<p><code>usecols</code> is the cheapest trick of all. <strong>Never load columns you do not need.</strong></p>
 <div class="admonition info">
 <p class="admonition-title">pandas and Arrow</p>
-<p>pandas 2.x can store columns as Apache Arrow arrays (<code>dtype_backend="pyarrow"</code> in readers). pandas 3.0 makes an Arrow-backed string type the default. Arrow strings are compact and fast, and moving data to Polars, DuckDB or Spark becomes almost free (Chapter 3).</p>
+<p>pandas can store columns using Apache Arrow (<code>dtype_backend="pyarrow"</code> when reading). pandas 3.0 uses an Arrow-based text type by default. Arrow text is compact and fast, and it lets you pass data to Polars, DuckDB or Spark almost for free (Chapter 3).</p>
 </div>
-<h2 id="24-data-larger-than-memory-chunking">2.4 Data larger than memory: chunking<a class="headerlink" href="#24-data-larger-than-memory-chunking" title="Permanent link">&para;</a></h2>
-<p>The key idea of all big data processing appears here in miniature: <strong>process a stream of pieces, keep only small summaries.</strong></p>
+<h2 id="24-when-the-file-is-bigger-than-memory-chunking">2.4 When the file is bigger than memory: chunking<a class="headerlink" href="#24-when-the-file-is-bigger-than-memory-chunking" title="Permanent link">&para;</a></h2>
+<p>Here is the most important idea in this chapter, and in fact in the whole course:</p>
+<blockquote>
+<p><strong>Read the data in pieces. For each piece, keep only a small summary. Combine the summaries at the end.</strong></p>
+</blockquote>
+<p>pandas can read a CSV file piece by piece with <code>chunksize</code>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">defaultdict</span>
 <a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
-<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="n">totals</span> <span class="o">=</span> <span class="n">defaultdict</span><span class="p">(</span><span class="nb">float</span><span class="p">);</span> <span class="n">counts</span> <span class="o">=</span> <span class="n">defaultdict</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
-<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="k">for</span> <span class="n">chunk</span> <span class="ow">in</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"big_trips.csv"</span><span class="p">,</span> <span class="n">chunksize</span><span class="o">=</span><span class="mi">1_000_000</span><span class="p">,</span>
-<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>                         <span class="n">usecols</span><span class="o">=</span><span class="p">[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">]):</span>
-<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>    <span class="n">g</span> <span class="o">=</span> <span class="n">chunk</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"PULocationID"</span><span class="p">)[</span><span class="s2">"fare_amount"</span><span class="p">]</span><span class="o">.</span><span class="n">agg</span><span class="p">([</span><span class="s2">"sum"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">])</span>
-<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>    <span class="k">for</span> <span class="n">loc</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">g</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
-<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a>        <span class="n">totals</span><span class="p">[</span><span class="n">loc</span><span class="p">]</span> <span class="o">+=</span> <span class="n">row</span><span class="p">[</span><span class="s2">"sum"</span><span class="p">];</span> <span class="n">counts</span><span class="p">[</span><span class="n">loc</span><span class="p">]</span> <span class="o">+=</span> <span class="n">row</span><span class="p">[</span><span class="s2">"count"</span><span class="p">]</span>
-<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a>
-<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="n">mean_fare</span> <span class="o">=</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">totals</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">/</span> <span class="n">counts</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">totals</span><span class="p">}</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="n">totals</span> <span class="o">=</span> <span class="n">defaultdict</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>   <span class="c1"># running sum of fares for each pickup zone</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="n">counts</span> <span class="o">=</span> <span class="n">defaultdict</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>     <span class="c1"># running number of trips for each pickup zone</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="c1"># Read 1 million rows at a time; only one chunk is in memory at any moment</span>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="k">for</span> <span class="n">chunk</span> <span class="ow">in</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"big_trips.csv"</span><span class="p">,</span> <span class="n">chunksize</span><span class="o">=</span><span class="mi">1_000_000</span><span class="p">,</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a>                         <span class="n">usecols</span><span class="o">=</span><span class="p">[</span><span class="s2">"PULocationID"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">]):</span>
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a>    <span class="n">summary</span> <span class="o">=</span> <span class="n">chunk</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"PULocationID"</span><span class="p">)[</span><span class="s2">"fare_amount"</span><span class="p">]</span><span class="o">.</span><span class="n">agg</span><span class="p">([</span><span class="s2">"sum"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">])</span>
+<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a>    <span class="k">for</span> <span class="n">zone</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">summary</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
+<a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a>        <span class="n">totals</span><span class="p">[</span><span class="n">zone</span><span class="p">]</span> <span class="o">+=</span> <span class="n">row</span><span class="p">[</span><span class="s2">"sum"</span><span class="p">]</span>      <span class="c1"># add this chunk's sum to the running total</span>
+<a id="__codelineno-6-12" name="__codelineno-6-12" href="#__codelineno-6-12"></a>        <span class="n">counts</span><span class="p">[</span><span class="n">zone</span><span class="p">]</span> <span class="o">+=</span> <span class="n">row</span><span class="p">[</span><span class="s2">"count"</span><span class="p">]</span>    <span class="c1"># add this chunk's count to the running count</span>
+<a id="__codelineno-6-13" name="__codelineno-6-13" href="#__codelineno-6-13"></a>
+<a id="__codelineno-6-14" name="__codelineno-6-14" href="#__codelineno-6-14"></a><span class="n">mean_fare</span> <span class="o">=</span> <span class="p">{</span><span class="n">zone</span><span class="p">:</span> <span class="n">totals</span><span class="p">[</span><span class="n">zone</span><span class="p">]</span> <span class="o">/</span> <span class="n">counts</span><span class="p">[</span><span class="n">zone</span><span class="p">]</span> <span class="k">for</span> <span class="n">zone</span> <span class="ow">in</span> <span class="n">totals</span><span class="p">}</span>
 </code></pre></div>
-<h3 id="which-statistics-can-be-combined-across-chunks">Which statistics can be combined across chunks?<a class="headerlink" href="#which-statistics-can-be-combined-across-chunks" title="Permanent link">&para;</a></h3>
-<p>A statistic is <strong>mergeable</strong> (or <em>algebraic</em>) if partial results from chunks combine into the exact global result.</p>
+<p><strong>What the code does:</strong> for each chunk, it computes the sum and the count of fares for each zone. It adds those to running totals. At the end, the average for each zone is total divided by count. Memory use stays small no matter how big the file is.</p>
+<h3 id="which-summaries-can-be-combined">Which summaries can be combined?<a class="headerlink" href="#which-summaries-can-be-combined" title="Permanent link">&para;</a></h3>
+<p>Notice that we kept the <strong>sum and count</strong>, not the mean. Why? Because you cannot average averages when the chunks have different sizes. But sums and counts add up perfectly.</p>
+<p>A statistic is called <strong>mergeable</strong> if the results from separate pieces can be combined into the exact overall result.</p>
 <table>
 <thead>
 <tr>
 <th>Statistic</th>
-<th>Mergeable?</th>
-<th>Partial state to keep</th>
+<th>Can we combine pieces exactly?</th>
+<th>What to keep from each piece</th>
 </tr>
 </thead>
 <tbody>
@@ -1955,105 +2134,128 @@
 <tr>
 <td>mean</td>
 <td>Yes</td>
-<td>(sum, count)</td>
+<td>the sum and the count</td>
 </tr>
 <tr>
 <td>variance</td>
 <td>Yes</td>
-<td>(count, mean, M2) — Welford / Chan</td>
+<td>the count, mean and sum of squared deviations</td>
 </tr>
 <tr>
-<td>median, quantiles</td>
+<td>median, percentiles</td>
 <td>Not exactly</td>
-<td>approximate sketches (t-digest, KLL)</td>
+<td>an approximate summary (t-digest, KLL)</td>
 </tr>
 <tr>
-<td>distinct count</td>
+<td>number of distinct values</td>
 <td>Not exactly</td>
-<td>HyperLogLog sketch</td>
+<td>an approximate summary (HyperLogLog)</td>
 </tr>
 </tbody>
 </table>
-<p>Parallel variance combination (Chan et al.): for chunks A and B with counts <span class="arithmatex">\(n_A, n_B\)</span>, means <span class="arithmatex">\(\bar x_A, \bar x_B\)</span> and sums of squared deviations <span class="arithmatex">\(M_{2,A}, M_{2,B}\)</span>:</p>
+<h3 id="combining-variances-optional-maths">Combining variances (optional maths)<a class="headerlink" href="#combining-variances-optional-maths" title="Permanent link">&para;</a></h3>
+<p>To combine the variance of two pieces A and B, keep three numbers for each: the count <span class="arithmatex">\(n\)</span>, the mean <span class="arithmatex">\(\bar{x}\)</span>, and <span class="arithmatex">\(M_2\)</span>, the sum of squared differences from the mean. Then:</p>
 <div class="arithmatex">\[
-\delta = \bar x_B - \bar x_A,\quad n = n_A + n_B,\quad
-\bar x = \bar x_A + \delta\frac{n_B}{n},\quad
-M_2 = M_{2,A} + M_{2,B} + \delta^2 \frac{n_A n_B}{n}.
+\delta = \bar x_B - \bar x_A, \quad n = n_A + n_B, \quad
+\bar x = \bar x_A + \delta\,\frac{n_B}{n}, \quad
+M_2 = M_{2,A} + M_{2,B} + \delta^2\,\frac{n_A n_B}{n}
 \]</div>
+<p>The variance is <span class="arithmatex">\(M_2 / (n - 1)\)</span>. This formula is due to Chan, Golub and LeVeque. Let's check it gives the right answer:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">combine</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
-<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>    <span class="n">na</span><span class="p">,</span> <span class="n">ma</span><span class="p">,</span> <span class="n">m2a</span> <span class="o">=</span> <span class="n">a</span><span class="p">;</span> <span class="n">nb</span><span class="p">,</span> <span class="n">mb</span><span class="p">,</span> <span class="n">m2b</span> <span class="o">=</span> <span class="n">b</span>
-<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>    <span class="n">n</span> <span class="o">=</span> <span class="n">na</span> <span class="o">+</span> <span class="n">nb</span><span class="p">;</span> <span class="n">d</span> <span class="o">=</span> <span class="n">mb</span> <span class="o">-</span> <span class="n">ma</span>
-<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>    <span class="k">return</span> <span class="n">n</span><span class="p">,</span> <span class="n">ma</span> <span class="o">+</span> <span class="n">d</span> <span class="o">*</span> <span class="n">nb</span> <span class="o">/</span> <span class="n">n</span><span class="p">,</span> <span class="n">m2a</span> <span class="o">+</span> <span class="n">m2b</span> <span class="o">+</span> <span class="n">d</span> <span class="o">*</span> <span class="n">d</span> <span class="o">*</span> <span class="n">na</span> <span class="o">*</span> <span class="n">nb</span> <span class="o">/</span> <span class="n">n</span>
-<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>
-<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="k">def</span><span class="w"> </span><span class="nf">summarise</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
-<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>    <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="p">((</span><span class="n">x</span> <span class="o">-</span> <span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">    </span><span class="sd">"""Combine two (count, mean, M2) summaries into one."""</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>    <span class="n">na</span><span class="p">,</span> <span class="n">ma</span><span class="p">,</span> <span class="n">m2a</span> <span class="o">=</span> <span class="n">a</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>    <span class="n">nb</span><span class="p">,</span> <span class="n">mb</span><span class="p">,</span> <span class="n">m2b</span> <span class="o">=</span> <span class="n">b</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>    <span class="n">n</span> <span class="o">=</span> <span class="n">na</span> <span class="o">+</span> <span class="n">nb</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>    <span class="n">d</span> <span class="o">=</span> <span class="n">mb</span> <span class="o">-</span> <span class="n">ma</span>
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>    <span class="k">return</span> <span class="n">n</span><span class="p">,</span> <span class="n">ma</span> <span class="o">+</span> <span class="n">d</span> <span class="o">*</span> <span class="n">nb</span> <span class="o">/</span> <span class="n">n</span><span class="p">,</span> <span class="n">m2a</span> <span class="o">+</span> <span class="n">m2b</span> <span class="o">+</span> <span class="n">d</span> <span class="o">*</span> <span class="n">d</span> <span class="o">*</span> <span class="n">na</span> <span class="o">*</span> <span class="n">nb</span> <span class="o">/</span> <span class="n">n</span>
 <a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>
-<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">1_000_000</span><span class="p">)</span> <span class="o">*</span> <span class="mi">3</span> <span class="o">+</span> <span class="mi">10</span>
-<a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="n">state</span> <span class="o">=</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
-<a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a><span class="k">for</span> <span class="n">part</span> <span class="ow">in</span> <span class="n">np</span><span class="o">.</span><span class="n">array_split</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="mi">7</span><span class="p">):</span>
-<a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a>    <span class="n">state</span> <span class="o">=</span> <span class="n">combine</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="n">summarise</span><span class="p">(</span><span class="n">part</span><span class="p">))</span> <span class="k">if</span> <span class="n">state</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="k">else</span> <span class="n">summarise</span><span class="p">(</span><span class="n">part</span><span class="p">)</span>
-<a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a><span class="n">n</span><span class="p">,</span> <span class="n">mean</span><span class="p">,</span> <span class="n">m2</span> <span class="o">=</span> <span class="n">state</span>
-<a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a><span class="nb">print</span><span class="p">(</span><span class="n">mean</span><span class="p">,</span> <span class="n">m2</span> <span class="o">/</span> <span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">),</span> <span class="n">data</span><span class="o">.</span><span class="n">var</span><span class="p">(</span><span class="n">ddof</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>   <span class="c1"># identical</span>
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="k">def</span><span class="w"> </span><span class="nf">summarise</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+<a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="w">    </span><span class="sd">"""Summarise one piece of data as (count, mean, M2)."""</span>
+<a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a>    <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="p">((</span><span class="n">x</span> <span class="o">-</span> <span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a>
+<a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a><span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">1_000_000</span><span class="p">)</span> <span class="o">*</span> <span class="mi">3</span> <span class="o">+</span> <span class="mi">10</span>     <span class="c1"># one million numbers</span>
+<a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a><span class="n">state</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a><span class="k">for</span> <span class="n">piece</span> <span class="ow">in</span> <span class="n">np</span><span class="o">.</span><span class="n">array_split</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="mi">7</span><span class="p">):</span>           <span class="c1"># pretend the data comes in 7 chunks</span>
+<a id="__codelineno-7-16" name="__codelineno-7-16" href="#__codelineno-7-16"></a>    <span class="n">s</span> <span class="o">=</span> <span class="n">summarise</span><span class="p">(</span><span class="n">piece</span><span class="p">)</span>
+<a id="__codelineno-7-17" name="__codelineno-7-17" href="#__codelineno-7-17"></a>    <span class="n">state</span> <span class="o">=</span> <span class="n">s</span> <span class="k">if</span> <span class="n">state</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">combine</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="n">s</span><span class="p">)</span>
+<a id="__codelineno-7-18" name="__codelineno-7-18" href="#__codelineno-7-18"></a>
+<a id="__codelineno-7-19" name="__codelineno-7-19" href="#__codelineno-7-19"></a><span class="n">n</span><span class="p">,</span> <span class="n">mean</span><span class="p">,</span> <span class="n">m2</span> <span class="o">=</span> <span class="n">state</span>
+<a id="__codelineno-7-20" name="__codelineno-7-20" href="#__codelineno-7-20"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Combined variance:"</span><span class="p">,</span> <span class="n">m2</span> <span class="o">/</span> <span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span>
+<a id="__codelineno-7-21" name="__codelineno-7-21" href="#__codelineno-7-21"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Direct variance:  "</span><span class="p">,</span> <span class="n">data</span><span class="o">.</span><span class="n">var</span><span class="p">(</span><span class="n">ddof</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>   <span class="c1"># the two numbers are identical</span>
 </code></pre></div>
-<p>This exact pattern — compute partial states in parallel, then merge — is how Spark and Dask compute aggregations across machines (Chapter 4).</p>
-<h2 id="25-using-all-your-cores">2.5 Using all your cores<a class="headerlink" href="#25-using-all-your-cores" title="Permanent link">&para;</a></h2>
-<p>Python's Global Interpreter Lock (GIL) means threads do not run Python bytecode in parallel (free-threaded builds of Python 3.13+ are changing this, but most libraries still assume the GIL). Two rules:</p>
+<p>You will meet this pattern again and again. <strong>Spark and Dask compute aggregations across many machines in exactly this way:</strong> each machine summarises its own piece, and then the summaries are combined (Chapter 5).</p>
+<h2 id="25-using-all-the-cores-of-your-cpu">2.5 Using all the cores of your CPU<a class="headerlink" href="#25-using-all-the-cores-of-your-cpu" title="Permanent link">&para;</a></h2>
+<p>Your laptop probably has 4 to 16 cores, but normal Python code uses only one. Python has a rule called the <strong>Global Interpreter Lock (GIL)</strong>: only one thread can run Python code at a time. (New versions of Python are starting to remove this rule, but most libraries still expect it.)</p>
+<p>Here are the simple rules:</p>
 <ul>
-<li><strong>I/O-bound work</strong> (downloads, API calls): use threads — <code>ThreadPoolExecutor</code>.</li>
-<li><strong>CPU-bound pure-Python work</strong>: use processes — <code>ProcessPoolExecutor</code> or <code>multiprocessing</code>.</li>
-<li>NumPy, Polars, DuckDB and Arrow release the GIL internally and are already multi-threaded.</li>
+<li><strong>The work is mostly waiting</strong> (downloads, web APIs, reading from the network): use <strong>threads</strong>, with <code>ThreadPoolExecutor</code>. While one thread waits, another can work.</li>
+<li><strong>The work is heavy computation in pure Python:</strong> use <strong>processes</strong>, with <code>ProcessPoolExecutor</code>. Each process has its own Python and its own GIL.</li>
+<li><strong>NumPy, Polars, DuckDB and Arrow</strong> already use several cores on their own. You do not need to do anything.</li>
 </ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">concurrent.futures</span><span class="w"> </span><span class="kn">import</span> <span class="n">ProcessPoolExecutor</span><span class="p">,</span> <span class="n">ThreadPoolExecutor</span>
-<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">glob</span><span class="o">,</span><span class="w"> </span><span class="nn">urllib.request</span>
-<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>
-<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="c1"># I/O-bound: download 12 months in parallel</span>
-<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="n">months</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"2024-</span><span class="si">{</span><span class="n">m</span><span class="si">:</span><span class="s2">02d</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">13</span><span class="p">)]</span>
-<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="k">def</span><span class="w"> </span><span class="nf">fetch</span><span class="p">(</span><span class="n">m</span><span class="p">):</span>
-<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a>    <span class="n">url</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_</span><span class="si">{</span><span class="n">m</span><span class="si">}</span><span class="s2">.parquet"</span>
-<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>    <span class="n">path</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"data/yellow_</span><span class="si">{</span><span class="n">m</span><span class="si">}</span><span class="s2">.parquet"</span>
-<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>    <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">path</span><span class="p">);</span> <span class="k">return</span> <span class="n">path</span>
-<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a>
-<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="k">with</span> <span class="n">ThreadPoolExecutor</span><span class="p">(</span><span class="n">max_workers</span><span class="o">=</span><span class="mi">6</span><span class="p">)</span> <span class="k">as</span> <span class="n">ex</span><span class="p">:</span>
-<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>    <span class="n">paths</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">ex</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">fetch</span><span class="p">,</span> <span class="n">months</span><span class="p">))</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">glob</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">urllib.request</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="c1"># 1) Downloads are mostly waiting, so threads work well.</span>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="n">months</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"2024-</span><span class="si">{</span><span class="n">m</span><span class="si">:</span><span class="s2">02d</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">13</span><span class="p">)]</span>     <span class="c1"># "2024-01", ..., "2024-12"</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="k">def</span><span class="w"> </span><span class="nf">fetch</span><span class="p">(</span><span class="n">month</span><span class="p">):</span>
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>    <span class="n">url</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_</span><span class="si">{</span><span class="n">month</span><span class="si">}</span><span class="s2">.parquet"</span>
+<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a>    <span class="n">path</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"data/yellow_</span><span class="si">{</span><span class="n">month</span><span class="si">}</span><span class="s2">.parquet"</span>
+<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a>    <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">path</span><span class="p">)</span>
+<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>    <span class="k">return</span> <span class="n">path</span>
 <a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a>
-<a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a><span class="c1"># CPU-bound: summarise each file in a separate process</span>
-<a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a><span class="k">def</span><span class="w"> </span><span class="nf">summarise_file</span><span class="p">(</span><span class="n">path</span><span class="p">):</span>
-<a id="__codelineno-8-16" name="__codelineno-8-16" href="#__codelineno-8-16"></a>    <span class="n">d</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"trip_distance"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">])</span>
-<a id="__codelineno-8-17" name="__codelineno-8-17" href="#__codelineno-8-17"></a>    <span class="k">return</span> <span class="n">path</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="n">d</span><span class="o">.</span><span class="n">fare_amount</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
-<a id="__codelineno-8-18" name="__codelineno-8-18" href="#__codelineno-8-18"></a>
-<a id="__codelineno-8-19" name="__codelineno-8-19" href="#__codelineno-8-19"></a><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
-<a id="__codelineno-8-20" name="__codelineno-8-20" href="#__codelineno-8-20"></a>    <span class="k">with</span> <span class="n">ProcessPoolExecutor</span><span class="p">()</span> <span class="k">as</span> <span class="n">ex</span><span class="p">:</span>
-<a id="__codelineno-8-21" name="__codelineno-8-21" href="#__codelineno-8-21"></a>        <span class="k">for</span> <span class="n">path</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">ex</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">summarise_file</span><span class="p">,</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">"data/yellow_*.parquet"</span><span class="p">))):</span>
-<a id="__codelineno-8-22" name="__codelineno-8-22" href="#__codelineno-8-22"></a>            <span class="nb">print</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
+<a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a><span class="k">with</span> <span class="n">ThreadPoolExecutor</span><span class="p">(</span><span class="n">max_workers</span><span class="o">=</span><span class="mi">6</span><span class="p">)</span> <span class="k">as</span> <span class="n">pool</span><span class="p">:</span>      <span class="c1"># 6 downloads at the same time</span>
+<a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a>    <span class="n">paths</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">pool</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">fetch</span><span class="p">,</span> <span class="n">months</span><span class="p">))</span>
+<a id="__codelineno-8-16" name="__codelineno-8-16" href="#__codelineno-8-16"></a>
+<a id="__codelineno-8-17" name="__codelineno-8-17" href="#__codelineno-8-17"></a><span class="c1"># 2) Summarising files is computation, so processes work well.</span>
+<a id="__codelineno-8-18" name="__codelineno-8-18" href="#__codelineno-8-18"></a><span class="k">def</span><span class="w"> </span><span class="nf">summarise_file</span><span class="p">(</span><span class="n">path</span><span class="p">):</span>
+<a id="__codelineno-8-19" name="__codelineno-8-19" href="#__codelineno-8-19"></a>    <span class="n">d</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"trip_distance"</span><span class="p">,</span> <span class="s2">"fare_amount"</span><span class="p">])</span>
+<a id="__codelineno-8-20" name="__codelineno-8-20" href="#__codelineno-8-20"></a>    <span class="k">return</span> <span class="n">path</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="n">d</span><span class="o">.</span><span class="n">fare_amount</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<a id="__codelineno-8-21" name="__codelineno-8-21" href="#__codelineno-8-21"></a>
+<a id="__codelineno-8-22" name="__codelineno-8-22" href="#__codelineno-8-22"></a><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>                            <span class="c1"># required for processes on Windows/macOS</span>
+<a id="__codelineno-8-23" name="__codelineno-8-23" href="#__codelineno-8-23"></a>    <span class="k">with</span> <span class="n">ProcessPoolExecutor</span><span class="p">()</span> <span class="k">as</span> <span class="n">pool</span><span class="p">:</span>               <span class="c1"># one process per core by default</span>
+<a id="__codelineno-8-24" name="__codelineno-8-24" href="#__codelineno-8-24"></a>        <span class="k">for</span> <span class="n">path</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">total</span> <span class="ow">in</span> <span class="n">pool</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">summarise_file</span><span class="p">,</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s2">"data/yellow_*.parquet"</span><span class="p">))):</span>
+<a id="__codelineno-8-25" name="__codelineno-8-25" href="#__codelineno-8-25"></a>            <span class="nb">print</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">total</span><span class="p">))</span>
 </code></pre></div>
+<p><strong>What <code>pool.map</code> does:</strong> it works like Python's built-in <code>map</code>. It calls the function on every item of the list, but it spreads the calls across several threads or processes.</p>
 <div class="admonition warning">
-<p class="admonition-title">Jupyter and multiprocessing</p>
-<p>On macOS and Windows, <code>ProcessPoolExecutor</code> needs the worker function to be importable. If it fails in a notebook, put the function in a <code>.py</code> file and import it.</p>
+<p class="admonition-title">Jupyter and processes</p>
+<p>On macOS and Windows, <code>ProcessPoolExecutor</code> may fail inside a notebook. The fix: put the function (here <code>summarise_file</code>) in a separate <code>.py</code> file and import it into the notebook.</p>
 </div>
-<h2 id="lab-2-make-it-fit-make-it-fast">Lab 2 — Make it fit, make it fast<a class="headerlink" href="#lab-2-make-it-fit-make-it-fast" title="Permanent link">&para;</a></h2>
-<p>Using two or three months of NYC taxi data:</p>
+<h2 id="lab-2-make-it-fit-make-it-fast">Lab 2: Make it fit, make it fast<a class="headerlink" href="#lab-2-make-it-fit-make-it-fast" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Lab notebook</p>
+<p>Work through this lab in the notebook <strong><code>labs/notebooks/lab02_python_at_scale.ipynb</code></strong> from the course repository, or <a href="https://colab.research.google.com/github/seknewna/big-data-analytics-aims/blob/main/labs/notebooks/lab02_python_at_scale.ipynb">open it in Google Colab</a>. In class we do the core steps together; the steps below are the full lab, to finish on your own.</p>
+</div>
+<p>Use two or three months of the New York taxi data.</p>
 <ol>
-<li>Load with default settings and record memory usage.</li>
-<li>Apply <code>optimise()</code> and explicit <code>usecols</code>. Report the reduction.</li>
-<li>Rewrite this slow code in vectorised form and report the speed-up:
+<li>Load the data with default settings. Write down how much memory it uses.</li>
+<li>Apply <code>optimise()</code> and use <code>usecols</code>. How much memory did you save, column by column?</li>
+<li>This code is slow. Rewrite it in vectorised form and measure how much faster it becomes:
    <div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">tip_pct</span><span class="p">(</span><span class="n">r</span><span class="p">):</span>
 <a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>    <span class="k">return</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">r</span><span class="o">.</span><span class="n">tip_amount</span> <span class="o">/</span> <span class="n">r</span><span class="o">.</span><span class="n">fare_amount</span> <span class="k">if</span> <span class="n">r</span><span class="o">.</span><span class="n">fare_amount</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="kc">None</span>
 <a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="n">df</span><span class="p">[</span><span class="s2">"tip_pct"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">tip_pct</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-</code></pre></div></li>
-<li>Export the data to CSV, then compute the mean and variance of <code>trip_distance</code> per <code>PULocationID</code> with <code>chunksize</code>, combining partial states correctly. Verify against the in-memory answer.</li>
-<li>Parallelise per-file summaries across cores; plot time versus number of workers (1, 2, 4, 8) and relate the curve to Amdahl's law.</li>
+</code></pre></div>
+   <em>Hint: use <code>np.where</code>.</em></li>
+<li>Save the data as a CSV file. Then use <code>chunksize</code> to compute the mean and variance of <code>trip_distance</code> for each <code>PULocationID</code>, combining the pieces correctly. Check your answer against the result computed in memory.</li>
+<li>Summarise each file in parallel with 1, 2, 4 and 8 processes. Plot time against the number of processes. Does the curve remind you of Amdahl's law?</li>
 </ol>
 <h2 id="check-yourself">Check yourself<a class="headerlink" href="#check-yourself" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Why is <code>category</code> dtype efficient? When would it be <em>inefficient</em>?</li>
-<li>Is the median mergeable? How would you approximate it across chunks?</li>
-<li>You must call a slow web API 10,000 times. Threads or processes? Why?</li>
+<li>Why does the <code>category</code> type save memory? When would it <em>waste</em> memory instead?</li>
+<li>Can you combine medians from separate chunks exactly? How could you approximate the median?</li>
+<li>You must call a slow web API 10,000 times. Would you use threads or processes? Why?</li>
 </ol>
+<details class="success">
+<summary>Answer to question 3</summary>
+<p>Threads. The program spends most of its time waiting for the server to reply, not computing. While one thread waits, others can send their requests.</p>
+</details>
 <h2 id="further-reading">Further reading<a class="headerlink" href="#further-reading" title="Permanent link">&para;</a></h2>
 <ul>
 <li>VanderPlas, J. <em>Python Data Science Handbook</em> (free online), chapters on NumPy.</li>
-<li>pandas docs: "Scaling to large datasets".</li>
-<li>Chan, Golub &amp; LeVeque (1979). <em>Updating formulae and a pairwise algorithm for computing sample variances</em>.</li>
+<li>pandas documentation: "Scaling to large datasets".</li>
+<li>Chan, Golub and LeVeque (1979). <em>Updating formulae and a pairwise algorithm for computing sample variances</em>.</li>
 </ul>
 
 
@@ -2109,13 +2311,13 @@ M_2 = M_{2,A} + M_{2,B} + \delta^2 \frac{n_A n_B}{n}.
         
         
           
-          <a href="../03-storage-formats/" class="md-footer__link md-footer__link--next" aria-label="Next: 3. Storage, file formats &amp; data lakes">
+          <a href="../03-storage-formats/" class="md-footer__link md-footer__link--next" aria-label="Next: 3. Storing data well">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                3. Storage, file formats & data lakes
+                3. Storing data well
               </div>
             </div>
             <div class="md-footer__button md-icon">
