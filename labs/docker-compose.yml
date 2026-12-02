@@ -11,7 +11,7 @@ services:
     volumes:
       - ./:/home/jovyan/work
     environment:
-      - PIP_EXTRA=polars duckdb dask[complete] h3 geopandas xarray rioxarray faker deltalake confluent-kafka
+      - PIP_EXTRA=polars duckdb dask[complete] h3 geopandas xarray rioxarray faker deltalake confluent-kafka beautifulsoup4 lxml networkx pytest
     command: >
       bash -c "pip install -q $${PIP_EXTRA} && start-notebook.py --ServerApp.root_dir=/home/jovyan/work"
 

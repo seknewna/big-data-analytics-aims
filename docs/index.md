@@ -8,42 +8,44 @@ hide:
 
 # Big Data Analytics with Python
 
-A Masters course at the African Institute for Mathematical Sciences (AIMS) Rwanda. We start from the question *"why does my laptop crash on this file?"* and finish with distributed machine learning, streaming pipelines and satellite analytics on real African data.
+A Masters course at the African Institute for Mathematical Sciences (AIMS) Rwanda. We begin with a simple question: *"Why does my laptop crash when I open this file?"* Three weeks later, you will be collecting data from APIs and websites, processing it on many machines, analysing live data streams, and working with satellite images of Rwanda.
 
 </div>
 
-## How the course is built
+## How each chapter works
 
-Every chapter follows the same rhythm, so you always know where you are:
+Every chapter follows the same four steps, so you always know where you are:
 
-1. **Concepts** — the theory and the mathematics, explained with pictures and small examples.
-2. **Code** — runnable Python you can paste into Jupyter or Google Colab.
-3. **Lab** — a guided exercise on a real dataset (30–90 minutes).
-4. **Check yourself** — review questions, some with hidden answers.
+1. **Ideas:** the concepts, explained in plain language with pictures and small examples.
+2. **Code:** Python you can run in Jupyter, VS Code or Google Colab, with comments explaining each step.
+3. **Lab:** a notebook you work through in class, typing along with the instructor, with exercises to complete.
+4. **Check yourself:** short questions, some with answers you can reveal.
 
-## The learning path
+## The path through the course
 
 <div class="bda-path" markdown>
 
-[**Foundations** Chapters 1–3: what makes data "big", making Python fast, and storing data well](chapters/01-introduction.md)
+[**Foundations** Chapters 1 to 4: what makes data "big", making Python fast, storing data well, and collecting data from APIs and websites](chapters/01-introduction.md)
 
-[**Scaling out** Chapters 4–7: MapReduce, Polars, DuckDB, Dask and Apache Spark](chapters/04-distributed-computing.md)
+[**Working at scale** Chapters 5 to 8: MapReduce, Polars, DuckDB, Dask and Apache Spark](chapters/05-distributed-computing.md)
 
-[**Analytics at scale** Chapters 8–11: machine learning, streaming, geospatial, text and graphs](chapters/08-ml-at-scale.md)
+[**Special kinds of data** Chapters 9 to 11: live streams, maps and satellite images, text and networks](chapters/09-streaming.md)
 
-[**Production & responsibility** Chapters 12–13: pipelines, cloud, ethics and Rwanda's data protection law](chapters/12-pipelines-cloud.md)
+[**Real projects** Chapters 12 and 13: pipelines, the cloud, ethics and Rwanda's data protection law](chapters/12-pipelines-cloud.md)
 
 </div>
 
-## Start here
+Want to go further? [Chapter 14 on machine learning at scale](chapters/14-ml-at-scale-optional.md) is an optional extra to explore on your own.
 
-- Read the [syllabus](syllabus.md) for the schedule, prerequisites and assessment.
-- Follow the [environment setup](setup.md) before the first lab — it takes about 30 minutes.
-- Browse the [catalogue of big data sources](resources/data-sources.md), with special attention to African and Rwandan datasets you can use for assignments and the capstone.
+## Where to start
+
+- Read the [syllabus](syllabus.md) for the daily schedule and how you will be assessed.
+- Follow [Setting up your computer](setup.md) and the [Before day 1](before-day-1.md) checklist during the week before the course.
+- Browse [Where to find big data](resources/data-sources.md) for datasets, especially African and Rwandan ones, for your assignments and capstone.
 
 !!! tip "No powerful laptop? No problem."
-    Every lab can run on **Google Colab** (free) or the **Databricks Free Edition**. Chapters note where a dataset should be subsampled for a modest machine.
+    Every lab runs on **Google Colab** (free) or the **Databricks Free Edition**. Each chapter tells you when to use a smaller piece of a dataset on a modest computer.
 
-## Prerequisites in one sentence
+## What you need to know already
 
-You are comfortable with Python, pandas and basic statistics or machine learning. Everything else — distributed systems, Spark, columnar storage, streaming — is taught from first principles.
+You should be comfortable with Python, pandas and basic statistics. Everything else (web APIs, scraping, distributed systems, Spark, file formats, streaming) is taught from the beginning.

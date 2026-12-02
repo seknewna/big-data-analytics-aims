@@ -1,85 +1,117 @@
 # Glossary
 
+Short, plain explanations of the words used in this course, in alphabetical order.
+
 Action
-:   A Spark operation that triggers execution and returns a result or writes output (`count`, `collect`, `write`).
+:   A Spark command that makes the work actually happen and returns a result or saves output, such as `count`, `collect` or `write`. Compare with *transformation*.
 
 Adaptive Query Execution (AQE)
-:   Spark feature that re-optimises a query at runtime using statistics from completed stages.
+:   A Spark feature that improves a query's plan while it is running, using real statistics from the parts that have already finished.
 
 Amdahl's law
-:   The maximum speed-up from parallelism is limited by the serial fraction of a program: \(S = 1/((1-p) + p/N)\).
+:   A rule that says how much faster a job can get with more workers. The part of the job that cannot be shared sets the limit: \(S = 1/((1-p) + p/N)\).
 
 Apache Arrow
-:   A standard in-memory columnar data format enabling zero-copy data sharing between tools and languages.
+:   A standard way of laying out tables in memory, column by column. Tools that understand Arrow can share data without copying it.
+
+API
+:   Application Programming Interface. A service that answers requests from programs, usually by sending back JSON. For example, the World Bank API returns indicators for any country.
 
 Broadcast join
-:   Join strategy where a small table is copied to every worker, avoiding a shuffle of the large table.
+:   A way of joining tables in which the small table is copied to every machine, so the big table does not have to move.
 
 CAP theorem
-:   During a network partition, a distributed data store must choose between consistency and availability.
+:   When the network between parts of a distributed database fails, the database must choose between giving correct, up-to-date answers (consistency) and always giving an answer (availability).
 
 Checkpoint
-:   Saved state (offsets, aggregation state) that allows a streaming query to recover after failure; also used to truncate long lineage.
-
-Combiner
-:   A local reduce applied to map output before the shuffle to reduce data transfer.
+:   Saved progress. In streaming, it records what has been processed so a job can restart after a crash. It is also used to shorten a long lineage.
 
 Columnar storage
-:   Storing each column contiguously; efficient for analytical queries that read few columns.
+:   Storing each column of a table together, instead of each row. It is much faster for analysis questions that read only a few columns.
 
-Data lake / Lakehouse
-:   A data lake stores raw files in cheap object storage; a lakehouse adds a transaction log (Delta Lake, Iceberg, Hudi) for ACID tables on top.
+Combiner
+:   A small "reduce" step run on each machine before the shuffle, so less data is sent over the network.
 
 DAG
-:   Directed acyclic graph — the plan of tasks and dependencies built by Spark, Dask or an orchestrator.
+:   Directed acyclic graph. A plan of tasks with arrows showing which task must finish before another can start. Used by Spark, Dask and Airflow.
+
+Data lake / Lakehouse
+:   A data lake keeps raw files in cheap cloud storage. A lakehouse adds a transaction log (Delta Lake, Iceberg, Hudi) on top, so files can be updated safely, like a database table.
 
 Differential privacy
-:   A mathematical privacy guarantee that an algorithm's output changes little whether or not any one person's data is included.
+:   A way of publishing results with carefully added noise, so the result barely changes whether or not any one person's data is included.
 
 Driver / Executor
-:   In Spark, the driver plans and schedules work; executors run tasks on partitions.
+:   In Spark, the driver is the "manager" that plans the work and hands out tasks. Executors are the "workers" that run the tasks.
 
 Event time / Processing time
-:   When an event happened versus when the system processed it.
+:   Event time is when something actually happened. Processing time is when our system received it. They can differ a lot when data arrives late.
+
+Exponential backoff
+:   Waiting longer after each failed attempt before trying again (1 second, then 2, then 4, ...), so a struggling server has time to recover.
 
 H3
-:   A hierarchical hexagonal global grid system for spatial indexing.
+:   A grid of hexagons that covers the whole Earth, in 16 sizes. Each hexagon has an ID, which makes map data easy to group and join.
+
+HTML
+:   The language web pages are written in: text organised into nested tags such as `<p>` and `<a>`, with attributes such as `class` and `href`. Web scraping reads data out of HTML.
+
+HTTP status code
+:   A number the server sends back with every response: 2xx means success, 4xx means a problem with your request (404 not found, 429 too many requests), 5xx means a problem on the server.
 
 Idempotent
-:   An operation that gives the same result when repeated; essential for retries and backfills.
+:   An operation that gives the same result whether it runs once or several times. Essential for steps that may be retried.
+
+JSON
+:   A simple text format made of lists and dictionaries, used by most APIs. It maps directly to Python lists and dictionaries.
 
 Lazy evaluation
-:   Deferring computation until a result is required, allowing whole-plan optimisation.
+:   Waiting to do any work until a result is actually needed. This lets the tool look at the whole plan and run it in the smartest way.
 
 Lineage
-:   The record of transformations that produced a dataset; Spark uses it to recompute lost partitions.
+:   The "recipe" of steps that produced a dataset. Spark uses it to rebuild lost pieces of data after a failure.
 
 MapReduce
-:   A programming model where computation is expressed as map and reduce functions, with the framework handling distribution, shuffling and failures.
+:   A way of writing programs as two functions, map and reduce. The framework takes care of spreading the work, moving data and recovering from failures.
 
 Mergeable statistic
-:   A statistic whose partial results on subsets combine exactly into the result on the whole (sum, count, mean via sum and count, variance via Chan's formula).
+:   A summary whose results on separate pieces of data can be combined into the exact overall result. Sum, count, mean (through sum and count) and variance are mergeable. The median is not.
+
+Pagination
+:   Splitting a large API answer into pages that must be requested one after another, using page numbers, offsets or a token.
 
 Parquet
-:   An open columnar file format with encoding, compression and per-chunk statistics.
+:   An open file format that stores data by column, with compression and small summaries (min, max) for each block. The standard format for analysis.
 
 Partition
-:   (1) A chunk of a distributed dataset processed by one task. (2) A directory in a partitioned dataset (`year=2024/`). (3) A network split in the CAP theorem. (4) A shard of a Kafka topic.
+:   This word has four meanings in big data: (1) one piece of a distributed dataset, handled by one task; (2) a folder in a partitioned dataset, such as `year=2024/`; (3) a network split, in the CAP theorem; (4) one part of a Kafka topic.
 
-Predicate / projection pushdown
-:   Applying filters (predicates) and column selection (projection) at the data source to read less data.
+Predicate pushdown / Projection pushdown
+:   Applying filters (predicates) and column selection (projection) while reading the file, so less data is read.
+
+Rate limit
+:   The maximum number of requests a server accepts from one user in a given time, for example 10 per second. Going faster returns a 429 error.
+
+robots.txt
+:   A file at the root of a website that says which pages automated programs may visit, and sometimes how long to wait between requests.
 
 Shuffle
-:   Redistribution of data across workers by key; required for wide operations like groupBy and join.
-
-Skew
-:   Uneven distribution of data across keys/partitions, causing a few slow tasks.
+:   Moving data between machines so that all rows with the same key end up in the same place. Needed for grouping, joining and sorting. It is the most expensive step in most jobs.
 
 Sketch
-:   A compact probabilistic summary of a data stream (HyperLogLog, Count-Min, t-digest).
+:   A small summary of a large stream of data that answers questions approximately, such as HyperLogLog (distinct counts) or Count-Min Sketch (frequencies).
+
+Skew
+:   When a few keys have far more rows than the others, so a few tasks do most of the work and slow everything down.
 
 Transformation
-:   A lazy Spark operation that defines a new dataset from an existing one (`select`, `filter`, `join`).
+:   A Spark command that describes a new dataset made from an existing one, such as `select`, `filter` or `join`. Nothing runs until an *action* is called.
+
+User-Agent
+:   A request header that tells the server which program is calling. A clear User-Agent with a contact address is polite and often required.
 
 Watermark
-:   A threshold on event time that tells a streaming engine how long to wait for late data before finalising results.
+:   In streaming, a rule about how long to wait for late data. Windows older than the watermark are final, and their memory can be freed.
+
+Web scraping
+:   Downloading web pages made for people and extracting data from their HTML with a program. Used when there is no download or API.

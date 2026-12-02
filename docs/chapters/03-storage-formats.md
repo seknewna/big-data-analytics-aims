@@ -1,116 +1,159 @@
-# 3. Storage, file formats & data lakes
+# 3. Storing data well
 
-!!! abstract "Learning objectives"
-    - Compare row-oriented and column-oriented storage and know when each wins.
-    - Explain how Parquet achieves small files and fast queries (encoding, compression, row groups, statistics).
-    - Use Apache Arrow as a zero-copy bridge between tools.
-    - Design a partitioned dataset and avoid the "small files problem".
-    - Distinguish data warehouses, data lakes and lakehouses; know what Delta Lake and Iceberg add.
-    - Recognise the main families of NoSQL databases.
+!!! abstract "What you will learn"
+    - The difference between storing data by rows and by columns, and when each is better.
+    - How Parquet files stay small and fast.
+    - How Apache Arrow lets different tools share data without copying.
+    - How to organise a large dataset into folders (partitioning), and the "small files problem".
+    - What data warehouses, data lakes and lakehouses are.
+    - The main families of NoSQL databases.
 
-## 3.1 Row versus column storage
+How you store data decides how fast you can analyse it. The same data can take 10 minutes to read as CSV and 10 seconds as Parquet.
 
-Consider a table of mobile money transactions:
+## 3.1 Rows or columns?
 
-| id | sender | receiver | amount | district | ts |
+Imagine a table of mobile money transactions:
+
+| id | sender | receiver | amount | district | time |
 |---|---|---|---|---|---|
 
-**Row-oriented** (CSV, JSON lines, Avro, PostgreSQL pages) stores whole records together:
-`1,A,B,5000,Gasabo,... | 2,C,D,1200,Huye,... | ...`
+There are two ways to write this table to disk.
 
-**Column-oriented** (Parquet, ORC, Arrow, DuckDB, data warehouses) stores each column together:
-`1,2,3,... | A,C,... | B,D,... | 5000,1200,... | Gasabo,Huye,...`
+**Row by row** (used by CSV, JSON and databases like PostgreSQL). Each transaction is kept together:
 
-| Workload | Winner | Why |
+```text
+1, A, B, 5000, Gasabo, ...   |   2, C, D, 1200, Huye, ...   |   3, ...
+```
+
+**Column by column** (used by Parquet, Arrow, DuckDB and data warehouses). Each column is kept together:
+
+```text
+1, 2, 3, ...   |   A, C, ...   |   B, D, ...   |   5000, 1200, ...   |   Gasabo, Huye, ...
+```
+
+Which is better depends on what you do with the data:
+
+| What you want to do | Better choice | Why |
 |---|---|---|
-| Insert/update one transaction (OLTP) | Row | Write one contiguous record |
-| `SELECT district, SUM(amount) GROUP BY district` over 1 billion rows (OLAP) | Column | Read 2 of 6 columns; similar values compress well; vectorised CPU loops |
+| Record or update one transaction | Rows | The whole record is in one place, so one write is enough |
+| Total amount per district over 1 billion transactions | Columns | You only read 2 of the 6 columns. Similar values sit together and compress well |
 
-Analytics is overwhelmingly OLAP, so big data storage is overwhelmingly columnar.
+Database people call the first kind of work **OLTP** (many small transactions) and the second **OLAP** (big analytical questions). Data analysis is almost always OLAP. That is why big data storage is almost always **columnar**.
 
 ## 3.2 Comparing file formats
 
-| Format | Layout | Schema | Compression | Splittable | Typical use |
+| Format | Stored by | Knows its column types? | Compresses well? | Can be split for parallel reading? | Typical use |
 |---|---|---|---|---|---|
-| CSV | Row, text | None (inferred) | Poor (gzip makes it non-splittable) | Yes if uncompressed | Exchange, small data |
-| JSON / JSON Lines | Row, text | Self-describing, nested | Poor | JSONL yes | APIs, logs |
-| Avro | Row, binary | Embedded, evolvable | Good | Yes | Kafka messages, write-heavy pipelines |
-| Parquet | Column, binary | Embedded, nested | Excellent | Yes (row groups) | Analytics — the default choice |
-| ORC | Column, binary | Embedded | Excellent | Yes | Hive ecosystems |
-| Arrow IPC / Feather | Column, binary, in-memory layout | Embedded | Optional (LZ4/ZSTD) | Yes | Fast interchange between processes |
+| CSV | Rows, as text | No, they must be guessed | Poorly | Yes, unless gzipped | Sharing small data |
+| JSON / JSON Lines | Rows, as text | Partly; allows nested data | Poorly | JSON Lines: yes | Web APIs, logs |
+| Avro | Rows, binary | Yes | Well | Yes | Streaming messages (Kafka) |
+| **Parquet** | **Columns, binary** | **Yes, including nested data** | **Very well** | **Yes** | **Analysis: the default choice** |
+| ORC | Columns, binary | Yes | Very well | Yes | Older Hadoop/Hive systems |
+| Arrow IPC / Feather | Columns, in memory layout | Yes | Optional | Yes | Fast hand-over between programs |
 
-"Splittable" matters: a 10 GB file that can be split lets 80 workers read it in parallel; a single `.csv.gz` must be decompressed by one worker from start to end (Amdahl's serial part!).
+**Why "splittable" matters.** Say you have one 10 GB file. If it can be split, 80 workers can each read a piece at the same time. A single `.csv.gz` file cannot be split: one worker must unzip it from start to end while the others wait. Remember Amdahl's law from Chapter 1? That one worker is the part that cannot be shared.
 
-## 3.3 Inside Parquet
+## 3.3 Inside a Parquet file
 
 ```mermaid
 flowchart TB
-    F[Parquet file] --> RG1[Row group 1<br/>~128 MB of rows]
+    F[Parquet file] --> RG1[Row group 1<br/>a block of rows, often ~128 MB]
     F --> RG2[Row group 2]
-    F --> FT[Footer: schema +<br/>min/max/null stats per column chunk]
-    RG1 --> C1[Column chunk: amount<br/>pages, encoded + compressed]
+    F --> FT[Footer: column types,<br/>plus min/max values for each block]
+    RG1 --> C1[Column chunk: amount<br/>encoded and compressed]
     RG1 --> C2[Column chunk: district]
 ```
 
-Four ideas make Parquet fast and small:
+A Parquet file is cut into **row groups** (blocks of rows). Inside each row group, every column is stored separately. At the end of the file, a **footer** describes everything.
 
-1. **Encoding.** *Dictionary encoding* replaces repeated strings ("Gasabo", "Gasabo", "Huye") by small integers plus a dictionary. *Run-length encoding* stores "Gasabo × 5000". *Delta encoding* stores differences of sorted timestamps.
-2. **Compression** on top (Snappy — fast; ZSTD — smaller; GZIP — legacy).
-3. **Column pruning (projection pushdown).** Read only the requested columns.
-4. **Predicate pushdown with statistics.** Each column chunk stores min/max. A query `WHERE ts >= '2024-06-01'` skips row groups whose max timestamp is earlier — without reading them. Sorting data by commonly filtered columns makes this dramatically more effective.
+Four tricks make Parquet fast and small:
+
+1. **Smart encoding.**
+    - *Dictionary encoding:* "Gasabo", "Gasabo", "Huye" becomes 0, 0, 1 plus a small dictionary {0: Gasabo, 1: Huye}.
+    - *Run-length encoding:* instead of "Gasabo" 5,000 times, store "Gasabo × 5000".
+    - *Delta encoding:* for sorted times, store only the small differences between them.
+2. **Compression** on top of that: Snappy (fast), ZSTD (smaller files) or GZIP (older).
+3. **Reading only some columns.** If your question uses 2 columns, Parquet reads 2 columns. This is called **projection pushdown**.
+4. **Skipping blocks.** The footer stores the smallest and largest value of each column in each row group. For a question like "trips after 1 June", any row group whose latest date is in May is skipped without being read. This is called **predicate pushdown**. It works best when the data is sorted by the column you filter on.
+
+You can look inside a Parquet file with PyArrow:
 
 ```python
 import pyarrow.parquet as pq
 
 pf = pq.ParquetFile("data/yellow_2024_01.parquet")
-print(pf.schema_arrow)
-print(pf.metadata)                       # rows, row groups, created_by
-rg = pf.metadata.row_group(0)
+print(pf.schema_arrow)            # the column names and types
+print(pf.metadata)                # number of rows, number of row groups, etc.
+
+rg = pf.metadata.row_group(0)     # the first row group
 col = rg.column(rg.num_columns - 1)
-print(col.path_in_schema, col.compression, col.statistics)
+print(col.path_in_schema)         # which column this is
+print(col.compression)            # how it is compressed
+print(col.statistics)             # min, max and number of missing values
 ```
 
-### Benchmark: CSV versus Parquet
+None of this reads the actual data. It only reads the small footer, which is why it is instant even for huge files.
+
+### Benchmark: CSV against Parquet
+
+Let's measure the difference ourselves:
 
 ```python
-import pandas as pd, time, os
+import os
+import time
+import pandas as pd
 
 df = pd.read_parquet("data/yellow_2024_01.parquet")
+
+# Save the same data in several formats
 df.to_csv("data/trips.csv", index=False)
 for codec in ("snappy", "zstd", "gzip"):
     df.to_parquet(f"data/trips_{codec}.parquet", compression=codec)
 
-for f in ["data/trips.csv", "data/trips_snappy.parquet",
-          "data/trips_zstd.parquet", "data/trips_gzip.parquet"]:
-    t0 = time.perf_counter()
+# Read back only two columns from each file and time it
+files = ["data/trips.csv", "data/trips_snappy.parquet",
+         "data/trips_zstd.parquet", "data/trips_gzip.parquet"]
+for f in files:
+    start = time.perf_counter()
     if f.endswith(".csv"):
         pd.read_csv(f, usecols=["PULocationID", "fare_amount"])
     else:
         pd.read_parquet(f, columns=["PULocationID", "fare_amount"])
-    print(f"{f:32s} {os.path.getsize(f)/1e6:8.1f} MB  {time.perf_counter()-t0:6.2f} s")
+    seconds = time.perf_counter() - start
+    size_mb = os.path.getsize(f) / 1e6
+    print(f"{f:30s} {size_mb:8.1f} MB  {seconds:6.2f} s")
 ```
 
-Typical result: Parquet is 5–10× smaller and 10–50× faster to read two columns.
+**What you will usually see:** Parquet files are 5 to 10 times smaller than CSV, and reading two columns is 10 to 50 times faster. CSV must read every character of every row, even the columns you do not want.
 
-## 3.4 Apache Arrow: the common language
+## 3.4 Apache Arrow: a common language for tables
 
-Before Arrow, moving data from pandas to Spark meant serialising every value. **Apache Arrow** defines a standard *in-memory* columnar format. Tools that speak Arrow (pandas, Polars, DuckDB, Spark, R, Julia) can share data with little or no copying.
+Before Arrow, moving a table from pandas to Spark meant converting every value, one by one. It was slow.
+
+**Apache Arrow** defines one standard way to lay out a table in memory, column by column. When two tools both understand Arrow (pandas, Polars, DuckDB, Spark, R and Julia all do), they can share the same memory with little or no copying.
 
 ```python
-import pyarrow as pa, pyarrow.compute as pc, polars as pl, duckdb
+import pyarrow.parquet as pq
+import pyarrow.compute as pc
+import polars as pl
+import duckdb
 
-table = pq.read_table("data/yellow_2024_01.parquet", columns=["PULocationID", "fare_amount"])
-print(pc.mean(table["fare_amount"]))
+# Read two columns into an Arrow table
+table = pq.read_table("data/yellow_2024_01.parquet",
+                      columns=["PULocationID", "fare_amount"])
+print(pc.mean(table["fare_amount"]))       # compute directly on Arrow
 
-pl_df = pl.from_arrow(table)                                  # zero-copy where possible
+pl_df = pl.from_arrow(table)               # hand the table to Polars, almost free
+
+# DuckDB can query the Python variable `table` by its name
 print(duckdb.sql("SELECT PULocationID, avg(fare_amount) FROM table GROUP BY 1 LIMIT 5"))
 ```
 
-DuckDB can query the local Python variable `table` directly — that is Arrow at work. In Spark, setting `spark.sql.execution.arrow.pyspark.enabled=true` speeds up `toPandas()` and pandas UDFs.
+**Notice the last line:** DuckDB runs SQL directly on the Python variable called `table`. This is possible because both use Arrow. In Spark, the setting `spark.sql.execution.arrow.pyspark.enabled=true` uses Arrow to speed up `toPandas()`.
 
-## 3.5 Partitioning datasets
+## 3.5 Organising data into folders: partitioning
 
-A **partitioned dataset** is a directory tree where folder names encode column values (Hive-style):
+A big dataset is usually not one file. It is a tree of folders, where the **folder names tell you the values inside**. This style is called Hive-style partitioning:
 
 ```text
 trips/
@@ -118,95 +161,131 @@ trips/
 │   ├── month=01/part-0.parquet
 │   ├── month=02/part-0.parquet
 │   └── ...
-└── year=2025/...
+└── year=2025/
+    └── ...
 ```
 
-A query filtering `year=2024 AND month=02` reads one folder — **partition pruning**.
+If you ask for `year=2024 AND month=02`, the tool opens just one folder and ignores the rest. This is called **partition pruning**.
 
 ```python
+import pyarrow as pa
 import pyarrow.dataset as ds
 
+# Add year and month columns, then write one folder per (year, month)
 df["year"] = df.tpep_pickup_datetime.dt.year
 df["month"] = df.tpep_pickup_datetime.dt.month
-pq.write_to_dataset(pa.Table.from_pandas(df), root_path="data/trips_part",
+pq.write_to_dataset(pa.Table.from_pandas(df),
+                    root_path="data/trips_part",
                     partition_cols=["year", "month"])
 
+# Open the whole folder tree as one dataset
 dataset = ds.dataset("data/trips_part", format="parquet", partitioning="hive")
+
+# Only the month=2 folders are read
 feb = dataset.to_table(filter=(ds.field("month") == 2), columns=["fare_amount"])
 ```
 
-### Choosing partition columns
+### How to choose partition columns
 
-- Partition on columns that appear in **most filters** and have **low-to-moderate cardinality** (date, country, district).
-- Never partition on high-cardinality columns (user ID, transaction ID): you create millions of tiny files.
-- Target files of **~100 MB–1 GB**. Thousands of 1 KB files is the **small files problem**: listing and opening files dominates the runtime, and metadata overloads the storage system.
+- Pick columns you **filter on most often**, such as date, country or district.
+- Pick columns with a **small or medium number of values**. Never partition by user ID or transaction ID: you would create millions of tiny folders.
+- Aim for files of about **100 MB to 1 GB** each.
 
-## 3.6 Where files live: from HDFS to object storage
+**The small files problem.** Ten thousand files of 1 KB each are much slower to read than one file of 10 MB. The computer spends all its time finding and opening files instead of reading data. Storage systems also struggle to keep track of so many files.
 
-| System | Description |
+## 3.6 Where the files live
+
+| Storage | What it is |
 |---|---|
-| Local disk | Fine for one machine |
-| HDFS | Hadoop Distributed File System: files split into 128 MB blocks, each replicated 3× across machines; compute moves to the blocks |
-| Object storage (Amazon S3, Google Cloud Storage, Azure Blob, MinIO) | Today's default: cheap, practically unlimited, accessed over HTTP; compute and storage are separated |
+| Your own disk | Fine for one machine |
+| HDFS | The Hadoop Distributed File System. It cuts files into 128 MB blocks and keeps 3 copies of each block on different machines. Work is sent to the machines holding the blocks |
+| Object storage (Amazon S3, Google Cloud Storage, Azure Blob, MinIO) | Today's default. Cheap, almost unlimited, reached over the internet. Storage and computing are separate |
 
-Most Python tools read object storage directly, e.g. `pd.read_parquet("s3://bucket/path/")`, `duckdb.sql("SELECT * FROM 's3://...'")`, `spark.read.parquet("s3a://...")`. Many public datasets in this course live in AWS S3 buckets with free access (see [Data sources](../resources/data-sources.md)).
+Most Python tools read object storage directly:
+
+```python
+pd.read_parquet("s3://bucket/path/")              # pandas
+duckdb.sql("SELECT * FROM 's3://bucket/file.parquet'")   # DuckDB
+spark.read.parquet("s3a://bucket/path/")           # Spark
+```
+
+Many public datasets in this course live in free Amazon S3 buckets (see [Where to find big data](../resources/data-sources.md)).
 
 ## 3.7 Warehouses, lakes and lakehouses
 
 | | Data warehouse | Data lake | Lakehouse |
 |---|---|---|---|
-| Storage | Proprietary, inside the database | Files (Parquet, JSON, images) in object storage | Files in object storage **plus** a transaction log |
-| Schema | Schema-on-write (strict) | Schema-on-read (flexible) | Enforced, evolvable |
-| Updates / deletes | Yes, ACID | Painful (rewrite files) | Yes, ACID |
-| Data types | Structured | Anything | Anything |
+| Where data lives | Inside a database product | Plain files (Parquet, JSON, images) in object storage | Plain files, **plus** a log that records every change |
+| Rules on structure | Strict: the table structure is fixed before loading | Loose: you decide the structure when you read | Enforced, but can evolve |
+| Update or delete rows? | Yes, safely | Difficult: you must rewrite files | Yes, safely |
+| Kinds of data | Tables only | Anything | Anything |
 | Examples | BigQuery, Snowflake, Redshift | S3 + Parquet | Delta Lake, Apache Iceberg, Apache Hudi |
 
-A plain data lake has problems: two jobs writing at once corrupt a table; deleting one person's records (a legal right under data protection law!) means rewriting files; there is no history. **Table formats** solve these by adding a metadata/transaction log next to the Parquet files, giving:
+A plain data lake has real problems:
 
-- ACID transactions (atomic commits; readers never see half-written data);
-- `UPDATE`, `DELETE`, `MERGE` (upsert);
-- **time travel** (query the table as of yesterday);
-- schema evolution and enforcement.
+- if two programs write to the same table at once, the table can be corrupted;
+- deleting one person's records (which the law can require, see Chapter 13) means rewriting many files;
+- there is no history, so you cannot see what the table looked like yesterday.
+
+**Lakehouse table formats** fix this by keeping a **transaction log** next to the Parquet files. The log gives you:
+
+- **safe changes:** a change is either fully done or not done at all, and readers never see half-written data;
+- `UPDATE`, `DELETE` and `MERGE` (insert or update);
+- **time travel:** read the table as it was at an earlier version;
+- controlled changes to the table's structure.
+
+You can try Delta Lake from Python without Spark, using the `deltalake` package:
 
 ```python
-# Delta Lake without Spark, via the deltalake (delta-rs) package
 # pip install deltalake
 from deltalake import write_deltalake, DeltaTable
 
-write_deltalake("data/trips_delta", df[["PULocationID", "fare_amount"]].head(1000))
-write_deltalake("data/trips_delta", df[["PULocationID", "fare_amount"]].iloc[1000:2000], mode="append")
+small = df[["PULocationID", "fare_amount"]]
+
+write_deltalake("data/trips_delta", small.head(1000))                    # version 0: 1000 rows
+write_deltalake("data/trips_delta", small.iloc[1000:2000], mode="append")  # version 1: +1000 rows
 
 dt = DeltaTable("data/trips_delta")
-print(dt.version(), len(dt.to_pandas()))
-print(len(DeltaTable("data/trips_delta", version=0).to_pandas()))   # time travel: 1000 rows
+print("Current version:", dt.version(), "rows:", len(dt.to_pandas()))   # version 1, 2000 rows
+
+old = DeltaTable("data/trips_delta", version=0)                         # time travel
+print("Rows at version 0:", len(old.to_pandas()))                       # 1000 rows
 ```
 
-## 3.8 NoSQL in one page
+Look inside the `data/trips_delta` folder: you will find the Parquet files plus a `_delta_log` folder. That log is what makes time travel possible.
 
-Not all big data is tabular files. NoSQL ("not only SQL") databases trade some relational features for scale or flexibility:
+## 3.8 NoSQL databases in one page
 
-| Family | Data model | Strengths | Examples |
+Not all big data is tables in files. **NoSQL** ("not only SQL") databases give up some features of classic databases in exchange for scale or flexibility.
+
+| Family | How data is stored | Good at | Examples |
 |---|---|---|---|
-| Key-value | `key → blob` | Extreme speed, caching, sessions | Redis, DynamoDB |
-| Document | JSON-like documents | Flexible schema, nested data | MongoDB, Couchbase |
-| Wide-column | Rows with dynamic columns, partitioned by key | Huge write throughput, time series | Cassandra, HBase, ScyllaDB |
-| Graph | Nodes and edges | Relationship queries | Neo4j, JanusGraph |
-| Search | Inverted index | Full-text search, logs | Elasticsearch, OpenSearch |
+| Key-value | `key → value` | Very fast lookups, caching | Redis, DynamoDB |
+| Document | JSON-like documents | Flexible, nested records | MongoDB, Couchbase |
+| Wide-column | Rows grouped by key, with flexible columns | Very high write rates, time series | Cassandra, HBase, ScyllaDB |
+| Graph | Nodes and links | Questions about relationships | Neo4j, JanusGraph |
+| Search | An index of words | Full-text search, logs | Elasticsearch, OpenSearch |
 
-The **CAP theorem** (Chapter 4) explains the consistency trade-offs these systems make.
+Chapter 5 explains the CAP theorem, which describes the trade-offs these databases make.
 
-## Lab 3 — Formats in practice
+## Lab 3: File formats in practice
 
-1. Run the CSV vs Parquet benchmark above. Add Feather (`df.to_feather`). Tabulate size, write time, full-read time, two-column read time.
-2. Create a dataset partitioned by `year/month` for three months. Time a query for one month versus scanning everything.
-3. Sort one month by `tpep_pickup_datetime`, write with `row_group_size=100_000`, and inspect the min/max statistics per row group. Query one day with `pyarrow.dataset` and count how many row groups were needed.
-4. Deliberately create the small files problem: write the same month partitioned by `PULocationID` **and** `DOLocationID`. Count files and time a full scan. Explain.
+!!! example "Lab notebook"
+    Work through this lab in the notebook **`labs/notebooks/lab03_storage_formats.ipynb`** from the course repository, or [open it in Google Colab](https://colab.research.google.com/github/seknewna/big-data-analytics-aims/blob/main/labs/notebooks/lab03_storage_formats.ipynb). In class we do the core steps together; the steps below are the full lab, to finish on your own.
+
+1. Run the CSV against Parquet benchmark above. Add Feather (`df.to_feather(...)`). Make a table with file size, write time, full read time and two-column read time.
+2. Write three months of data partitioned by `year` and `month`. Time a query for one month, then a query that scans everything. Explain the difference.
+3. Sort one month by `tpep_pickup_datetime` and write it with `row_group_size=100_000`. Look at the min and max of each row group. Then query one day with `pyarrow.dataset`. How many row groups were actually needed?
+4. Create the small files problem on purpose: partition one month by both `PULocationID` and `DOLocationID`. Count the files and time a full read. What happened?
 
 ## Check yourself
 
-1. Why does dictionary encoding work well for `payment_type` but poorly for `trip_id`?
-2. Your colleague stores 5 years of data as one 400 GB `.csv.gz`. List three problems.
-3. What does a lakehouse table format add to "Parquet files in S3"?
+1. Why does dictionary encoding work well for `payment_type` but badly for `trip_id`?
+2. A colleague stores five years of data as one 400 GB `.csv.gz` file. Name three problems this causes.
+3. What does a lakehouse format add on top of "Parquet files in S3"?
+
+??? success "Answer to question 1"
+    `payment_type` has only a handful of different values, so the dictionary is tiny and each row is stored as a small number. `trip_id` is different in every row, so the dictionary would be as big as the column itself.
 
 ## Further reading
 

@@ -18,6 +18,8 @@ rioxarray
 netCDF4
 networkx
 requests
+beautifulsoup4
+lxml
 faker
 deltalake
 pytest

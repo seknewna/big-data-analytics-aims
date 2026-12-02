@@ -1,6 +1,6 @@
 site_name: Big Data Analytics with Python
-site_description: From theory to practice — a Masters course at AIMS Rwanda
-site_author: AIMS Rwanda — Big Data Analytics
+site_description: "From theory to practice: a Masters course at AIMS Rwanda"
+site_author: AIMS Rwanda, Big Data Analytics
 # Change these two lines to match your GitHub account and repository name
 site_url: https://seknewna.github.io/big-data-analytics-aims/
 repo_url: https://github.com/seknewna/big-data-analytics-aims
@@ -85,32 +85,34 @@ plugins:
 nav:
   - Home: index.md
   - Course guide:
-      - Syllabus & schedule: syllabus.md
-      - Environment setup: setup.md
+      - Syllabus and schedule: syllabus.md
+      - Setting up your computer: setup.md
+      - Before day 1: before-day-1.md
   - Chapters:
       - 1. What is big data?: chapters/01-introduction.md
       - 2. Python at scale on one machine: chapters/02-python-at-scale.md
-      - 3. Storage, file formats & data lakes: chapters/03-storage-formats.md
-      - 4. Distributed computing & MapReduce: chapters/04-distributed-computing.md
-      - 5. Polars, DuckDB & Dask: chapters/05-polars-duckdb-dask.md
-      - 6. Apache Spark fundamentals: chapters/06-spark-fundamentals.md
-      - 7. Spark SQL & performance tuning: chapters/07-spark-sql-performance.md
-      - 8. Machine learning at scale: chapters/08-ml-at-scale.md
-      - 9. Streaming analytics: chapters/09-streaming.md
-      - 10. Geospatial & satellite big data: chapters/10-geospatial.md
-      - 11. Text & graph analytics at scale: chapters/11-text-graph.md
-      - 12. Pipelines, orchestration & the cloud: chapters/12-pipelines-cloud.md
-      - 13. Ethics, privacy & governance: chapters/13-ethics-governance.md
+      - 3. Storing data well: chapters/03-storage-formats.md
+      - "4. Collecting data: APIs and web scraping": chapters/04-apis-scraping.md
+      - 5. Distributed computing and MapReduce: chapters/05-distributed-computing.md
+      - 6. Polars, DuckDB and Dask: chapters/06-polars-duckdb-dask.md
+      - 7. Apache Spark basics: chapters/07-spark-fundamentals.md
+      - 8. Spark SQL and making Spark fast: chapters/08-spark-sql-performance.md
+      - 9. Streaming data: chapters/09-streaming.md
+      - 10. Maps and satellite data: chapters/10-geospatial.md
+      - 11. Text and networks: chapters/11-text-graph.md
+      - 12. Pipelines and the cloud: chapters/12-pipelines-cloud.md
+      - 13. Ethics, privacy and the law: chapters/13-ethics-governance.md
+      - "14. Optional: machine learning at scale": chapters/14-ml-at-scale-optional.md
   - Assignments:
-      - Overview & grading: assignments/index.md
-      - A1 Formats & single-node engines: assignments/a1-formats-engines.md
-      - A2 MapReduce & Spark: assignments/a2-spark.md
-      - A3 Machine learning at scale: assignments/a3-ml.md
-      - A4 Streaming: assignments/a4-streaming.md
-      - A5 Geospatial Rwanda: assignments/a5-geospatial.md
+      - Overview and grading: assignments/index.md
+      - A1 File formats and fast tools: assignments/a1-formats-engines.md
+      - A2 MapReduce and Spark: assignments/a2-spark.md
+      - A3 Streaming: assignments/a3-streaming.md
+      - A4 Geospatial data for Rwanda: assignments/a4-geospatial.md
       - Capstone project: assignments/capstone.md
+      - Optional machine learning exercise: assignments/optional-ml.md
   - Resources:
-      - Big data sources: resources/data-sources.md
+      - Where to find big data: resources/data-sources.md
       - Cheat sheets: resources/cheatsheets.md
       - Glossary: resources/glossary.md
       - Further reading: resources/reading.md

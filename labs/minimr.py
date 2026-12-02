@@ -1,4 +1,4 @@
-"""A minimal MapReduce engine for teaching (Chapter 4). Same structure as Hadoop: map, combine, shuffle, reduce."""
+"""A minimal MapReduce engine for teaching (Chapter 5). Same structure as Hadoop: map, combine, shuffle, reduce."""
 from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from itertools import chain

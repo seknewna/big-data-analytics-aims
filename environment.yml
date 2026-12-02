@@ -25,6 +25,8 @@ dependencies:
   - netcdf4
   - networkx
   - requests
+  - beautifulsoup4
+  - lxml
   - faker
   - pytest
   - pip

@@ -1,8 +1,8 @@
 # Cheat sheets
 
-The same operations across tools. All examples compute: filter positive fares, add tip percentage, group by pickup zone, average.
+## The same task in five tools
 
-## Read, filter, derive, aggregate
+Each tab below does the same job: keep trips with a positive fare, add a tip percentage, then compute the average tip percentage for each pickup zone. Compare them to see how the tools differ.
 
 === "pandas"
     ```python
@@ -45,56 +45,76 @@ The same operations across tools. All examples compute: filter positive fares, a
            .groupBy("PULocationID").agg(F.avg("tip_pct").alias("tip_pct")))
     ```
 
-## Common PySpark functions
+## PySpark functions you will use often
 
-| Task | Code |
+| To do this | Write this |
 |---|---|
-| Column reference | `F.col("x")`, `df.x`, `df["x"]` |
-| Literal | `F.lit(5)` |
-| Conditional | `F.when(cond, a).when(cond2, b).otherwise(c)` |
-| Null handling | `F.coalesce(a, b)`, `df.fillna({...})`, `df.dropna(subset=[...])` |
-| Strings | `F.lower`, `F.trim`, `F.regexp_extract(col, pattern, 1)`, `F.split`, `F.concat_ws` |
+| Refer to a column | `F.col("x")`, `df.x`, `df["x"]` |
+| A fixed value | `F.lit(5)` |
+| If / else | `F.when(cond, a).when(cond2, b).otherwise(c)` |
+| Missing values | `F.coalesce(a, b)`, `df.fillna({...})`, `df.dropna(subset=[...])` |
+| Text | `F.lower`, `F.trim`, `F.regexp_extract(col, pattern, 1)`, `F.split`, `F.concat_ws` |
 | Dates | `F.to_date`, `F.to_timestamp`, `F.year`, `F.hour`, `F.date_trunc("week", ts)`, `F.datediff` |
 | Arrays | `F.explode`, `F.size`, `F.array_contains`, `F.transform`, `F.filter` |
 | JSON | `F.from_json(col, schema)`, `F.to_json`, `F.get_json_object` |
-| Approximate stats | `F.approx_count_distinct`, `F.percentile_approx` |
+| Fast approximate statistics | `F.approx_count_distinct`, `F.percentile_approx` |
 | Windows | `Window.partitionBy(...).orderBy(...)`, `F.lag`, `F.row_number`, `.rowsBetween(-6, 0)` |
-| Broadcast | `df.join(F.broadcast(small), "key")` |
-| Plan | `df.explain("formatted")` |
+| Broadcast a small table in a join | `df.join(F.broadcast(small), "key")` |
+| See the query plan | `df.explain("formatted")` |
 
-## Spark configuration you will actually change
+## Spark settings you will actually change
 
-| Setting | Typical value | Why |
+| Setting | Typical value | Why change it |
 |---|---|---|
-| `spark.driver.memory` | `4g`–`8g` locally | Local mode runs everything in the driver |
-| `spark.sql.shuffle.partitions` | `16`–`64` locally; ~data size / 128 MB on clusters | Default 200 is often too many for small data |
-| `spark.sql.adaptive.enabled` | `true` (default) | AQE coalesces partitions, handles skew |
-| `spark.sql.autoBroadcastJoinThreshold` | `10MB`–`100MB` | Broadcast small tables |
-| `spark.sql.execution.arrow.pyspark.enabled` | `true` | Fast `toPandas()` and pandas UDFs |
-| `spark.jars.packages` | Maven coordinates | Add Delta, Kafka, Sedona, GraphFrames |
+| `spark.driver.memory` | `4g` to `8g` on a laptop | On a laptop, all the work happens inside the driver |
+| `spark.sql.shuffle.partitions` | `16` to `64` on a laptop; on a cluster, roughly data size ÷ 128 MB | The default of 200 is too many for small data |
+| `spark.sql.adaptive.enabled` | `true` (the default) | AQE merges small partitions and handles skew |
+| `spark.sql.autoBroadcastJoinThreshold` | `10MB` to `100MB` | Lets Spark broadcast slightly bigger tables |
+| `spark.sql.execution.arrow.pyspark.enabled` | `true` | Makes `toPandas()` and pandas UDFs faster |
+| `spark.jars.packages` | Package names | Adds Delta Lake, Kafka, Sedona or GraphFrames |
 
-## Which tool when?
+## Which tool should I use?
 
 ```mermaid
 flowchart TD
-    A{Fits in RAM<br/>with room to spare?} -->|Yes| P[pandas / Polars]
-    A -->|No| B{Fits on one machine's disk<br/>and one machine is fast enough?}
-    B -->|Yes| C{SQL or DataFrame?}
+    A{Does the data fit in memory<br/>with room to spare?} -->|Yes| P[pandas / Polars]
+    A -->|No| B{Does it fit on one computer's disk,<br/>and is one computer fast enough?}
+    B -->|Yes| C{Do you prefer SQL or DataFrames?}
     C -->|SQL| D[DuckDB]
     C -->|DataFrame| E[Polars lazy / streaming]
-    B -->|No| F{Need pandas/NumPy API,<br/>arrays, custom Python tasks?}
+    B -->|No| F{Do you need the pandas or NumPy style,<br/>arrays, or your own Python functions?}
     F -->|Yes| G[Dask cluster]
     F -->|No| H[Spark cluster / cloud warehouse]
-    A2{Data arrives continuously<br/>and must be acted on quickly?} -->|Yes| S[Kafka + Structured Streaming / Flink]
+    A2{Does data arrive all the time<br/>and need a fast response?} -->|Yes| S[Kafka + Structured Streaming / Flink]
 ```
 
 ## Spark UI: where to look
 
-| Tab | Question it answers |
+| Tab | The question it answers |
 |---|---|
 | Jobs | Which action is slow? |
-| Stages | Which stage? Is there skew (max ≫ median task time)? Spill? Shuffle size? |
-| Storage | What is cached, how much memory? |
-| Environment | Which configuration is really active? |
-| Executors | GC time, memory use, failed tasks |
-| SQL / DataFrame | Plan with row counts per operator |
+| Stages | Which stage is slow? Is there skew (the slowest task takes far longer than the median)? Spills to disk? A big shuffle? |
+| Storage | What is cached, and how much memory does it use? |
+| Environment | Which settings are really in use? |
+| Executors | Memory use, time spent cleaning memory (GC), failed tasks |
+| SQL / DataFrame | The query plan, with the number of rows at each step |
+
+## Getting data from the web
+
+| To do this | Write this |
+|---|---|
+| Call an API | `r = requests.get(url, params={...}, headers={...}, timeout=30)` |
+| Stop on error codes | `r.raise_for_status()` |
+| Read JSON | `data = r.json()` |
+| Flatten nested JSON into a table | `pd.json_normalize(records)` |
+| Retry with growing pauses | a `requests.Session` with `HTTPAdapter(max_retries=Retry(...))` (Chapter 4, section 4.5) |
+| Read an API key safely | `os.environ["MY_API_KEY"]` |
+| Next page from a `Link` header | `r.links.get("next", {}).get("url")` |
+| Check robots.txt | `RobotFileParser(url).read()`, then `.can_fetch(agent, page_url)` |
+| Parse HTML | `soup = BeautifulSoup(r.content, "html.parser")` |
+| Find elements with CSS selectors | `soup.select("article.product_pod")`, `soup.select_one("p.price_color")` |
+| Read an attribute / the text | `tag["href"]`, `tag.get_text()` |
+| Make a relative link absolute | `urljoin(page_url, tag["href"])` |
+| Read every HTML table on a page | `pd.read_html(io.StringIO(r.text))` |
+
+**Polite collection, in one line:** prefer downloads and APIs, read the terms and robots.txt, identify yourself, go slowly, save the raw answers, and never collect personal data without a legal basis.
