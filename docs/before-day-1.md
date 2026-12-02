@@ -2,7 +2,7 @@
 
 Every session is hands-on: you will type and run code in every class. Please do the steps below **during the week before the course**, so day 1 is about big data, not installation.
 
-## Checklist for students
+## Your checklist
 
 - [ ] **A laptop** with at least 8 GB of memory and 15 GB of free disk space, and a charger. (No suitable laptop? You can do every lab in Google Colab; see below.)
 - [ ] **A GitHub account.** Create one at [github.com](https://github.com/) if you do not have one.
@@ -37,7 +37,7 @@ Every session is hands-on: you will type and run code in every class. Please do 
 
 The labs share the same datasets: New York taxi trips, Wikipedia page views, CHIRPS rainfall, Rwanda's district boundaries and the Kinyarwanda Wikipedia. If 30 people download them at the same time in class, the internet connection stops working for everyone. So:
 
-1. Copy the `bda-data` folder from the shared drive or USB stick your instructor provides.
+1. Copy the `bda-data` folder from the shared drive or USB stick provided in class.
 2. Tell the notebooks where it is, by setting the `BDA_DATA` environment variable:
 
 === "Linux, macOS, WSL"
@@ -63,24 +63,3 @@ If `BDA_DATA` is not set, the notebooks use the `labs/data/` folder of the repos
 | `ModuleNotFoundError: No module named 'bda'` | Open the notebook from inside the course repository, so the setup cell can find `labs/bda.py`. |
 | The notebook cannot find the data and starts downloading | Check that `BDA_DATA` points to the folder that contains the `yellow_tripdata_*.parquet` files, then restart the notebook kernel. |
 | VS Code asks which kernel to use | Choose the Python environment where you installed the course packages (for example `bda`). |
-
-## Checklist for the instructor
-
-**Two weeks before**
-
-- [ ] Publish the course site and repository; check that the notebooks open in Colab from the chapter pages.
-- [ ] Send students this page and the setup guide.
-- [ ] Book a room and time for an optional **setup clinic** a few days before day 1.
-
-**One week before**
-
-- [ ] Download all lab data once: `python labs/download_data.py`.
-- [ ] Copy the downloaded folder (`labs/data/`) to a shared drive and a few USB sticks, and name the copy `bda-data`.
-- [ ] Run each instructor notebook from top to bottom on the real data, on the classroom network.
-- [ ] Ask students to send a screenshot of `python labs/check_setup.py`; follow up with those who fail.
-
-**Day 1**
-
-- [ ] Arrive early and test the projector with VS Code at a large font size (at least 18 pt).
-- [ ] Have the Colab links ready for students whose setup still fails.
-- [ ] Check that the Wi-Fi can handle Lab 4 (day 4), which needs live websites.

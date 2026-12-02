@@ -78,7 +78,7 @@ Week 1 is days 1 to 5, week 2 is days 6 to 10, and week 3 is days 11 to 15.
     To make room for Chapter 4, Chapter 8 is taught in a single session. Class time goes to the four topics students use most (window functions, joins, skew and the checklist). The rest is reading, and A2 gives plenty of practice.
 
 !!! info "Chapter 14 is optional"
-    [Machine learning at scale](chapters/14-ml-at-scale-optional.md) is not taught in class and not assessed. It is there for students who want to explore it after the course, or use it in their capstone. An [optional practice exercise](assignments/optional-ml.md) goes with it.
+    [Machine learning at scale](chapters/14-ml-at-scale-optional.md) is not taught in class and not assessed. It is there for students who want to explore it after the course, or use it in their capstone. A [practice project](chapters/14-ml-at-scale-optional.md#practice-project-optional) goes with it.
 
 !!! tip "If the class falls behind"
     Make **Chapter 11 self-study** and use day 11 to catch up. No assignment depends on Chapter 11, so nothing assessed is lost.
@@ -90,13 +90,13 @@ Week 1 is days 1 to 5, week 2 is days 6 to 10, and week 3 is days 11 to 15.
 
 | Part | Weight |
 |---|---|
-| [A1](assignments/a1-formats-engines.md): File formats and fast tools (everyone) | 15% |
-| [A2](assignments/a2-spark.md): MapReduce and Spark (everyone) | 15% |
-| Choice assignment: **one** of [A3](assignments/a3-streaming.md) Streaming or [A4](assignments/a4-geospatial.md) Geospatial data for Rwanda | 15% |
-| [Capstone project](assignments/capstone.md) (groups of 2 or 3) | 45% |
+| A1: File formats and fast tools (everyone) | 15% |
+| A2: MapReduce and Spark (everyone) | 15% |
+| Choice assignment: **one** of A3 Streaming or A4 Geospatial data for Rwanda | 15% |
+| Capstone project (groups of 2 or 3) | 45% |
 | Daily quizzes and lab participation | 10% |
 
-The marking criteria are in [Assignments](assignments/index.md) and [Capstone](assignments/capstone.md).
+You will receive each assignment brief, with its marking criteria, on the day it is released. The capstone brief is shared at the start of the course.
 
 ## Course rules
 

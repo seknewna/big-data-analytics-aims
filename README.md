@@ -21,7 +21,7 @@ The site is built with [MkDocs Material](https://squidfunk.github.io/mkdocs-mate
 5. In the repository go to **Settings → Pages → Build and deployment → Source: Deploy from a branch**, choose branch **`gh-pages`**, folder **`/ (root)`**, and save.
 6. After a minute the site is live at `https://seknewna.github.io/big-data-analytics-aims/`.
 
-Every later push to `main` rebuilds and redeploys the site.
+Every later push to `main` rebuilds and redeploys the site, and regenerates the PDF of the whole course (linked from the home page). The first build takes a few minutes longer while the browser used for the PDF is installed.
 
 ## Preview locally
 
@@ -38,7 +38,6 @@ docs/
   index.md                 home page
   syllabus.md, setup.md    course guide
   chapters/                13 chapters + 1 optional chapter (ideas, code, lab, questions)
-  assignments/             A1 to A4, capstone, optional ML exercise, with marking criteria
   resources/               data sources, cheat sheets, glossary, reading
 labs/
   docker-compose.yml       JupyterLab + PySpark (+ optional Kafka)
@@ -47,6 +46,7 @@ labs/
   download_data.py         download all lab data once
   check_setup.py           check that a computer is ready for the course
   minimr.py, wordcount.py  teaching MapReduce engine (Chapter 5)
+scripts/make_pdf.py         builds the PDF of the whole course (run by the deploy workflow)
 requirements.txt, environment.yml
 .github/workflows/deploy.yml
 ```

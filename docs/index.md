@@ -37,6 +37,11 @@ Every chapter follows the same four steps, so you always know where you are:
 
 Want to go further? [Chapter 14 on machine learning at scale](chapters/14-ml-at-scale-optional.md) is an optional extra to explore on your own.
 
+!!! abstract "Download the course"
+    [:material-file-pdf-box: Download the whole course as a PDF](https://seknewna.github.io/big-data-analytics-aims/assets/big-data-analytics-with-python.pdf){ .md-button .md-button--primary } [:material-printer: Printable version](https://seknewna.github.io/big-data-analytics-aims/print_page/){ .md-button }
+
+    The PDF is rebuilt automatically every time the course is updated, so it always matches the website. To print only one chapter, open the printable version and choose that chapter's pages in your browser's print dialog.
+
 ## Where to start
 
 - Read the [syllabus](syllabus.md) for the daily schedule and how you will be assessed.

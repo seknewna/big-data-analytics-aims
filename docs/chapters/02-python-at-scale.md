@@ -325,12 +325,12 @@ Use two or three months of the New York taxi data.
 1. Load the data with default settings. Write down how much memory it uses.
 2. Apply `optimise()` and use `usecols`. How much memory did you save, column by column?
 3. This code is slow. Rewrite it in vectorised form and measure how much faster it becomes:
-   ```python
-   def tip_pct(r):
+    ```python
+    def tip_pct(r):
        return 100 * r.tip_amount / r.fare_amount if r.fare_amount > 0 else None
-   df["tip_pct"] = df.apply(tip_pct, axis=1)
-   ```
-   *Hint: use `np.where`.*
+    df["tip_pct"] = df.apply(tip_pct, axis=1)
+    ```
+    *Hint: use `np.where`.*
 4. Save the data as a CSV file. Then use `chunksize` to compute the mean and variance of `trip_distance` for each `PULocationID`, combining the pieces correctly. Check your answer against the result computed in memory.
 5. Summarise each file in parallel with 1, 2, 4 and 8 processes. Plot time against the number of processes. Does the curve remind you of Amdahl's law?
 

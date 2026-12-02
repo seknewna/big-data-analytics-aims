@@ -96,9 +96,11 @@ The solution has four steps:
 
 1. **Shingles.** Represent each document as a set of short word sequences, for example every group of 3 consecutive words.
 2. **Jaccard similarity.** Two documents are similar if their sets overlap a lot:
-   \[
-   J(A,B) = \frac{|A \cap B|}{|A \cup B|} = \frac{\text{shingles in both}}{\text{shingles in either}}
-   \]
+
+    \[
+    J(A,B) = \frac{|A \cap B|}{|A \cup B|} = \frac{\text{shingles in both}}{\text{shingles in either}}
+    \]
+
 3. **MinHash.** Apply a random hash function to every shingle and keep the smallest value. A beautiful fact: the chance that two documents get the **same** smallest value is exactly their Jaccard similarity. Repeat with many hash functions to get a short "signature" for each document.
 4. **LSH (Locality-Sensitive Hashing).** Cut each signature into bands. Documents that share at least one identical band become "candidate pairs". Only candidates are compared in detail, which removes almost all of the work.
 

@@ -1,7 +1,7 @@
 # 14. Optional: machine learning at scale
 
 !!! info "An optional chapter to explore on your own"
-    This chapter is **not taught in class and not assessed**. It is here for you to explore after the course, or to use in your capstone if your project needs machine learning. There is an optional practice exercise to go with it: [Optional machine learning exercise](../assignments/optional-ml.md).
+    This chapter is **not taught in class and not assessed**. It is here for you to explore after the course, or to use in your capstone if your project needs machine learning. A bigger [practice project](#practice-project-optional) at the end of the chapter lets you try it on real data.
 
 !!! abstract "What you will learn"
     - When machine learning really needs many computers, and when it does not.
@@ -330,6 +330,34 @@ Training deep learning models on many GPUs (PyTorch DDP, `TorchDistributor` in S
 3. Draw a learning curve with 1%, 5%, 20% and 100% of the training data. Does more data help?
 4. Use `applyInPandas` to fit a fare model for each borough. Compare the per-mile prices.
 5. **Going further:** train ALS on MovieLens 32M and report the error and some example recommendations.
+
+## Practice project (optional)
+
+**Data (choose one):** New York taxi trips (3 months or more) **or** Amazon Reviews 2023 (one or more large categories) · **Time needed:** about 8 hours · **Not graded.** Tutors are happy to give feedback if you share your repository.
+
+### Goal
+
+Build, evaluate and justify a machine learning pipeline that works on big data, and find out whether more data really helps.
+
+### Choose one problem
+
+**Option A: how long will a taxi trip take? (regression).** Predict the trip duration in minutes at the moment of pickup. Use only what is known at pickup: zones, time, an estimate of the distance, and so on.
+
+**Option B: is a review positive? (classification).** Predict whether a product review is positive (4 or 5 stars) from its text, using Spark's text features.
+
+### Tasks
+
+1. **Frame the problem.** Define what you predict and when. List any features that would leak the answer. Choose your evaluation metrics and explain why.
+2. **Feature pipeline.** Build a Spark ML `Pipeline`. Split the data in a way that respects time (Option A) or keeps each product or user on one side only (Option B).
+3. **Compare models.** Train at least three models (for example logistic or linear regression, random forest and gradient-boosted trees). Report their scores and training times.
+4. **Learning curve.** Train your best model on 0.1%, 1%, 10% and 100% of the training data. Plot the score and the training time against the data size. Is training on many machines worth it here?
+5. **Tuning.** Tune two hyperparameters with `TrainValidationSplit` on a sample, then retrain on all the data. Discuss how expensive tuning is at scale.
+6. **Scoring and analysis.** Score the full test set. Look at errors by group (borough and hour, or product category). Save the model and load it back.
+
+### Going further
+
+- Train a scikit-learn or LightGBM model on a sample and score the full data with a pandas UDF. Compare with MLlib.
+- Use `applyInPandas` to train one model per borough or category. Is it better than one model for everything?
 
 ## Check yourself
 

@@ -78,9 +78,25 @@ markdown_extensions:
       custom_checkbox: true
   - pymdownx.keys
   - pymdownx.mark
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 plugins:
   - search
+  # Must stay the last plugin: builds a single printable page of the whole course (print_page/),
+  # which the deploy workflow turns into a PDF for download.
+  - print-site:
+      add_to_navigation: false
+      print_page_title: "Big Data Analytics with Python: the complete course"
+      add_print_site_banner: false
+      add_cover_page: true
+      add_table_of_contents: true
+      toc_title: "Contents"
+      toc_depth: 2
+      enumerate_headings: false
+      add_full_urls: false
+      path_to_pdf: "assets/big-data-analytics-with-python.pdf"
 
 nav:
   - Home: index.md
@@ -103,14 +119,6 @@ nav:
       - 12. Pipelines and the cloud: chapters/12-pipelines-cloud.md
       - 13. Ethics, privacy and the law: chapters/13-ethics-governance.md
       - "14. Optional: machine learning at scale": chapters/14-ml-at-scale-optional.md
-  - Assignments:
-      - Overview and grading: assignments/index.md
-      - A1 File formats and fast tools: assignments/a1-formats-engines.md
-      - A2 MapReduce and Spark: assignments/a2-spark.md
-      - A3 Streaming: assignments/a3-streaming.md
-      - A4 Geospatial data for Rwanda: assignments/a4-geospatial.md
-      - Capstone project: assignments/capstone.md
-      - Optional machine learning exercise: assignments/optional-ml.md
   - Resources:
       - Where to find big data: resources/data-sources.md
       - Cheat sheets: resources/cheatsheets.md

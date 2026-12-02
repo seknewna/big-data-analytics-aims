@@ -129,14 +129,14 @@ print(momo_event())
 
 Call `momo_event()` in a loop and send each result to Kafka or a file to simulate a live stream (Chapter 9).
 
-## Which dataset for which assignment?
+## Which dataset for which topic?
 
-| Assignment | Main dataset | Other good choices |
+| Topic | Main dataset used in the course | Other good choices |
 |---|---|---|
-| Lab 4 (collecting data) | World Bank and Open-Meteo APIs, books.toscrape.com | NASA POWER; Wikimedia APIs; Overpass |
-| [A1 File formats and fast tools](../assignments/a1-formats-engines.md) | New York taxi trips, 12 months | Ookla speed tiles; NOAA GHCN-Daily weather |
-| [A2 MapReduce and Spark](../assignments/a2-spark.md) | Wikipedia page views | GH Archive; GDELT |
-| [A3 Streaming](../assignments/a3-streaming.md) | Live Wikipedia edits (EventStreams) | Simulated mobile money through Kafka; NASA FIRMS fires |
-| [A4 Geospatial data for Rwanda](../assignments/a4-geospatial.md) | CHIRPS, Open Buildings and WorldPop for Rwanda | Digital Earth Africa NDVI; OpenStreetMap roads and health facilities |
-| [Optional machine learning exercise](../assignments/optional-ml.md) | New York taxi trips or Amazon Reviews 2023 | PaySim fraud; MovieLens 32M |
-| [Capstone](../assignments/capstone.md) | Your choice; African data encouraged | Any combination of the above |
+| Collecting data (Chapter 4) | World Bank and Open-Meteo APIs, books.toscrape.com | NASA POWER; Wikimedia APIs; Overpass |
+| File formats and fast tools (Chapters 3 and 6) | New York taxi trips | Ookla speed tiles; NOAA GHCN-Daily weather |
+| MapReduce and Spark (Chapters 5, 7 and 8) | Wikipedia page views | GH Archive; GDELT |
+| Streaming (Chapter 9) | Live Wikipedia edits (EventStreams) | Simulated mobile money through Kafka; NASA FIRMS fires |
+| Maps and satellite data (Chapter 10) | CHIRPS, Open Buildings and WorldPop for Rwanda | Digital Earth Africa NDVI; OpenStreetMap roads and health facilities |
+| Machine learning (Chapter 14, optional) | New York taxi trips or Amazon Reviews 2023 | PaySim fraud; MovieLens 32M |
+| Your capstone project | Your choice; African data encouraged | Any combination of the above |
