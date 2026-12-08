@@ -1,5 +1,6 @@
 site/
 labs/data/*
+labs/notebooks/data/*
 !labs/data/.gitkeep
 *.parquet
 *.csv
