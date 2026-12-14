@@ -34,7 +34,7 @@ The top row is what you wrote. The bottom row is what a lazy engine actually run
 
 ## 6.2 Polars
 
-Polars is a DataFrame library like pandas, but written in Rust, built on Arrow, and it uses all your CPU cores automatically.
+Polars is a DataFrame library like pandas, but written in [Rust](https://rust-lang.org/), built on Arrow, and it uses all your CPU cores automatically.
 
 ### The basics
 
