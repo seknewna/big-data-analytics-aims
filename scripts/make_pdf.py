@@ -35,6 +35,9 @@ with sync_playwright() as p:
     page.goto(url, wait_until="networkidle", timeout=120_000)
     # Wait until the formulas are typeset (MathJax), then give diagrams a moment to draw
     page.evaluate("() => (window.MathJax && MathJax.startup) ? MathJax.startup.promise : null")
+    # Open the collapsed "Answer to question" boxes, so the answers are printed too
+    page.evaluate("() => document.querySelectorAll('details').forEach(d => d.open = true)")
+    page.evaluate("() => (window.MathJax && MathJax.typesetPromise) ? MathJax.typesetPromise() : null")
     page.wait_for_timeout(3000)
     page.emulate_media(media="print")
     OUT.parent.mkdir(parents=True, exist_ok=True)
