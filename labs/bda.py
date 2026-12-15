@@ -9,7 +9,6 @@ Point every notebook at a shared copy of the data by setting an environment vari
     export BDA_DATA=/path/to/shared/bda-data      (Linux, macOS, WSL)
     set BDA_DATA=D:\\bda-data                       (Windows)
 """
-import gzip
 import json
 import os
 import pathlib
@@ -20,7 +19,7 @@ import urllib.request
 
 USER_AGENT = "AIMS-BDA-course/1.0 (lab notebooks)"
 TLC = "https://d37ci6vzurychx.cloudfront.net"
-CHIRPS = "https://data.chc.ucsb.edu/products/CHIRPS-2.0/africa_monthly/tifs"
+CHIRPS = "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/africa/tifs"
 
 
 def in_colab():
@@ -106,21 +105,29 @@ def rwanda_districts():
 
 
 def chirps_africa_monthly(years=(2023, 2024)):
-    """CHIRPS monthly rainfall for Africa as GeoTIFFs (one per month). Returns the list of paths.
+    """CHIRPS v3.0 monthly rainfall (mm) for Africa as GeoTIFFs, one per month. Returns the list of paths.
 
+    The files use -9999 for "no data" (the sea, for example) but do not say so inside the file.
+    We write it into each file, so that rioxarray.open_rasterio(path, masked=True) turns it into NaN.
     If a download fails, check the file names at
-    https://data.chc.ucsb.edu/products/CHIRPS-2.0/africa_monthly/tifs/
+    https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/africa/tifs/
     """
+    import rasterio
+
     paths = []
     for year in years:
         for month in range(1, 13):
-            name = f"chirps-v2.0.{year}.{month:02d}.tif"
-            tif = data_dir() / "chirps" / name
-            if not (tif.exists() and tif.stat().st_size > 0):
-                gz = download(f"{CHIRPS}/{name}.gz", data_dir() / "chirps" / f"{name}.gz")
-                with gzip.open(gz, "rb") as src, open(tif, "wb") as out:
-                    shutil.copyfileobj(src, out)
-                gz.unlink()
+            name = f"chirps-v3.0.{year}.{month:02d}.tif"
+            tif = download(f"{CHIRPS}/{name}", data_dir() / "chirps" / name)
+            with rasterio.open(tif) as src:
+                nodata_missing = src.nodata is None
+            if nodata_missing:
+                try:
+                    with rasterio.open(tif, "r+") as dst:
+                        dst.nodata = -9999
+                except Exception as error:  # a read-only shared folder, for example
+                    print(f"Could not mark -9999 as 'no data' in {tif.name} ({error}). "
+                          f"Remove it yourself with: layer = layer.where(layer >= 0)")
             paths.append(tif)
     return paths
 
